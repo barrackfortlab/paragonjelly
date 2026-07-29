@@ -1,0 +1,2147 @@
+class
+ refid "_-Ft:_-GR"
+ instance QName(PackageNamespace("_-Ft"), "_-GR")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Nd")
+  iinit
+   refid "_-Ft:_-GR/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x95
+     ; 0xAF
+     ; 0x74
+     ; 0x76
+     ; 0xA0
+     ; 0xC5
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L20
+
+     pop
+     getlocal0
+     convert_b
+L20:
+     iffalse             L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-Ft:_-GR/class/init"
+  body
+   maxstack 5
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x1D
+    ; 0x78
+    ; 0x91
+    ; 0xB1
+    ; 0x77
+    ; 0xA7
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L49
+
+    findproperty        QName(PackageNamespace(""), "_-CC")
+    getlex              QName(PackageNamespace(""), "Math")
+    getproperty         QName(PackageNamespace(""), "PI")
+    jump                L26
+
+    ; 0x90
+    ; 0xD0
+    ; 0x82
+    ; 0x70
+    ; 0x64
+    ; 0xA4
+L26:
+    pushshort           180
+    divide
+    initproperty        QName(PackageNamespace(""), "_-CC")
+
+    getlocal1
+    dup
+    iffalse             L35
+
+    pop
+    getlocal0
+    convert_b
+L35:
+    iftrue              L52
+
+    findproperty        QName(PackageNamespace(""), "_-Ka")
+    pushshort           180
+    getlex              QName(PackageNamespace(""), "Math")
+    getproperty         QName(PackageNamespace(""), "PI")
+    divide
+    initproperty        QName(PackageNamespace(""), "_-Ka")
+
+    getlocal2
+    dup
+    iftrue              L48
+
+    pop
+    getlocal0
+    convert_b
+L48:
+    iffalse             L52
+
+L49:
+    findproperty        QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v")
+    pushdouble          1.00000000000000008e-05
+    initproperty        QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v")
+
+L52:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-CC") slotid 1 type QName(PackageNamespace(""), "Number") value Double(0.017453292519943296) end
+ trait const QName(PackageNamespace(""), "_-Ka") slotid 2 type QName(PackageNamespace(""), "Number") value Double(57.29577951308232) end
+ trait const QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v") slotid 3 type QName(PackageNamespace(""), "Number") value Double(1.00000000000000008e-05) end
+ trait method QName(PackageNamespace(""), "DifferenceBetweenAngles2PI") flag FINAL dispid 3
+  method
+   refid "_-Ft:_-GR/class/DifferenceBetweenAngles2PI"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 5
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L13
+
+     ; 0xC2
+     ; 0x04
+     ; 0xC3
+     ; 0x02
+     ; 0x20
+     ; 0x70
+     ; 0x91
+     ; 0x94
+     ; 0x02
+L13:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     getlocal            5
+     iftrue              L28
+
+     getlocal1
+     subtract
+     getlocal            5
+     dup
+     iffalse             L27
+
+     pop
+     getlocal2
+     convert_b
+L27:
+     iftrue              L29
+
+L28:
+     convert_d
+L29:
+     setlocal3
+
+     jump                L46
+
+L31:
+     label
+     getlocal3
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     pushbyte            2
+     multiply
+     getlocal            5
+     iftrue              L90
+
+     add
+     convert_d
+     getlocal            5
+     iftrue              L65
+
+     setlocal3
+
+     getlocal            4
+     iffalse             L74
+
+L46:
+     getlocal3
+     getlocal            4
+     dup
+     iftrue              L64
+
+     pop
+     getlocal1
+     convert_b
+     jump                L64
+
+     ; 0xC3
+     ; 0x02
+     ; 0xD7
+     ; 0x94
+     ; 0x02
+     ; 0x28
+     ; 0xC2
+     ; 0x03
+     ; 0xC3
+     ; 0x04
+L64:
+     iffalse             L132
+
+L65:
+     pushbyte            0
+     iflt                L31
+
+     getlocal            5
+     dup
+     iffalse             L73
+
+     pop
+     getlocal0
+     convert_b
+L73:
+     iftrue              L118
+
+L74:
+     jump                L118
+
+L75:
+     label
+     getlocal3
+     getlocal            5
+     iftrue              L126
+
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     pushbyte            2
+     multiply
+     getlocal            4
+     dup
+     iftrue              L89
+
+     pop
+     getlocal1
+     convert_b
+L89:
+     iffalse             L130
+
+L90:
+     subtract
+     getlocal            4
+     dup
+     iftrue              L97
+
+     pop
+     getlocal1
+     convert_b
+L97:
+     iffalse             L126
+
+     jump                L109
+
+     ; 0x28
+     ; 0x62
+     ; 0x04
+     ; 0xC2
+     ; 0x02
+     ; 0x08
+     ; 0x03
+     ; 0x63
+     ; 0x04
+     ; 0xAC
+L109:
+     convert_d
+     setlocal3
+
+     getlocal            5
+     dup
+     iffalse             L117
+
+     pop
+     getlocal1
+     convert_b
+L117:
+     iftrue              L131
+
+L118:
+     getlocal3
+     getlocal            5
+     dup
+     iffalse             L125
+
+     pop
+     getlocal0
+     convert_b
+L125:
+     iftrue              L132
+
+L126:
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     pushbyte            2
+     multiply
+L130:
+     ifge                L75
+
+L131:
+     getlocal3
+L132:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "in") flag FINAL dispid 4
+  method
+   refid "_-Ft:_-GR/class/in"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 5
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L12
+
+     ; 0x57
+     ; 0xD0
+     ; 0xB0
+     ; 0x92
+     ; 0x02
+     ; 0x78
+     ; 0x92
+     ; 0x03
+L12:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     getlocal            5
+     dup
+     iffalse             L22
+
+     pop
+     getlocal2
+     convert_b
+L22:
+     iftrue              L27
+
+     getlocal1
+     subtract
+     getlocal            4
+     iffalse             L28
+
+L27:
+     convert_d
+L28:
+     setlocal3
+
+     jump                L79
+
+L30:
+     label
+     getlocal3
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     pushbyte            2
+     multiply
+     getlocal            5
+     dup
+     iffalse             L42
+
+     pop
+     getlocal0
+     convert_b
+L42:
+     iftrue              L105
+
+     add
+     jump                L56
+
+     ; 0xC4
+     ; 0x08
+     ; 0x04
+     ; 0x94
+     ; 0x03
+     ; 0x94
+     ; 0x02
+     ; 0x63
+     ; 0x04
+     ; 0xC3
+     ; 0x04
+L56:
+     getlocal            5
+     dup
+     iffalse             L62
+
+     pop
+     getlocal1
+     convert_b
+L62:
+     iftrue              L106
+
+     convert_d
+     getlocal            4
+     dup
+     iftrue              L70
+
+     pop
+     getlocal2
+     convert_b
+L70:
+     iffalse             L107
+
+     setlocal3
+
+     getlocal            5
+     dup
+     iffalse             L78
+
+     pop
+     getlocal3
+     convert_b
+L78:
+     iftrue              L114
+
+L79:
+     getlocal3
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     jump                L92
+
+     ; 0x08
+     ; 0x02
+     ; 0x92
+     ; 0x04
+     ; 0x97
+     ; 0xD3
+     ; 0x94
+     ; 0x02
+     ; 0xA2
+L92:
+     negate
+     getlocal            4
+     iffalse             L105
+
+     iflt                L30
+
+     getlocal            4
+     iffalse             L110
+
+     jump                L110
+
+L99:
+     label
+     getlocal3
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     pushbyte            2
+     multiply
+L105:
+     subtract
+L106:
+     convert_d
+L107:
+     setlocal3
+
+     getlocal            5
+     iftrue              L114
+
+L110:
+     getlocal3
+     getlex              QName(PackageNamespace(""), "Math")
+     getproperty         QName(PackageNamespace(""), "PI")
+     ifgt                L99
+
+L114:
+     getlocal3
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "DifferenceBetweenAngles180") flag FINAL dispid 5
+  method
+   refid "_-Ft:_-GR/class/DifferenceBetweenAngles180"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 5
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L11
+
+     ; 0x87
+     ; 0x94
+     ; 0x03
+     ; 0xD3
+     ; 0x70
+     ; 0xC1
+     ; 0x95
+L11:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getlocal2
+     subtract
+     getlocal            4
+     iffalse             L24
+
+     pushshort           360
+     modulo
+     getlocal            4
+     iffalse             L24
+
+     convert_d
+L24:
+     setlocal3
+
+     getlocal            5
+     dup
+     iffalse             L31
+
+     pop
+     getlocal0
+     convert_b
+L31:
+     iftrue              L93
+
+     getlocal3
+     getlocal            4
+     jump                L44
+
+     ; 0xC2
+     ; 0x02
+     ; 0xB0
+     ; 0xC2
+     ; 0x02
+     ; 0xD6
+     ; 0x64
+     ; 0x62
+     ; 0x04
+L44:
+     iffalse             L92
+
+     getlocal3
+     getlocal            5
+     iftrue              L50
+
+     pushshort           180
+     modulo
+L50:
+     ifeq                L93
+
+     getlocal            4
+     iffalse             L93
+
+     getlocal3
+     pushbyte            0
+     getlocal            5
+     iftrue              L87
+
+     ifnlt               L83
+
+     getlocal            5
+     dup
+     jump                L71
+
+     ; 0xD6
+     ; 0xD6
+     ; 0xC3
+     ; 0x04
+     ; 0xC2
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0xC3
+     ; 0x04
+L71:
+     iffalse             L75
+
+     pop
+     getlocal2
+     convert_b
+L75:
+     iftrue              L93
+
+     getlocal3
+     pushshort           360
+     getlocal            5
+     iftrue              L87
+
+     add
+     convert_d
+     jump                L91
+
+L83:
+     getlocal3
+     getlocal            5
+     iftrue              L92
+
+     pushshort           360
+L87:
+     subtract
+     convert_d
+     getlocal            4
+     iffalse             L94
+
+L91:
+     convert_d
+L92:
+     setlocal3
+
+L93:
+     getlocal3
+L94:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "Distance") flag FINAL dispid 6
+  method
+   refid "_-Ft:_-GR/class/Distance"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 7
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace(""), "Math")
+     jump                L11
+
+     ; 0xD3
+     ; 0x23
+     ; 0xA0
+     ; 0x27
+     ; 0xC3
+     ; 0x02
+     ; 0xD7
+L11:
+     getlocal1
+     getlocal3
+     subtract
+     getlocal1
+     getlocal3
+     subtract
+     multiply
+     getlocal2
+     getlocal            4
+     subtract
+     getlocal2
+     getlocal            4
+     subtract
+     multiply
+     add
+     callproperty        QName(PackageNamespace(""), "sqrt"), 1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-PN") flag FINAL dispid 7
+  method
+   refid "_-Ft:_-GR/class/_-PN"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 6
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L13
+
+     ; 0xB1
+     ; 0xC0
+     ; 0x94
+     ; 0x02
+     ; 0x92
+     ; 0x05
+     ; 0x92
+     ; 0x03
+     ; 0x76
+L13:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getlocal            5
+     iffalse             L55
+
+     getlocal3
+     getlocal            6
+     iftrue              L63
+
+     subtract
+     getlocal            5
+     dup
+     iftrue              L29
+
+     pop
+     getlocal1
+     convert_b
+L29:
+     iffalse             L55
+
+     getlocal1
+     getlocal            5
+     iffalse             L52
+
+     getlocal3
+     getlocal            5
+     iffalse             L79
+
+     subtract
+     getlocal            6
+     dup
+     iffalse             L51
+
+     jump                L48
+
+     ; 0xA9
+     ; 0xAC
+     ; 0x92
+     ; 0x03
+     ; 0xA2
+     ; 0xA9
+     ; 0xA6
+L48:
+     pop
+     getlocal0
+     convert_b
+L51:
+     iftrue              L63
+
+L52:
+     multiply
+     getlocal            6
+     iftrue              L99
+
+L55:
+     getlocal2
+     getlocal            6
+     dup
+     iffalse             L62
+
+     pop
+     getlocal3
+     convert_b
+L62:
+     iftrue              L98
+
+L63:
+     getlocal            4
+     getlocal            6
+     dup
+     iffalse             L78
+
+     pop
+     jump                L76
+
+     ; 0xB3
+     ; 0x1D
+     ; 0xA6
+     ; 0xAB
+     ; 0x77
+     ; 0xC2
+     ; 0x02
+L76:
+     getlocal0
+     convert_b
+L78:
+     iftrue              L97
+
+L79:
+     subtract
+     getlocal            5
+     dup
+     iftrue              L86
+
+     pop
+     getlocal3
+     convert_b
+L86:
+     iffalse             L98
+
+     getlocal2
+     getlocal            5
+     dup
+     iftrue              L94
+
+     pop
+     getlocal3
+     convert_b
+L94:
+     iffalse             L97
+
+     getlocal            4
+     subtract
+L97:
+     multiply
+L98:
+     add
+L99:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-5B") flag FINAL dispid 8
+  method
+   refid "_-Ft:_-GR/class/_-5B"
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L12
+
+     ; 0xAF
+     ; 0xC3
+     ; 0x02
+     ; 0xD6
+     ; 0x07
+     ; 0x94
+     ; 0x02
+     ; 0x95
+L12:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iffalse             L21
+
+     pop
+     getlocal3
+     convert_b
+L21:
+     iftrue              L79
+
+     getlocal1
+     getlocal3
+     dup
+     iffalse             L29
+
+     pop
+     getlocal2
+     convert_b
+L29:
+     iftrue              L76
+
+     getlex              QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v")
+     getlocal2
+     dup
+     jump                L42
+
+     ; 0xC4
+     ; 0x08
+     ; 0x02
+     ; 0xD2
+     ; 0xD2
+     ; 0x94
+     ; 0x02
+     ; 0xD6
+L42:
+     iftrue              L46
+
+     pop
+     getlocal0
+     convert_b
+L46:
+     iffalse             L77
+
+     negate
+     getlocal3
+     iftrue              L77
+
+     lessthan
+     getlocal3
+     dup
+     iffalse             L67
+
+     pop
+     getlocal2
+     jump                L66
+
+     ; 0xD6
+     ; 0xC2
+     ; 0x02
+     ; 0x82
+     ; 0x08
+     ; 0x02
+     ; 0x08
+     ; 0x02
+     ; 0x57
+L66:
+     convert_b
+L67:
+     iftrue              L78
+
+     iffalse             L75
+
+     getlocal3
+     iftrue              L79
+
+     pushbyte            -1
+     getlocal2
+     iffalse             L87
+
+     jump                L89
+
+L75:
+     getlocal1
+L76:
+     getlex              QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v")
+L77:
+     greaterthan
+L78:
+     iffalse             L88
+
+L79:
+     pushbyte            1
+     getlocal3
+     dup
+     iffalse             L86
+
+     pop
+     getlocal1
+     convert_b
+L86:
+     iftrue              L89
+
+L87:
+     jump                L89
+
+L88:
+     pushbyte            0
+L89:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-J3") flag FINAL dispid 9
+  method
+   refid "_-Ft:_-GR/class/_-J3"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 5
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L11
+
+     ; 0xD2
+     ; 0x94
+     ; 0x03
+     ; 0x26
+     ; 0xD7
+     ; 0xD3
+     ; 0x2B
+L11:
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     dup
+     iffalse             L29
+
+     pop
+     getlocal1
+     jump                L28
+
+     ; 0xD2
+     ; 0x08
+     ; 0x03
+     ; 0xB1
+     ; 0xC3
+     ; 0x02
+     ; 0xD6
+     ; 0x73
+L28:
+     convert_b
+L29:
+     iftrue              L45
+
+     getlocal1
+     getlocal2
+     equals
+     getlocal            4
+     dup
+     iffalse             L39
+
+     pop
+     getlocal3
+     convert_b
+L39:
+     iftrue              L52
+
+     dup
+     iftrue              L52
+
+     getlocal3
+     iffalse             L52
+
+     pop
+L45:
+     getlex              QName(PackageNamespace(""), "Math")
+     getlocal1
+     getlocal2
+     subtract
+     callproperty        QName(PackageNamespace(""), "abs"), 1
+     getlex              QName(PrivateNamespace("*", "_-Ft:_-GR/class"), "_-2v")
+     lessthan
+L52:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "clamp") flag FINAL dispid 10
+  method
+   refid "_-Ft:_-GR/class/clamp"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L13
+
+     ; 0x08
+     ; 0x04
+     ; 0x73
+     ; 0xA8
+     ; 0xC3
+     ; 0x04
+     ; 0xB0
+     ; 0xC3
+     ; 0x02
+L13:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     iffalse             L72
+
+     getlocal1
+     getlocal            5
+     iftrue              L80
+
+     getlocal2
+     getlocal            5
+     iftrue              L81
+
+     ifnlt               L72
+
+     getlocal            5
+     iftrue              L72
+
+     getlocal2
+     getlocal            5
+     dup
+     iffalse             L43
+
+     jump                L40
+
+     ; 0x94
+     ; 0x04
+     ; 0xA8
+     ; 0xD2
+     ; 0xC1
+     ; 0xC5
+     ; 0xC2
+     ; 0x04
+L40:
+     pop
+     getlocal3
+     convert_b
+L43:
+     iftrue              L94
+
+     returnvalue
+
+     ; 0x62
+     ; 0x05
+     ; 0x2A
+     ; 0x12
+     ; 0x10
+     ; 0x00
+     ; 0x00
+     ; 0x29
+     ; 0xD3
+     ; 0x76
+     ; 0x10
+     ; 0x09
+     ; 0x00
+     ; 0x00
+     ; 0xD3
+     ; 0xB0
+     ; 0xC2
+     ; 0x03
+     ; 0x97
+     ; 0x94
+     ; 0x03
+     ; 0x92
+     ; 0x04
+     ; 0x11
+     ; 0x22
+     ; 0x00
+     ; 0x00
+L72:
+     getlocal1
+     getlocal            5
+     dup
+     iffalse             L79
+
+     pop
+     getlocal1
+     convert_b
+L79:
+     iftrue              L92
+
+L80:
+     getlocal3
+L81:
+     ifngt               L93
+
+     getlocal            5
+     dup
+     iffalse             L88
+
+     pop
+     getlocal1
+     convert_b
+L88:
+     iftrue              L93
+
+     getlocal3
+     getlocal            4
+     iffalse             L94
+
+L92:
+     returnvalue
+
+L93:
+     getlocal1
+L94:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-BT") flag FINAL dispid 11
+  method
+   refid "_-Ft:_-GR/class/_-BT"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "uint")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 5
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L13
+
+     ; 0x1F
+     ; 0x94
+     ; 0x02
+     ; 0xD3
+     ; 0xC1
+     ; 0x92
+     ; 0x02
+     ; 0x08
+     ; 0x03
+L13:
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     pushbyte            1
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     pushdouble          0.5
+     subtract
+     getlocal            4
+     dup
+     jump                L32
+
+     ; 0xC3
+     ; 0x02
+     ; 0x92
+     ; 0x03
+     ; 0xC6
+     ; 0xA4
+     ; 0x07
+     ; 0x77
+L32:
+     iffalse             L36
+
+     pop
+     getlocal2
+     convert_b
+L36:
+     iftrue              L48
+
+     getlocal2
+     multiply
+     getlocal3
+     dup
+     iftrue              L45
+
+     pop
+     getlocal2
+     convert_b
+L45:
+     iffalse             L48
+
+     pushdouble          0.01
+     multiply
+L48:
+     add
+     getlocal            4
+     dup
+     iffalse             L55
+
+     pop
+     getlocal2
+     convert_b
+L55:
+     iftrue              L58
+
+     getlocal1
+     multiply
+L58:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-1C") flag FINAL dispid 12
+  method
+   refid "_-Ft:_-GR/class/_-1C"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "uint")
+   body
+    maxstack 6
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xD7
+     ; 0x29
+     ; 0xAB
+     ; 0xC3
+     ; 0x03
+     ; 0xD3
+     ; 0x91
+L11:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iftrue              L85
+
+     getlocal1
+     getlocal3
+     dup
+     iffalse             L24
+
+     pop
+     getlocal0
+     convert_b
+L24:
+     iftrue              L74
+
+     pushdouble          0.4999
+     getlocal            4
+     dup
+     iftrue              L32
+
+     pop
+     getlocal1
+     convert_b
+L32:
+     iffalse             L75
+
+     subtract
+     getlocal3
+     jump                L44
+
+     ; 0xC3
+     ; 0x03
+     ; 0x1D
+     ; 0x92
+     ; 0x03
+     ; 0x28
+     ; 0x75
+     ; 0xD7
+L44:
+     dup
+     iffalse             L49
+
+     pop
+     getlocal1
+     convert_b
+L49:
+     iftrue              L84
+
+     convert_d
+     getlocal3
+     iftrue              L74
+
+     setlocal1
+
+     getlocal            4
+     iffalse             L85
+
+     getlocal2
+     getlocal3
+     dup
+     iffalse             L73
+
+     pop
+     getlocal1
+     jump                L72
+
+     ; 0x77
+     ; 0x85
+     ; 0x08
+     ; 0x03
+     ; 0x21
+     ; 0x94
+     ; 0x03
+     ; 0x92
+     ; 0x03
+L72:
+     convert_b
+L73:
+     iftrue              L83
+
+L74:
+     pushdouble          0.4999
+L75:
+     add
+     getlocal3
+     dup
+     iffalse             L82
+
+     pop
+     getlocal1
+     convert_b
+L82:
+     iftrue              L84
+
+L83:
+     convert_d
+L84:
+     setlocal2
+
+L85:
+     getlex              QName(PackageNamespace(""), "Math")
+     getlocal1
+     getlocal2
+     getlocal1
+     subtract
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     multiply
+     add
+     callproperty        QName(PackageNamespace(""), "round"), 1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-NC") flag FINAL dispid 13
+  method
+   refid "_-Ft:_-GR/class/_-NC"
+   param QName(PackageNamespace(""), "Array")
+   body
+    maxstack 6
+    localcount 2
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     jump                L10
+
+     ; 0x29
+     ; 0xD0
+     ; 0x95
+     ; 0xD0
+     ; 0xC7
+     ; 0x73
+L10:
+     getlex              QName(PackageNamespace(""), "Math")
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "length")
+     multiply
+     callproperty        QName(PackageNamespace(""), "floor"), 1
+     getproperty         MultinameL([PrivateNamespace("*", "_-Ft:_-GR/class"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:_-GR/class/_-NC"), PackageNamespace("_-Ft"), PackageInternalNs("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Nd"), StaticProtectedNs("_-Nd")])
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-9v") flag FINAL dispid 14
+  method
+   refid "_-Ft:_-GR/class/_-9v"
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L11
+
+     ; 0x2B
+     ; 0xD0
+     ; 0xAA
+     ; 0x1D
+     ; 0xC2
+     ; 0x02
+     ; 0xA0
+L11:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     pushshort           360
+     jump                L25
+
+     ; 0x82
+     ; 0xD2
+     ; 0xC3
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0x85
+     ; 0xA3
+L25:
+     modulo
+     getlocal3
+     iftrue              L46
+
+     pushshort           360
+     getlocal3
+     dup
+     iffalse             L35
+
+     pop
+     getlocal0
+     convert_b
+L35:
+     iftrue              L45
+
+     add
+     getlocal2
+     dup
+     iftrue              L43
+
+     pop
+     getlocal1
+     convert_b
+L43:
+     iffalse             L46
+
+     pushshort           360
+L45:
+     modulo
+L46:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-PX") flag FINAL dispid 15
+  method
+   refid "_-Ft:_-GR/class/_-PX"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 6
+    localcount 6
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L12
+
+     ; 0x92
+     ; 0x04
+     ; 0x92
+     ; 0x04
+     ; 0x91
+     ; 0xD6
+     ; 0x64
+     ; 0x1C
+L12:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     findpropstrict      QName(PackageNamespace(""), "int")
+     findpropstrict      QName(PackageNamespace(""), "_-9v")
+     getlocal1
+     callproperty        QName(PackageNamespace(""), "_-9v"), 1
+     getlocal2
+     pushbyte            2
+     divide
+     add
+     getlocal2
+     divide
+     callproperty        QName(PackageNamespace(""), "int"), 1
+     getlocal2
+     jump                L35
+
+     ; 0x27
+     ; 0x87
+     ; 0x96
+     ; 0x08
+     ; 0x03
+     ; 0x82
+     ; 0xC1
+L35:
+     multiply
+     convert_i
+     setlocal3
+
+     getlocal            5
+     dup
+     iffalse             L55
+
+     pop
+     getlocal0
+     convert_b
+     jump                L55
+
+     ; 0x23
+     ; 0x92
+     ; 0x02
+     ; 0x63
+     ; 0x04
+     ; 0x87
+     ; 0xC2
+     ; 0x03
+     ; 0xC3
+     ; 0x02
+L55:
+     iftrue              L68
+
+     getlocal3
+     getlocal            5
+     dup
+     iffalse             L63
+
+     pop
+     getlocal0
+     convert_b
+L63:
+     iftrue              L76
+
+     pushshort           360
+     ifne                L77
+
+     getlocal            5
+     iftrue              L77
+
+L68:
+     pushbyte            0
+     getlocal            5
+     dup
+     iffalse             L75
+
+     pop
+     getlocal3
+     convert_b
+L75:
+     iftrue              L78
+
+L76:
+     setlocal3
+
+L77:
+     getlocal3
+L78:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "default") flag FINAL dispid 16
+  method
+   refid "_-Ft:_-GR/class/default"
+   param QName(PackageNamespace("flash.geom"), "Rectangle")
+   param QName(PackageNamespace("flash.geom"), "Point")
+   returns QName(PackageNamespace("flash.geom"), "Point")
+   body
+    maxstack 7
+    localcount 14
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            12
+
+     jump                L11
+
+     ; 0xC7
+     ; 0x92
+     ; 0x03
+     ; 0x29
+     ; 0x85
+     ; 0xC5
+     ; 0x82
+L11:
+     setlocal            13
+
+     getlocal0
+     pushscope
+
+     pushnan
+     setlocal            8
+
+     pushnan
+     setlocal            9
+
+     pushnan
+     setlocal            11
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "x")
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "width")
+     pushdouble          0.5
+     multiply
+     add
+     convert_d
+     setlocal3
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "y")
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "height")
+     pushdouble          0.5
+     multiply
+     add
+     convert_d
+     setlocal            4
+
+     pushbyte            1
+     convert_d
+     setlocal            5
+
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "x")
+     getlocal3
+     subtract
+     getlocal            13
+     dup
+     iffalse             L51
+
+     pop
+     getlocal3
+     convert_b
+L51:
+     iftrue              L53
+
+     convert_d
+L53:
+     setlocal            6
+
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "y")
+     getlocal            4
+     subtract
+     getlocal            12
+     iffalse             L61
+
+     convert_d
+L61:
+     setlocal            7
+
+     pushbyte            0
+     convert_u
+     setlocal            10
+
+     jump                L275
+
+L66:
+     label
+     getlocal            10
+     getlocal            13
+     iftrue              L179
+
+     pushbyte            0
+     getlocal            13
+     iftrue              L113
+
+     ifne                L104
+
+     getlocal            6
+     getlocal            13
+     iftrue              L144
+
+     negate
+     convert_d
+     getlocal            12
+     dup
+     iftrue              L85
+
+     pop
+     getlocal1
+     convert_b
+L85:
+     iffalse             L145
+
+     setlocal            8
+
+     getlocal            12
+     iffalse             L214
+
+     getlocal3
+     getlocal            12
+     iffalse             L191
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "x")
+     subtract
+     convert_d
+     setlocal            9
+
+     getlocal            13
+     dup
+     iffalse             L103
+
+     pop
+     getlocal3
+     convert_b
+L103:
+     iftrue              L192
+
+L104:
+     getlocal            10
+     pushbyte            1
+     getlocal            12
+     dup
+     iftrue              L112
+
+     pop
+     getlocal2
+     convert_b
+L112:
+     iffalse             L187
+
+L113:
+     ifne                L146
+
+     getlocal            13
+     iftrue              L200
+
+     getlocal            6
+     convert_d
+     getlocal            13
+     dup
+     iffalse             L124
+
+     pop
+     getlocal1
+     convert_b
+L124:
+     iftrue              L235
+
+     setlocal            8
+
+     getlocal            12
+     iffalse             L188
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "right")
+     getlocal3
+     subtract
+     getlocal            13
+     jump                L143
+
+     ; 0xC3
+     ; 0x08
+     ; 0x26
+     ; 0xC3
+     ; 0x09
+     ; 0x96
+     ; 0x90
+     ; 0x62
+     ; 0x08
+L143:
+     iftrue              L196
+
+L144:
+     convert_d
+L145:
+     setlocal            9
+
+L146:
+     getlocal            10
+     getlocal            13
+     iftrue              L267
+
+     pushbyte            2
+     getlocal            12
+     iffalse             L187
+
+     ifne                L176
+
+     getlocal            12
+     dup
+     iftrue              L159
+
+     pop
+     getlocal2
+     convert_b
+L159:
+     iffalse             L245
+
+     getlocal            7
+     convert_d
+     setlocal            8
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "bottom")
+     getlocal            4
+     subtract
+     convert_d
+     setlocal            9
+
+     getlocal            12
+     dup
+     iftrue              L175
+
+     pop
+     getlocal2
+     convert_b
+L175:
+     iffalse             L278
+
+L176:
+     getlocal            10
+     getlocal            12
+     iffalse             L267
+
+L179:
+     pushbyte            3
+     getlocal            12
+     dup
+     iftrue              L186
+
+     pop
+     getlocal1
+     convert_b
+L186:
+     iffalse             L277
+
+L187:
+     ifne                L200
+
+L188:
+     getlocal            7
+     negate
+     convert_d
+L191:
+     setlocal            8
+
+L192:
+     getlocal            4
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "y")
+     subtract
+L196:
+     convert_d
+     setlocal            9
+
+     getlocal            12
+     iffalse             L278
+
+L200:
+     getlocal            9
+     getlocal            8
+     getlocal            13
+     dup
+     iffalse             L208
+
+     pop
+     getlocal2
+     convert_b
+L208:
+     iftrue              L236
+
+     divide
+     convert_d
+     getlocal            12
+     iffalse             L215
+
+     setlocal            11
+
+L214:
+     getlocal            8
+L215:
+     pushbyte            0
+     greaterthan
+     getlocal            13
+     dup
+     iffalse             L223
+
+     pop
+     getlocal0
+     convert_b
+L223:
+     iftrue              L233
+
+     dup
+     iffalse             L237
+
+     getlocal            13
+     dup
+     iffalse             L232
+
+     pop
+     getlocal2
+     convert_b
+L232:
+     iftrue              L237
+
+L233:
+     pop
+     getlocal            11
+L235:
+     getlocal            5
+L236:
+     lessthan
+L237:
+     iffalse             L255
+
+     getlocal            13
+     dup
+     iffalse             L244
+
+     pop
+     getlocal2
+     convert_b
+L244:
+     iftrue              L255
+
+L245:
+     getlocal            11
+     convert_d
+     setlocal            5
+
+     getlocal            13
+     dup
+     iffalse             L254
+
+     pop
+     getlocal2
+     convert_b
+L254:
+     iftrue              L278
+
+L255:
+     getlocal            10
+     increment
+     convert_u
+     jump                L267
+
+     ; 0xC7
+     ; 0xC2
+     ; 0x0A
+     ; 0x1C
+     ; 0xD7
+     ; 0x62
+     ; 0x06
+     ; 0xD7
+L267:
+     setlocal            10
+
+     getlocal            12
+     dup
+     iftrue              L274
+
+     pop
+     getlocal0
+     convert_b
+L274:
+     iffalse             L278
+
+L275:
+     getlocal            10
+     pushbyte            4
+L277:
+     iflt                L66
+
+L278:
+     findpropstrict      QName(PackageNamespace("flash.geom"), "Point")
+     getlocal3
+     getlocal            5
+     getlocal            6
+     multiply
+     add
+     getlocal            4
+     getlocal            5
+     getlocal            7
+     multiply
+     add
+     constructprop       QName(PackageNamespace("flash.geom"), "Point"), 2
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

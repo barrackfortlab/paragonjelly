@@ -1,0 +1,131 @@
+class
+ refid "_-P6:ParticleEffects/ParticleColorInitializer"
+ instance QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer")
+  extends QName(PackageNamespace("_-F2"), "_-Bo")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("ParticleEffects.as$140:ParticleColorInitializer")
+  iinit
+   refid "_-P6:ParticleEffects/ParticleColorInitializer/instance/init"
+   param QName(PackageNamespace(""), "uint")
+   body
+    maxstack 2
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), "_color")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), "_color") type QName(PackageNamespace(""), "uint") end
+  trait getter QName(PackageNamespace(""), "color")
+   method
+    refid "_-P6:ParticleEffects/ParticleColorInitializer/instance/color/getter"
+    returns QName(PackageNamespace(""), "uint")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), "_color")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "color")
+   method
+    refid "_-P6:ParticleEffects/ParticleColorInitializer/instance/color/setter"
+    param QName(PackageNamespace(""), "uint")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), "_color")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "initialize") flag OVERRIDE
+   method
+    refid "_-P6:ParticleEffects/ParticleColorInitializer/instance/initialize"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      getlex              QName(PackageNamespace(""), "break")
+      istypelate
+      iffalse             L14
+
+      getlex              QName(PackageNamespace("_-Ft"), "_-Mu")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      getproperty         Multiname("color", [PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), PackageNamespace(""), PrivateNamespace("*", "_-P6:ParticleEffects"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("ParticleEffects.as$140:ParticleColorInitializer"), StaticProtectedNs("ParticleEffects.as$140:ParticleColorInitializer"), StaticProtectedNs("_-Mv")])
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), "_color")
+      callpropvoid        QName(PackageNamespace(""), "_-9L"), 2
+
+L14:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      pushtrue
+      setproperty         Multiname("cacheAsBitmap", [PrivateNamespace("*", "_-P6:ParticleEffects/ParticleColorInitializer/instance"), PackageNamespace(""), PrivateNamespace("*", "_-P6:ParticleEffects"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("ParticleEffects.as$140:ParticleColorInitializer"), StaticProtectedNs("ParticleEffects.as$140:ParticleColorInitializer"), StaticProtectedNs("_-Mv")])
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-P6:ParticleEffects/ParticleColorInitializer/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

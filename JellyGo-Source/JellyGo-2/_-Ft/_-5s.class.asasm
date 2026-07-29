@@ -1,0 +1,337 @@
+class
+ refid "_-Ft:_-5s"
+ instance QName(PackageNamespace("_-Ft"), "_-5s")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-4x")
+  iinit
+   refid "_-Ft:_-5s/instance/init"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "void")
+   flag HAS_OPTIONAL
+   optional Integer(0)
+   optional Integer(0)
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xD2
+     ; 0x91
+     ; 0xD2
+     ; 0x21
+     ; 0xD3
+     ; 0xC3
+     ; 0x02
+L11:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iftrue              L44
+
+     jump                L25
+
+     ; 0xD6
+     ; 0xD2
+     ; 0x94
+     ; 0x02
+     ; 0x1D
+     ; 0xA7
+     ; 0xA5
+L25:
+     getlocal0
+     constructsuper      0
+
+     getlocal3
+     dup
+     iffalse             L33
+
+     pop
+     getlocal0
+     convert_b
+L33:
+     iftrue              L44
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "x")
+
+     getlocal            4
+     dup
+     iftrue              L43
+
+     pop
+     getlocal2
+     convert_b
+L43:
+     iffalse             L47
+
+L44:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "y")
+
+L47:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "x") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PackageNamespace(""), "y") type QName(PackageNamespace(""), "int") end
+  trait method QName(PackageNamespace(""), "_-Ln")
+   method
+    refid "_-Ft:_-5s/instance/_-Ln"
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x82
+      ; 0xAF
+      ; 0xC2
+      ; 0x03
+      ; 0xD2
+      ; 0xAF
+      ; 0xC2
+      ; 0x02
+L12:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      jump                L26
+
+      ; 0xC0
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0x70
+      ; 0xC2
+      ; 0x03
+      ; 0xD2
+L26:
+      getlocal3
+      dup
+      iffalse             L32
+
+      pop
+      getlocal2
+      convert_b
+L32:
+      iftrue              L46
+
+      getlocal0
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal            4
+      dup
+      iftrue              L42
+
+      pop
+      getlocal0
+      convert_b
+L42:
+      iffalse             L46
+
+      getlocal0
+      getlocal2
+      setproperty         QName(PackageNamespace(""), "y")
+
+L46:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-2G")
+   method
+    refid "_-Ft:_-5s/instance/_-2G"
+    param QName(PackageNamespace("_-Ft"), "_-5s")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x75
+      ; 0xD6
+      ; 0x29
+      ; 0xD2
+      ; 0xB0
+      ; 0xAE
+L10:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      iftrue              L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iffalse             L63
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      jump                L31
+
+      ; 0x2A
+      ; 0xB1
+      ; 0x77
+      ; 0x96
+      ; 0xC2
+      ; 0x02
+      ; 0xD2
+L31:
+      getlocal3
+      iffalse             L65
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal3
+      dup
+      jump                L45
+
+      ; 0xAF
+      ; 0xD6
+      ; 0x85
+      ; 0x92
+      ; 0x02
+      ; 0x74
+      ; 0x93
+L45:
+      iftrue              L49
+
+      pop
+      getlocal3
+      convert_b
+L49:
+      iffalse             L67
+
+      equals
+      getlocal3
+      dup
+      iftrue              L57
+
+      pop
+      getlocal2
+      convert_b
+L57:
+      iffalse             L68
+
+      dup
+      iffalse             L68
+
+      getlocal3
+      iffalse             L68
+
+      pop
+L63:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+L65:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+L67:
+      equals
+L68:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "offset")
+   method
+    refid "_-Ft:_-5s/instance/offset"
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace("_-Ft"), "_-5s")
+    body
+     maxstack 6
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-5s")
+      jump                L10
+
+      ; 0xD6
+      ; 0xA2
+      ; 0xC4
+      ; 0xD1
+      ; 0xA5
+      ; 0x57
+L10:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal1
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal2
+      add
+      constructprop       QName(PackageNamespace("_-Ft"), "_-5s"), 2
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:_-5s/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

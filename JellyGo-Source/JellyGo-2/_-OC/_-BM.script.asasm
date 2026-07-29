@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-OC:_-BM/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-BM", [PackageNamespace("_-OC")])
+    pushnull
+    newclass            "_-OC:_-BM"
+    initproperty        QName(PackageNamespace("_-OC"), "_-BM")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-OC"), "_-BM")
+  #include "_-BM.class.asasm"
+ end ; trait
+end ; script

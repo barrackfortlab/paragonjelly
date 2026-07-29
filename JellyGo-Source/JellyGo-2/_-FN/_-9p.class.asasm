@@ -1,0 +1,478 @@
+class
+ refid "_-FN:_-9p"
+ instance QName(PackageNamespace("_-FN"), "_-9p")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-QU")
+  iinit
+   refid "_-FN:_-9p/instance/init"
+   param QName(PackageNamespace("_-LN"), "_-8D")
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace("_-Ft"), "EventListenerManager")
+   body
+    maxstack 7
+    localcount 7
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L13
+
+     ; 0xAE
+     ; 0x63
+     ; 0x04
+     ; 0x57
+     ; 0x94
+     ; 0x04
+     ; 0x92
+     ; 0x02
+     ; 0xA2
+L13:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "stats")
+
+     getlocal            6
+     iftrue              L66
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "screen")
+
+     getlocal0
+     getlocal3
+     initproperty        QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music")
+
+     getlocal2
+     getproperty         Multiname("sound_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "sound")
+     setproperty         Multiname("selected", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+
+     getlocal2
+     getproperty         Multiname("music_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "music")
+     setproperty         Multiname("selected", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+
+     getlocal            4
+     getlocal2
+     jump                L49
+
+     ; 0xC3
+     ; 0x05
+     ; 0x97
+     ; 0xC7
+     ; 0xD7
+     ; 0xD3
+     ; 0x20
+L49:
+     getproperty         Multiname("sound_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "CLICK")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "_-Q3")
+     callpropvoid        QName(PackageNamespace(""), "add"), 3
+
+     getlocal            4
+     getlocal2
+     getproperty         Multiname("music_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "CLICK")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "_-Hy")
+     callpropvoid        QName(PackageNamespace(""), "add"), 3
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "music")
+     iffalse             L104
+
+L66:
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+     getproperty         QName(PackageNamespace(""), "manager")
+     getlocal            5
+     iffalse             L100
+
+     jump                L81
+
+     ; 0x94
+     ; 0x03
+     ; 0x08
+     ; 0x05
+     ; 0xB1
+     ; 0x94
+     ; 0x02
+     ; 0xC2
+     ; 0x02
+     ; 0xA7
+L81:
+     getlocal3
+     getlocal            6
+     iftrue              L101
+
+     pushbyte            0
+     getlocal            5
+     iffalse             L102
+
+     dup
+     getlocal            6
+     dup
+     iffalse             L94
+
+     pop
+     getlocal1
+     convert_b
+L94:
+     iftrue              L103
+
+     getlex              QName(PackageNamespace(""), "int")
+     getproperty         QName(PackageNamespace(""), "MAX_VALUE")
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 4
+
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+     getproperty         QName(PackageNamespace(""), "manager")
+L100:
+     getlocal3
+L101:
+     pushbyte            1
+L102:
+     pushbyte            5
+L103:
+     callpropvoid        QName(PackageNamespace(""), "_-66"), 3
+
+L104:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "stats") type QName(PackageNamespace("_-LN"), "_-8D") end
+  trait slot QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "screen") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music") type QName(PackageNamespace(""), "String") end
+  trait method QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "_-Q3")
+   method
+    refid "_-FN:_-9p/instance/_-FN:_-9p/instance/_-Q3"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x92
+      ; 0x03
+      ; 0xD6
+      ; 0xD7
+      ; 0xC2
+      ; 0x03
+      ; 0x92
+      ; 0x02
+      ; 0x75
+L13:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      iffalse             L56
+
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "stats")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "screen")
+      jump                L32
+
+      ; 0xD7
+      ; 0xC3
+      ; 0x03
+      ; 0xD2
+      ; 0xA5
+      ; 0xC1
+      ; 0xD2
+L32:
+      getproperty         Multiname("sound_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+      getproperty         Multiname("selected", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+      dup
+      setlocal2
+
+      setproperty         QName(PackageNamespace(""), "sound")
+
+      jump                L46
+
+      ; 0xA8
+      ; 0xD3
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x03
+      ; 0x57
+      ; 0xC0
+L46:
+      getlocal2
+      kill                2
+      setproperty         QName(PackageNamespace(""), "enabled")
+
+      getlocal            4
+      dup
+      iftrue              L55
+
+      pop
+      getlocal2
+      convert_b
+L55:
+      iffalse             L69
+
+L56:
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getproperty         QName(PackageNamespace(""), "enabled")
+      iffalse             L69
+
+      getlocal3
+      dup
+      iffalse             L65
+
+      pop
+      getlocal0
+      convert_b
+L65:
+      iftrue              L69
+
+      getlocal0
+      getlocal1
+      callpropvoid        QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "_-Hy"), 1
+
+L69:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "_-Hy")
+   method
+    refid "_-FN:_-9p/instance/_-FN:_-9p/instance/_-Hy"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0x76
+      ; 0xC3
+      ; 0x02
+      ; 0x1D
+      ; 0xD2
+      ; 0xD2
+      ; 0xD6
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iffalse             L32
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "stats")
+      getlocal3
+      iffalse             L28
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "screen")
+      getproperty         Multiname("music_btn", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+      getproperty         Multiname("selected", [PrivateNamespace("*", "_-FN:_-9p/instance#0"), PrivateNamespace("*", "_-FN:_-9p/instance#1"), PackageNamespace(""), PackageNamespace("_-FN"), PackageInternalNs("_-FN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QU"), StaticProtectedNs("_-QU")])
+      setproperty         QName(PackageNamespace(""), "music")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "stats")
+L28:
+      getproperty         QName(PackageNamespace(""), "music")
+      iffalse             L115
+
+      getlocal2
+      iftrue              L63
+
+L32:
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getproperty         QName(PackageNamespace(""), "manager")
+      getlocal2
+      iftrue              L67
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music")
+      getlocal2
+      dup
+      iffalse             L44
+
+      pop
+      getlocal3
+      convert_b
+L44:
+      iftrue              L102
+
+      pushbyte            1
+      getlocal2
+      iftrue              L79
+
+      pushbyte            0
+      jump                L58
+
+      ; 0xC3
+      ; 0x02
+      ; 0xD6
+      ; 0xB3
+      ; 0xD2
+      ; 0x94
+      ; 0x02
+      ; 0x30
+L58:
+      getlex              QName(PackageNamespace(""), "int")
+      getproperty         QName(PackageNamespace(""), "MAX_VALUE")
+      callpropvoid        QName(PackageNamespace(""), "playSound"), 4
+
+      getlocal3
+      iffalse             L114
+
+L63:
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getproperty         QName(PackageNamespace(""), "manager")
+      getlocal3
+      iffalse             L117
+
+L67:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music")
+      getlocal2
+      iftrue              L102
+
+      pushbyte            0
+      getlocal3
+      dup
+      iftrue              L78
+
+      pop
+      getlocal2
+      convert_b
+L78:
+      iffalse             L105
+
+L79:
+      callpropvoid        QName(PackageNamespace(""), "_-Eb"), 2
+
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getproperty         QName(PackageNamespace(""), "manager")
+      getlocal3
+      dup
+      iftrue              L88
+
+      pop
+      getlocal1
+      convert_b
+L88:
+      iffalse             L117
+
+      getlocal0
+      jump                L99
+
+      ; 0xA1
+      ; 0xC2
+      ; 0x02
+      ; 0xD0
+      ; 0xC3
+      ; 0x02
+      ; 0xD6
+      ; 0xA1
+L99:
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music")
+      getlocal3
+      iffalse             L119
+
+L102:
+      pushbyte            1
+      getlocal3
+      iffalse             L120
+
+L105:
+      pushdouble          0.5
+      getlocal3
+      dup
+      iftrue              L112
+
+      pop
+      getlocal2
+      convert_b
+L112:
+      iffalse             L121
+
+      callpropvoid        QName(PackageNamespace(""), "_-66"), 3
+
+L114:
+      jump                L122
+
+L115:
+      getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+      getproperty         QName(PackageNamespace(""), "manager")
+L117:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-FN:_-9p/instance#0"), "music")
+L119:
+      pushbyte            0
+L120:
+      pushdouble          0.5
+L121:
+      callpropvoid        QName(PackageNamespace(""), "_-66"), 3
+
+L122:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-FN:_-9p/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

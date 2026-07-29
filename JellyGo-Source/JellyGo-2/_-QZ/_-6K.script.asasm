@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-QZ:_-6K/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-6K", [PackageNamespace("_-QZ")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-QZ:_-6K"
+    popscope
+    initproperty        QName(PackageNamespace("_-QZ"), "_-6K")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-QZ"), "_-6K")
+  #include "_-6K.class.asasm"
+ end ; trait
+end ; script

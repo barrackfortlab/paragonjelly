@@ -1,0 +1,65 @@
+script
+ sinit
+  refid "_-P6:ParticleEffects/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 8
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("ParticleEffects", [PackageNamespace("_-P6")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.display"), "DisplayObject")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.display"), "InteractiveObject")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.display"), "DisplayObjectContainer")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.display"), "Sprite")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.display"), "Sprite")
+    newclass            "_-P6:ParticleEffects"
+    popscope
+    popscope
+    popscope
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-P6"), "ParticleEffects")
+
+    findpropstrict      Multiname("ParticleColorInitializer", [PrivateNamespace("*", "_-P6:ParticleEffects")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    newclass            "_-P6:ParticleEffects/ParticleColorInitializer"
+    popscope
+    popscope
+    initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-P6"), "ParticleEffects")
+  #include "ParticleEffects.class.asasm"
+ end ; trait
+ trait class QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer")
+  #include "ParticleEffects/ParticleColorInitializer.class.asasm"
+ end ; trait
+end ; script

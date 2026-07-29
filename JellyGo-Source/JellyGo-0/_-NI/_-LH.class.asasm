@@ -1,0 +1,353 @@
+class
+ refid "_-NI:_-LH"
+ instance QName(PackageNamespace("_-NI"), "_-LH")
+  extends QName(PackageNamespace("flash.display"), "Sprite")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-t")
+  iinit
+   refid "_-NI:_-LH/instance/init"
+   param QName(PackageNamespace(""), "String")
+   body
+    maxstack 5
+    localcount 4
+    initscopedepth 9
+    maxscopedepth 10
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L10
+
+     ; 0x93
+     ; 0xD6
+     ; 0x95
+     ; 0x29
+     ; 0xA9
+     ; 0xD0
+L10:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iffalse             L28
+
+     pop
+     getlocal0
+     convert_b
+     jump                L28
+
+     ; 0x30
+     ; 0x92
+     ; 0x02
+     ; 0xC6
+     ; 0x20
+     ; 0xC4
+     ; 0xC3
+     ; 0x02
+L28:
+     iftrue              L48
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iftrue              L37
+
+     pop
+     getlocal0
+     convert_b
+L37:
+     iffalse             L48
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-SV")
+
+     getlocal3
+     dup
+     iffalse             L47
+
+     pop
+     getlocal2
+     convert_b
+L47:
+     iftrue              L54
+
+L48:
+     findpropstrict      QName(PackageNamespace(""), "addEventListener")
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "ADDED")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "addedHandler")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+L54:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq") type QName(PackageNamespace("flash.display"), "Loader") end
+  trait slot QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-SV") type QName(PackageNamespace(""), "String") end
+  trait method QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "addedHandler")
+   method
+    refid "_-NI:_-LH/instance/_-NI:_-LH/instance/addedHandler"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 9
+     maxscopedepth 10
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0xC2
+      ; 0x03
+      ; 0xD3
+      ; 0x62
+      ; 0x04
+      ; 0x1C
+      ; 0xD6
+      ; 0x92
+      ; 0x03
+L13:
+      setlocal            4
+
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      dup
+      iftrue              L23
+
+      pop
+      getlocal3
+      convert_b
+L23:
+      iffalse             L37
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ADDED")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "addedHandler")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal            4
+      dup
+      iffalse             L36
+
+      pop
+      getlocal1
+      convert_b
+L36:
+      iftrue              L40
+
+L37:
+      getlex              QName(PackageNamespace("flash.system"), "Security")
+      pushstring          "server.cpmstar.com"
+      callpropvoid        QName(PackageNamespace(""), "allowDomain"), 1
+
+L40:
+      pushstring          "http://server.cpmstar.com/adviewas3.swf"
+      setlocal2
+
+      getlex              QName(PackageNamespace(""), "parent")
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObjectContainer")
+      setlocal3
+
+      getlocal            4
+      dup
+      iffalse             L51
+
+      pop
+      getlocal2
+      convert_b
+L51:
+      iftrue              L137
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "Loader")
+      constructprop       QName(PackageNamespace("flash.display"), "Loader"), 0
+      initproperty        QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq")
+
+      jump                L69
+
+      ; 0x94
+      ; 0x03
+      ; 0x92
+      ; 0x03
+      ; 0x94
+      ; 0x03
+      ; 0x94
+      ; 0x04
+      ; 0x94
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L69:
+      getlocal            5
+      dup
+      iftrue              L75
+
+      pop
+      getlocal0
+      convert_b
+L75:
+      iffalse             L133
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq")
+      getproperty         QName(PackageNamespace(""), "contentLoaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "INIT")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-FC")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal            5
+      dup
+      iftrue              L90
+
+      pop
+      getlocal3
+      convert_b
+L90:
+      iffalse             L133
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq")
+      getproperty         QName(PackageNamespace(""), "contentLoaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-FC")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal            5
+      dup
+      iftrue              L114
+
+      pop
+      getlocal2
+      convert_b
+      jump                L114
+
+      ; 0x62
+      ; 0x04
+      ; 0x1C
+      ; 0x92
+      ; 0x02
+      ; 0xC6
+      ; 0x29
+      ; 0x20
+L114:
+      iffalse             L133
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq")
+      findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+      getlocal2
+      pushstring          "?contentspotid="
+      add
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-SV")
+      add
+      constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 1
+      callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+      getlocal            5
+      dup
+      iftrue              L132
+
+      pop
+      getlocal3
+      convert_b
+L132:
+      iffalse             L137
+
+L133:
+      findpropstrict      QName(PackageNamespace(""), "addChild")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-Cq")
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+L137:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-NI:_-LH/instance"), "_-FC")
+   method
+    refid "_-NI:_-LH/instance/_-NI:_-LH/instance/_-FC"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 9
+     maxscopedepth 10
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x94
+      ; 0x02
+      ; 0xD2
+      ; 0x75
+      ; 0x08
+      ; 0x02
+      ; 0xD2
+      ; 0x23
+L12:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iftrue              L21
+
+      findpropstrict      QName(PackageNamespace(""), "dispatchEvent")
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L21:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-NI:_-LH/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 8
+   maxscopedepth 9
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

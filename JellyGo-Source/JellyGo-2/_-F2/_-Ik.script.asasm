@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-F2:_-Ik/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    newclass            "_-F2:_-Ik"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-F2"), "_-Ik")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-F2"), "_-Ik") slotid 1
+  #include "_-Ik.class.asasm"
+ end ; trait
+end ; script

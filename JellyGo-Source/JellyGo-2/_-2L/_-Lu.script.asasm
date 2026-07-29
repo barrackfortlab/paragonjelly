@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-2L:_-Lu/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Lu", [PackageNamespace("_-2L")])
+    pushnull
+    newclass            "_-2L:_-Lu"
+    initproperty        QName(PackageNamespace("_-2L"), "_-Lu")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-2L"), "_-Lu")
+  #include "_-Lu.class.asasm"
+ end ; trait
+end ; script

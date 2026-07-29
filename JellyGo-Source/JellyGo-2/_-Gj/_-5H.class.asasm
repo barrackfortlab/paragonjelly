@@ -1,0 +1,28 @@
+class
+ refid "_-Gj:_-5H"
+ instance QName(PackageNamespace("_-Gj"), "_-5H")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-Gj:_-5H/instance/init"
+  end ; method
+  trait method QName(Namespace("_-Kl"), "destroy")
+   method
+    refid "_-Gj:_-5H/instance/_-Kl:destroy"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Gj:_-5H/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

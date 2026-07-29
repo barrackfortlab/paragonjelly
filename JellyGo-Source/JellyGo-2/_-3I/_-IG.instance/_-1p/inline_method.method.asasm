@@ -1,0 +1,29 @@
+method
+ refid "_-3I:_-IG/instance/_-1p/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "int")
+ param TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageNamespace("_-3I"), "_-Aq")>)
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "color")
+   getlex              QName(PackageInternalNs("_-3I"), "color")
+   equals
+   not
+   dup
+   iffalse             L11
+
+   pop
+   getlocal1
+   callproperty        QName(PackageNamespace(""), "_-NM"), 0
+   not
+L11:
+   returnvalue
+  end ; code
+ end ; body
+end ; method

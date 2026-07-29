@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-3I:case /init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("case ", [PackageNamespace("_-3I")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-3I:case "
+    popscope
+    initproperty        QName(PackageNamespace("_-3I"), "case ")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-3I"), "case ")
+  #include "case%20.class.asasm"
+ end ; trait
+end ; script

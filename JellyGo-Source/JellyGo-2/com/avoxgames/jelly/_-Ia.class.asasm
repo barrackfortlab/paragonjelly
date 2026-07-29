@@ -1,0 +1,940 @@
+class
+ refid "com.avoxgames.jelly:_-Ia"
+ instance QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-7K")
+  iinit
+   refid "com.avoxgames.jelly:_-Ia/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xD7
+     ; 0xC5
+     ; 0xA0
+     ; 0xC4
+     ; 0x29
+     ; 0xC7
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal0
+     convert_b
+L19:
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+L22:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "com.avoxgames.jelly:_-Ia/class/init"
+  body
+   maxstack 108
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x26
+    ; 0xB0
+    ; 0x07
+    ; 0xA7
+    ; 0x76
+    ; 0x30
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iffalse             L19
+
+    pop
+    getlocal2
+    convert_b
+L19:
+    iftrue              L249
+
+    findproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), "_-v")
+    pushstring          "menu"
+    pushstring          "dialog.show"
+    getlex              QName(PackageNamespace(""), "_-2h")
+    pushstring          "dialog.hide"
+    getlex              QName(PackageNamespace(""), "_-KB")
+    pushstring          "menu"
+    getlex              QName(PackageNamespace(""), "_-QA")
+    newobject           3
+    pushstring          "level"
+    pushstring          "dialog.show"
+    getlex              QName(PackageNamespace(""), "_-2h")
+    pushstring          "dialog.hide"
+    getlex              QName(PackageNamespace(""), "_-KB")
+    pushstring          "level"
+    getlex              QName(PackageNamespace(""), "_-O7")
+    newobject           3
+    pushstring          "game"
+    pushstring          "building.rejoice"
+    getlex              QName(PackageNamespace(""), "_-63")
+    pushstring          "building.over"
+    getlex              QName(PackageNamespace(""), "_-3a")
+    pushstring          "building.help.1"
+    getlex              QName(PackageNamespace(""), "_-e")
+    pushstring          "building.help.2"
+    getlex              QName(PackageNamespace(""), "_-N6")
+    pushstring          "building.shoot.1"
+    getlex              QName(PackageNamespace(""), "_-P0")
+    pushstring          "building.shoot.2"
+    getlex              QName(PackageNamespace(""), "_-9M")
+    pushstring          "building.fight.1"
+    getlex              QName(PackageNamespace(""), "each")
+    pushstring          "building.fight.2"
+    getlex              QName(PackageNamespace(""), "_-2f")
+    pushstring          "building.upgrade"
+    getlex              QName(PackageNamespace(""), "_-7")
+    pushstring          "building.transform"
+    getlex              QName(PackageNamespace(""), "_-DQ")
+    pushstring          "building.upgrade.arrow"
+    getlex              QName(PackageNamespace(""), "_-7S")
+    pushstring          "building.captured"
+    getlex              QName(PackageNamespace(""), "_-Pv")
+    pushstring          "building.boss"
+    getlex              QName(PackageNamespace(""), "_-2C")
+    pushstring          "bonus.created"
+    getlex              QName(PackageNamespace(""), "_-4t")
+    pushstring          "bonus.activated"
+    getlex              QName(PackageNamespace(""), "_-NY")
+    pushstring          "bonus.landed"
+    getlex              QName(PackageNamespace(""), "_-59")
+    pushstring          "weapon.started"
+    getlex              QName(PackageNamespace(""), "_-KG")
+    pushstring          "weapon.loaded"
+    getlex              QName(PackageNamespace(""), "_-32")
+    pushstring          "weapon.unloaded"
+    getlex              QName(PackageNamespace(""), "_-4n")
+    pushstring          "weapon.charging"
+    getlex              QName(PackageNamespace(""), "_-O0")
+    pushstring          "weapon.freeze"
+    getlex              QName(PackageNamespace(""), "_-JH")
+    pushstring          "weapon.infect"
+    getlex              QName(PackageNamespace(""), "_-Nr")
+    pushstring          "weapon.capture"
+    getlex              QName(PackageNamespace(""), "_-Ag")
+    pushstring          "achievement"
+    getlex              QName(PackageNamespace(""), "_-HD")
+    pushstring          "fort.shoot"
+    getlex              QName(PackageNamespace(""), "_-KW")
+    pushstring          "jelly.burst"
+    getlex              QName(PackageNamespace(""), "_-Gi")
+    pushstring          "good"
+    getlex              QName(PackageNamespace(""), "_-F")
+    pushstring          "error"
+    getlex              QName(PackageNamespace(""), "_-4p")
+    pushstring          "tick"
+    getlex              QName(PackageNamespace(""), "_-Pw")
+    pushstring          "dialog.show"
+    getlex              QName(PackageNamespace(""), "_-2h")
+    pushstring          "dialog.hide"
+    getlex              QName(PackageNamespace(""), "_-KB")
+    pushstring          "restart"
+    getlex              QName(PackageNamespace(""), "_-RG")
+    pushstring          "loop.1"
+    getlex              QName(PackageNamespace(""), "_-1G")
+    pushstring          "loop.2"
+    getlex              QName(PackageNamespace(""), "_-6t")
+    pushstring          "loop.3"
+    getlex              QName(PackageNamespace(""), "_-5d")
+    pushstring          "defeat"
+    getlex              QName(PackageNamespace(""), " each")
+    pushstring          "victory"
+    getlex              QName(PackageNamespace(""), "_-L1")
+    newobject           37
+    pushstring          "buttons"
+    jump                L121
+
+    ; 0xB0
+    ; 0xC1
+    ; 0x2B
+    ; 0x75
+    ; 0xD2
+    ; 0xC5
+L121:
+    pushstring          "start_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "start_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "more_games_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "more_games_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "sponsor_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "sponsor_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "avox_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "avox_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "credits_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "credits_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "highscores_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "highscores_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "play_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "play_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "menu_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "menu_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "achievements_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "achievements_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "scroll_left_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "scroll_left_btn.down"
+    getlex              QName(PackageNamespace(""), "_-5E")
+    pushstring          "scroll_right_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "scroll_right_btn.down"
+    getlex              QName(PackageNamespace(""), "_-71")
+    pushstring          "moregames_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "moregames_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "hats_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "hats_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "close_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "close_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "select_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "select_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "quick_restart_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "quick_restart_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "pause_btn.over"
+    getlex              QName(PackageNamespace(""), "_-QG")
+    pushstring          "pause_btn.down"
+    getlex              QName(PackageNamespace(""), "_-0C")
+    pushstring          "restart_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "restart_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "next_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "next_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "skip_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "skip_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "quit_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "quit_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "resume_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "resume_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "yes_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "yes_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "no_btn.over"
+    getlex              QName(PackageNamespace(""), "_-A6")
+    pushstring          "no_btn.down"
+    getlex              QName(PackageNamespace(""), "_-EK")
+    pushstring          "button.error"
+    getlex              QName(PackageNamespace(""), "_-FW")
+    jump                L226
+
+    ; 0xC1
+    ; 0xA2
+    ; 0xC7
+    ; 0xC1
+    ; 0x85
+    ; 0xA1
+L226:
+    newobject           49
+    pushstring          "story"
+    pushstring          "building.fight.1"
+    getlex              QName(PackageNamespace(""), "each")
+    pushstring          "building.fight.2"
+    getlex              QName(PackageNamespace(""), "_-2f")
+    pushstring          "building.boss"
+    getlex              QName(PackageNamespace(""), "_-2C")
+    pushstring          "weapon.loaded"
+    getlex              QName(PackageNamespace(""), "_-32")
+    pushstring          "weapon.freeze"
+    getlex              QName(PackageNamespace(""), "_-JH")
+    pushstring          "weapon.capture"
+    getlex              QName(PackageNamespace(""), "_-Ag")
+    pushstring          "fort.shoot"
+    getlex              QName(PackageNamespace(""), "_-KW")
+    pushstring          "jelly.burst"
+    getlex              QName(PackageNamespace(""), "_-Gi")
+    pushstring          "music"
+    getlex              QName(PackageNamespace(""), " do")
+    newobject           9
+    newobject           5
+    initproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), "_-v")
+
+L249:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), "_-v") slotid 1 type QName(PackageNamespace(""), "Object") end
+ trait method QName(PackageNamespace(""), "load") flag FINAL dispid 3
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/load"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xC2
+     ; 0x03
+     ; 0xA2
+     ; 0x91
+     ; 0xC4
+     ; 0x08
+     ; 0x02
+     ; 0x76
+L12:
+     setlocal            5
+
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce_s
+     setlocal2
+
+     pushbyte            0
+     setlocal3
+
+     getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), "_-v")
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     jump                L34
+
+     ; 0x29
+     ; 0xC2
+     ; 0x05
+     ; 0x94
+     ; 0x05
+     ; 0x93
+     ; 0x94
+     ; 0x02
+     ; 0x73
+L34:
+     coerce_a
+     setlocal            4
+
+     jump                L70
+
+L37:
+     label
+     getlocal            4
+     getlocal3
+     jump                L51
+
+     ; 0xC3
+     ; 0x02
+     ; 0xC2
+     ; 0x03
+     ; 0xC2
+     ; 0x03
+     ; 0xA0
+     ; 0x92
+     ; 0x05
+     ; 0x76
+L51:
+     nextname
+     coerce_s
+     setlocal2
+
+     getlocal            5
+     dup
+     iffalse             L60
+
+     pop
+     getlocal3
+     convert_b
+L60:
+     iftrue              L70
+
+     getlex              QName(PackageNamespace(""), "manager")
+     getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), "_-v")
+     getlocal1
+     getproperty         MultinameL([PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     getlocal2
+     getproperty         MultinameL([PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     getlocal2
+     callproperty        QName(PackageNamespace(""), "_-HO"), 2
+     iftrue              L70
+
+L70:
+     hasnext2            4, 3
+     iftrue              L37
+
+     kill                4
+     kill                3
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait getter QName(PackageNamespace(""), "enabled") flag FINAL dispid 4
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/enabled/getter"
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 1
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace("flash.media"), "SoundMixer")
+     jump                L10
+
+     ; 0xA4
+     ; 0xA3
+     ; 0x85
+     ; 0xB3
+     ; 0x75
+     ; 0x73
+L10:
+     getproperty         QName(PackageNamespace(""), "soundTransform")
+     getproperty         QName(PackageNamespace(""), "volume")
+     pushdouble          0.1
+     greaterthan
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait setter QName(PackageNamespace(""), "enabled") flag FINAL dispid 5
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/enabled/setter"
+   param QName(PackageNamespace(""), "Boolean")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L15
+
+     ; 0xC2
+     ; 0x02
+     ; 0x94
+     ; 0x02
+     ; 0x08
+     ; 0x02
+     ; 0x08
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0xD7
+L15:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     jump                L28
+
+     ; 0x23
+     ; 0xB1
+     ; 0xD1
+     ; 0xA7
+     ; 0x78
+     ; 0xA8
+L28:
+     iffalse             L32
+
+     pop
+     getlocal3
+     convert_b
+L32:
+     iftrue              L46
+
+     getlex              QName(PackageNamespace("flash.media"), "SoundMixer")
+     findpropstrict      QName(PackageNamespace("flash.media"), "SoundTransform")
+     getlocal1
+     iffalse             L40
+
+     pushbyte            1
+     convert_d
+     jump                L42
+
+L40:
+     pushbyte            0
+     convert_d
+L42:
+     constructprop       QName(PackageNamespace("flash.media"), "SoundTransform"), 1
+     setproperty         QName(PackageNamespace(""), "soundTransform")
+
+     getlocal2
+     iftrue              L50
+
+L46:
+     getlex              QName(PackageNamespace("_-Bw"), "_-I7")
+     callproperty        QName(PackageNamespace(""), "getInstance"), 0
+     getlocal1
+     setproperty         QName(PackageNamespace(""), "enabled")
+
+L50:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-P") flag FINAL dispid 6
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/_-P"
+   param QName(PackageNamespace("flash.display"), "DisplayObjectContainer")
+   param QName(PackageNamespace("_-Ft"), "EventListenerManager")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 6
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L12
+
+     ; 0x91
+     ; 0xC3
+     ; 0x02
+     ; 0x85
+     ; 0x94
+     ; 0x04
+     ; 0x78
+     ; 0x75
+L12:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     pushnull
+     coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+     setlocal            4
+
+     pushbyte            0
+     convert_u
+     setlocal3
+
+     jump                L116
+
+L22:
+     label
+     getlocal1
+     getlocal3
+     callproperty        QName(PackageNamespace(""), "getChildAt"), 1
+     coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+     dup
+     setlocal            4
+
+     getlex              QName(PackageNamespace("flash.display"), "SimpleButton")
+     istypelate
+     getlocal            6
+     iftrue              L42
+
+     dup
+     iftrue              L64
+
+     getlocal            5
+     dup
+     iftrue              L41
+
+     pop
+     getlocal3
+     convert_b
+L41:
+     iffalse             L64
+
+L42:
+     pop
+     getlocal            6
+     dup
+     iffalse             L60
+
+     jump                L57
+
+     ; 0xC2
+     ; 0x02
+     ; 0x73
+     ; 0xAA
+     ; 0x08
+     ; 0x03
+     ; 0x62
+     ; 0x05
+     ; 0x08
+     ; 0x03
+L57:
+     pop
+     getlocal1
+     convert_b
+L60:
+     iftrue              L116
+
+     getlocal            4
+     getlex              QName(PackageNamespace(""), "_-3i")
+     istypelate
+L64:
+     iffalse             L105
+
+     getlocal            6
+     dup
+     iffalse             L71
+
+     pop
+     getlocal2
+     convert_b
+L71:
+     iftrue              L116
+
+     getlocal2
+     getlocal            4
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+     getlex              QName(PackageNamespace(""), "true ")
+     callpropvoid        QName(PackageNamespace(""), "add"), 3
+
+     getlocal            5
+     dup
+     iftrue              L84
+
+     pop
+     getlocal1
+     convert_b
+L84:
+     iffalse             L116
+
+     jump                L97
+
+     ; 0xA4
+     ; 0xC2
+     ; 0x05
+     ; 0x92
+     ; 0x02
+     ; 0x08
+     ; 0x03
+     ; 0x92
+     ; 0x02
+     ; 0xC2
+     ; 0x05
+L97:
+     getlocal2
+     getlocal            4
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "MOUSE_DOWN")
+     getlex              QName(PackageNamespace(""), "_-Gz")
+     callpropvoid        QName(PackageNamespace(""), "add"), 3
+
+     getlocal            5
+     iffalse             L116
+
+L105:
+     getlocal3
+     getlocal            5
+     dup
+     iftrue              L112
+
+     pop
+     getlocal1
+     convert_b
+L112:
+     iffalse             L115
+
+     increment
+     convert_u
+L115:
+     setlocal3
+
+L116:
+     getlocal3
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "numChildren")
+     iflt                L22
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "true ") flag FINAL dispid 7
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/true "
+   param QName(PackageNamespace("flash.events"), "MouseEvent")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xA0
+     ; 0x73
+     ; 0x21
+     ; 0x1E
+     ; 0xD6
+     ; 0x08
+     ; 0x02
+L11:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iffalse             L23
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "currentTarget")
+     getproperty         Multiname("enabled", [PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     iffalse             L30
+
+     getlocal3
+     iffalse             L30
+
+L23:
+     getlex              QName(PackageNamespace(""), "manager")
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "currentTarget")
+     getproperty         Multiname("name", [PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     pushstring          ".over"
+     add
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+L30:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-Gz") flag FINAL dispid 8
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/_-Gz"
+   param QName(PackageNamespace("flash.events"), "MouseEvent")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 5
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0x26
+     ; 0xD2
+     ; 0x94
+     ; 0x02
+     ; 0x70
+     ; 0xD3
+     ; 0xD6
+L11:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iftrue              L21
+
+     pop
+     getlocal0
+     convert_b
+L21:
+     iffalse             L38
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "currentTarget")
+     getproperty         Multiname("enabled", [PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     iffalse             L77
+
+     getlocal2
+     jump                L37
+
+     ; 0x92
+     ; 0x02
+     ; 0xD2
+     ; 0xD2
+     ; 0xC2
+     ; 0x02
+     ; 0xC3
+     ; 0x02
+     ; 0x2A
+L37:
+     iftrue              L80
+
+L38:
+     getlex              QName(PackageNamespace(""), "manager")
+     getlocal3
+     dup
+     iftrue              L45
+
+     pop
+     getlocal0
+     convert_b
+L45:
+     iffalse             L78
+
+     getlocal1
+     jump                L57
+
+     ; 0xD1
+     ; 0xA2
+     ; 0x08
+     ; 0x02
+     ; 0xD6
+     ; 0x92
+     ; 0x02
+     ; 0x92
+     ; 0x02
+L57:
+     getproperty         QName(PackageNamespace(""), "currentTarget")
+     getproperty         Multiname("name", [PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#0"), PackageNamespace(""), PrivateNamespace("*", "com.avoxgames.jelly:_-Ia/class#1"), PackageNamespace("com.avoxgames.jelly"), PackageInternalNs("com.avoxgames.jelly"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7K"), StaticProtectedNs("_-7K")])
+     pushstring          ".down"
+     add
+     getlocal2
+     dup
+     iffalse             L67
+
+     pop
+     getlocal2
+     convert_b
+L67:
+     iftrue              L79
+
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+     getlocal3
+     dup
+     iftrue              L75
+
+     pop
+     getlocal3
+     convert_b
+L75:
+     iffalse             L80
+
+     jump                L80
+
+L77:
+     getlex              QName(PackageNamespace(""), "manager")
+L78:
+     pushstring          "button.error"
+L79:
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+L80:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait getter QName(PackageNamespace(""), "manager") flag FINAL dispid 9
+  method
+   refid "com.avoxgames.jelly:_-Ia/class/manager/getter"
+   returns QName(PackageNamespace("_-Bw"), "_-I7")
+   body
+    maxstack 3
+    localcount 1
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace("_-Bw"), "_-I7")
+     callproperty        QName(PackageNamespace(""), "getInstance"), 0
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

@@ -1,0 +1,38 @@
+class
+ refid "_-0P:_-GK"
+ instance QName(PackageNamespace("_-0P"), "_-GK")
+  implements Multiname("_-CE", [PackageNamespace("_-ES")])
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-0P:_-GK/instance/init"
+  end ; method
+  trait method QName(Namespace("_-Sp"), "initialize")
+   method
+    refid "_-0P:_-GK/instance/_-Sp:initialize"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-Sp"), "update")
+   method
+    refid "_-0P:_-GK/instance/_-Sp:update"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-0P:_-GK/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 4
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

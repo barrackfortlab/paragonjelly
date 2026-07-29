@@ -1,0 +1,60 @@
+class
+ refid "_-B5"
+ instance QName(PackageNamespace(""), "_-B5")
+  extends QName(PackageNamespace(""), "_-1X")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-B5")
+  iinit
+   refid "_-B5/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x75
+     ; 0x30
+     ; 0x28
+     ; 0xD2
+     ; 0x2A
+     ; 0xAF
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-B5/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

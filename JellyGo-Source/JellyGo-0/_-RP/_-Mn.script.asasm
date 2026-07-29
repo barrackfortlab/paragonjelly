@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-RP:_-Mn/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-RP:_-Mn"
+    popscope
+    initproperty        QName(PackageInternalNs("_-RP"), "_-Mn")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("_-RP"), "_-Mn") slotid 1
+  #include "_-Mn.class.asasm"
+ end ; trait
+end ; script

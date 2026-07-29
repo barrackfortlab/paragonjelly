@@ -1,0 +1,19 @@
+method
+ refid "_-3I:_-IG/instance/excludeInfected/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "int")
+ param TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageNamespace("_-3I"), "_-Aq")>)
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 1
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "_-Pz")
+   not
+   returnvalue
+  end ; code
+ end ; body
+end ; method

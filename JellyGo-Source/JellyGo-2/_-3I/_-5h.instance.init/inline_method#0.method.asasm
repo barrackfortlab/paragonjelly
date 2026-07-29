@@ -1,0 +1,28 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#0"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-51")
+   callproperty        QName(ProtectedNamespace("_-6l"), "_-51"), 0
+   getglobalscope
+   call                0
+   convert_b
+   dup
+   iftrue              L13
+
+   pop
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-C4")
+   callproperty        QName(ProtectedNamespace("_-6l"), "_-C4"), 0
+   getglobalscope
+   call                0
+   convert_b
+L13:
+   returnvalue
+  end ; code
+ end ; body
+end ; method

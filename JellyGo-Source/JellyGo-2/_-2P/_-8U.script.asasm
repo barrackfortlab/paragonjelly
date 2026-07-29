@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-2P:_-8U/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-8U", [PackageNamespace("_-2P")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-2P:_-8U"
+    popscope
+    initproperty        QName(PackageNamespace("_-2P"), "_-8U")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-2P"), "_-8U")
+  #include "_-8U.class.asasm"
+ end ; trait
+end ; script

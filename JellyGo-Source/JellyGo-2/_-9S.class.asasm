@@ -1,0 +1,74 @@
+class
+ refid "_-9S"
+ instance QName(PackageNamespace(""), "_-9S")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-9S")
+  iinit
+   refid "_-9S/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x29
+     ; 0xA1
+     ; 0x97
+     ; 0x30
+     ; 0x1C
+     ; 0x75
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal0
+     convert_b
+L19:
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+L22:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "skip_btn") type QName(PackageNamespace(""), "_-Df") end
+  trait slot QName(PackageNamespace(""), "resume_btn") type QName(PackageNamespace("flash.display"), "SimpleButton") end
+  trait slot QName(PackageNamespace(""), "quit_btn") type QName(PackageNamespace("flash.display"), "SimpleButton") end
+  trait slot QName(PackageNamespace(""), "_-R8") type QName(PackageNamespace(""), "_-Dv") end
+  trait slot QName(PackageNamespace(""), "achievements_btn") type QName(PackageNamespace("flash.display"), "SimpleButton") end
+  trait slot QName(PackageNamespace(""), "moregames_btn") type QName(PackageNamespace("flash.display"), "SimpleButton") end
+  trait slot QName(PackageNamespace(""), "next_btn") type QName(PackageNamespace("flash.display"), "SimpleButton") end
+ end ; instance
+ cinit
+  refid "_-9S/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

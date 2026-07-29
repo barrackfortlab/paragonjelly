@@ -1,0 +1,408 @@
+class
+ refid "_-2L:_-RS"
+ instance QName(PackageNamespace("_-2L"), "_-RS")
+  extends QName(PackageNamespace(""), "Object")
+  implements Multiname("_-Lu", [PackageNamespace("_-2L")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-BN")
+  iinit
+   refid "_-2L:_-RS/instance/init"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace("_-2L"), "Transition")
+   body
+    maxstack 4
+    localcount 6
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L15
+
+     ; 0xC2
+     ; 0x04
+     ; 0x92
+     ; 0x03
+     ; 0x08
+     ; 0x04
+     ; 0x08
+     ; 0x02
+     ; 0xC2
+     ; 0x03
+     ; 0xAB
+L15:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     jump                L29
+
+     ; 0x92
+     ; 0x03
+     ; 0xD2
+     ; 0x63
+     ; 0x04
+     ; 0x94
+     ; 0x04
+     ; 0xD3
+     ; 0xC2
+     ; 0x02
+L29:
+     getlocal            4
+     iffalse             L35
+
+     getlocal0
+     constructsuper      0
+
+     getlocal            5
+     iftrue              L45
+
+L35:
+     getlocal0
+     getlocal1
+     initproperty        QName(ProtectedNamespace("_-BN"), "from")
+
+     getlocal            5
+     iftrue              L48
+
+     getlocal0
+     getlocal2
+     initproperty        QName(ProtectedNamespace("_-BN"), "to")
+
+     getlocal            5
+     iftrue              L48
+
+L45:
+     getlocal0
+     getlocal3
+     initproperty        QName(ProtectedNamespace("_-BN"), "transition")
+
+L48:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-BN"), "transition") type QName(PackageNamespace("_-2L"), "Transition") end
+  trait slot QName(ProtectedNamespace("_-BN"), "from") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("_-BN"), "to") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageNamespace(""), "_-9H")
+   method
+    refid "_-2L:_-RS/instance/_-9H"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-BN"), "to")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-8C")
+   method
+    refid "_-2L:_-RS/instance/_-8C"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-BN"), "from")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-E5")
+   method
+    refid "_-2L:_-RS/instance/_-E5"
+    returns QName(PackageNamespace("_-2L"), "Transition")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-BN"), "transition")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-JU")
+   method
+    refid "_-2L:_-RS/instance/_-JU"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0x78
+      ; 0x90
+      ; 0x57
+      ; 0xC3
+      ; 0x02
+      ; 0x23
+      ; 0x94
+      ; 0x02
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      iffalse             L21
+
+      pop
+      getlocal3
+      convert_b
+L21:
+      iftrue              L25
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("_-BN"), "from")
+
+L25:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-RO")
+   method
+    refid "_-2L:_-RS/instance/_-RO"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0xAC
+      ; 0xC6
+      ; 0x64
+      ; 0x08
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0x75
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iftrue              L20
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("_-BN"), "to")
+
+L20:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-4-")
+   method
+    refid "_-2L:_-RS/instance/_-4-"
+    param QName(PackageNamespace("_-2L"), "Transition")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0x2A
+      ; 0x08
+      ; 0x02
+      ; 0xD6
+      ; 0xAF
+      ; 0x1D
+      ; 0x94
+      ; 0x02
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      iffalse             L21
+
+      pop
+      getlocal2
+      convert_b
+L21:
+      iftrue              L25
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("_-BN"), "transition")
+
+L25:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "parse")
+   method
+    refid "_-2L:_-RS/instance/parse"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace("_-2L"), "Transition")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-2L:_-RS/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x26
+    ; 0x2B
+    ; 0x2B
+    ; 0x97
+    ; 0xA9
+    ; 0xC4
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iffalse             L26
+
+    pop
+    getlocal0
+    jump                L25
+
+    ; 0xAF
+    ; 0x1E
+    ; 0xC1
+    ; 0xA6
+    ; 0xC5
+    ; 0x64
+L25:
+    convert_b
+L26:
+    iftrue              L37
+
+    findproperty        QName(PackageNamespace(""), "_-4Y")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "_-4Y")
+
+    getlocal2
+    dup
+    iffalse             L36
+
+    pop
+    getlocal1
+    convert_b
+L36:
+    iftrue              L42
+
+L37:
+    findproperty        QName(PackageNamespace(""), "_-DJ")
+    pushbyte            2
+    initproperty        QName(PackageNamespace(""), "_-DJ")
+
+    getlocal2
+    iftrue              L50
+
+L42:
+    findproperty        QName(PackageNamespace(""), "_-9T")
+    pushbyte            3
+    initproperty        QName(PackageNamespace(""), "_-9T")
+
+    getlocal1
+    iffalse             L50
+
+    findproperty        QName(PackageNamespace(""), "_-0z")
+    pushbyte            4
+    initproperty        QName(PackageNamespace(""), "_-0z")
+
+L50:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-4Y") slotid 1 type QName(PackageNamespace(""), "int") value Integer(1) end
+ trait const QName(PackageNamespace(""), "_-DJ") slotid 2 type QName(PackageNamespace(""), "int") value Integer(2) end
+ trait const QName(PackageNamespace(""), "_-9T") slotid 3 type QName(PackageNamespace(""), "int") value Integer(3) end
+ trait const QName(PackageNamespace(""), "_-0z") slotid 4 type QName(PackageNamespace(""), "int") value Integer(4) end
+end ; class

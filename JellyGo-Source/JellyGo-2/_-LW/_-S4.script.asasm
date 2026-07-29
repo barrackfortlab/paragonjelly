@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-LW:_-S4/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-S4", [PackageNamespace("_-LW")])
+    pushnull
+    newclass            "_-LW:_-S4"
+    initproperty        QName(PackageNamespace("_-LW"), "_-S4")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-LW"), "_-S4")
+  #include "_-S4.class.asasm"
+ end ; trait
+end ; script

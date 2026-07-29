@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-Ft:_-Mu/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Mu", [PackageNamespace("_-Ft")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-Ft:_-Mu"
+    popscope
+    initproperty        QName(PackageNamespace("_-Ft"), "_-Mu")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Ft"), "_-Mu")
+  #include "_-Mu.class.asasm"
+ end ; trait
+end ; script

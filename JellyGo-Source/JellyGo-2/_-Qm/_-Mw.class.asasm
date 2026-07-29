@@ -1,0 +1,387 @@
+class
+ refid "_-Qm:_-Mw"
+ instance QName(PackageNamespace("_-Qm"), "_-Mw")
+  extends QName(PackageNamespace("_-QZ"), "_-6K")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-H2")
+  iinit
+   refid "_-Qm:_-Mw/instance/init"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   flag HAS_OPTIONAL
+   optional Integer(0)
+   optional Integer(0)
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xD3
+     ; 0x94
+     ; 0x03
+     ; 0xC5
+     ; 0x87
+     ; 0xAA
+     ; 0xA4
+L11:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     jump                L24
+
+     ; 0xD0
+     ; 0xD6
+     ; 0x92
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0xC3
+     ; 0x02
+     ; 0x90
+L24:
+     pushscope
+
+     getlocal3
+     iftrue              L41
+
+     getlocal0
+     constructsuper      0
+
+     getlocal3
+     iftrue              L41
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "x")
+
+     getlocal            4
+     dup
+     iftrue              L40
+
+     pop
+     getlocal0
+     convert_b
+L40:
+     iffalse             L44
+
+L41:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "y")
+
+L44:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-E7") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-Fh") type QName(PackageNamespace(""), "Number") end
+  trait getter QName(PackageNamespace(""), "x")
+   method
+    refid "_-Qm:_-Mw/instance/x/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-E7")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "x")
+   method
+    refid "_-Qm:_-Mw/instance/x/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x75
+      ; 0x87
+      ; 0xAB
+      ; 0x08
+      ; 0x02
+      ; 0x1F
+      ; 0xC2
+      ; 0x02
+L12:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iffalse             L22
+
+      pop
+      getlocal2
+      convert_b
+L22:
+      iftrue              L26
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-E7")
+
+L26:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "y")
+   method
+    refid "_-Qm:_-Mw/instance/y/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-Fh")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "y")
+   method
+    refid "_-Qm:_-Mw/instance/y/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xAE
+      ; 0xC2
+      ; 0x02
+      ; 0x77
+      ; 0x1C
+      ; 0xA6
+      ; 0xC6
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      iftrue              L21
+
+      pop
+      getlocal0
+      convert_b
+L21:
+      iffalse             L25
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-Fh")
+
+L25:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "update") flag OVERRIDE
+   method
+    refid "_-Qm:_-Mw/instance/update"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0xAB
+      ; 0x07
+      ; 0x62
+      ; 0x04
+      ; 0xD2
+      ; 0xC3
+      ; 0x02
+      ; 0x1C
+L12:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("_-At"), "_-4N")
+      setlocal            4
+
+      findpropstrict      QName(PackageNamespace("_-At"), "_-4N")
+      getlocal2
+      callproperty        QName(PackageNamespace("_-At"), "_-4N"), 1
+      coerce              QName(PackageNamespace("_-At"), "_-4N")
+      dup
+      dup
+      setlocal            4
+
+      getproperty         QName(PackageNamespace(""), "_-Ad")
+      getlocal            5
+      dup
+      iffalse             L33
+
+      pop
+      getlocal1
+      convert_b
+L33:
+      iftrue              L54
+
+      jump                L42
+
+      ; 0xA9
+      ; 0x92
+      ; 0x04
+      ; 0xD1
+      ; 0x85
+      ; 0xD2
+      ; 0xA9
+L42:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-E7")
+      getlocal            6
+      dup
+      iftrue              L50
+
+      pop
+      getlocal2
+      convert_b
+L50:
+      iffalse             L53
+
+      getlocal3
+      multiply
+L53:
+      add
+L54:
+      setproperty         QName(PackageNamespace(""), "_-Ad")
+
+      getlocal            5
+      dup
+      jump                L68
+
+      ; 0x08
+      ; 0x04
+      ; 0x57
+      ; 0x62
+      ; 0x04
+      ; 0x94
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0xAA
+L68:
+      iffalse             L72
+
+      pop
+      getlocal0
+      convert_b
+L72:
+      iftrue              L91
+
+      getlocal            4
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "_-I3")
+      getlocal            6
+      dup
+      iftrue              L82
+
+      pop
+      getlocal0
+      convert_b
+L82:
+      iffalse             L90
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Qm:_-Mw/instance"), "_-Fh")
+      getlocal            6
+      iffalse             L89
+
+      getlocal3
+      multiply
+L89:
+      add
+L90:
+      setproperty         QName(PackageNamespace(""), "_-I3")
+
+L91:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Qm:_-Mw/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

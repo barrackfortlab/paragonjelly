@@ -1,0 +1,110 @@
+class
+ refid "_-1M:_-G-"
+ instance QName(PackageNamespace("_-1M"), "_-G-")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-N-")
+  iinit
+   refid "_-1M:_-G-/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x1C
+     ; 0x64
+     ; 0x82
+     ; 0x74
+     ; 0xAC
+     ; 0x28
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L25
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     iffalse             L25
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            22
+     getlocal0
+     getproperty         QName(PackageInternalNs("_-1M"), "frame23")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+L25:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("_-1M"), "frame23")
+   method
+    refid "_-1M:_-G-/instance/_-1M:frame23"
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x1D
+      ; 0x70
+      ; 0xA0
+      ; 0xC1
+      ; 0x1C
+      ; 0xAC
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L18
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+L18:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-1M:_-G-/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

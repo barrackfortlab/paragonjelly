@@ -1,0 +1,24 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#1"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 1
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("text_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 0
+
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-k")
+   callpropvoid        QName(ProtectedNamespace("_-6l"), "_-k"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

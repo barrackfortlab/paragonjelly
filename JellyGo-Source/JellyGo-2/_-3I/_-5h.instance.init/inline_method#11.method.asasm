@@ -1,0 +1,62 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#11"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ body
+  maxstack 3
+  localcount 3
+  initscopedepth 6
+  maxscopedepth 7
+  code
+   newactivation
+   dup
+   setlocal2
+
+   pushscope
+
+   getscopeobject      0
+   getlocal1
+   setslot             1
+
+   getlex              QName(PackageInternalNs("_-3I"), "price_mc")
+   pushtrue
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "production"
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("text_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-Bt")
+   getscopeobject      0
+   getslot             1
+   callpropvoid        QName(PackageNamespace(""), "_-58"), 1
+
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-5h"), "_-S7")
+   getlex              QName(PackageInternalNs("_-3I"), "building")
+   getlex              QName(PackageInternalNs("_-3I"), "price_mc")
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-5h"), "_-S7"), 2
+
+   getlex              QName(PackageInternalNs("_-3I"), "building")
+   getproperty         QName(PackageNamespace(""), "onUpgraded")
+   newfunction         "_-3I:_-5h/instance/init/inline_method#9"
+   callpropvoid        QName(PackageNamespace(""), "addOnce"), 1
+
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-51")
+   callproperty        QName(ProtectedNamespace("_-6l"), "_-51"), 0
+   newfunction         "_-3I:_-5h/instance/init/inline_method#10"
+   callpropvoid        QName(PackageNamespace(""), "_-Aw"), 2
+
+   returnvoid
+  end ; code
+  trait slot QName(PackageInternalNs("_-3I"), "b") slotid 1 type QName(PackageNamespace("_-3I"), "_-Aq") end
+ end ; body
+end ; method

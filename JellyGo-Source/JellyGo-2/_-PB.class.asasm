@@ -1,0 +1,61 @@
+class
+ refid "_-PB"
+ instance QName(PackageNamespace(""), "_-PB")
+  extends QName(PackageNamespace("flash.display"), "SimpleButton")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-PB")
+  iinit
+   refid "_-PB/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 8
+    maxscopedepth 9
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x76
+     ; 0x57
+     ; 0xAB
+     ; 0x1D
+     ; 0x85
+     ; 0xD7
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-PB/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 7
+   maxscopedepth 8
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

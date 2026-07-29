@@ -1,0 +1,52 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-S7/inline_method#0"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 7
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-Ss")
+   getlex              QName(PackageInternalNs("_-3I"), "building")
+   callproperty        QName(ProtectedNamespace("_-6l"), "_-Ss"), 1
+   getglobalscope
+   call                0
+   iffalse             L31
+
+   getlex              QName(PackageInternalNs("_-3I"), "price_mc")
+   iffalse             L11
+
+   getlex              QName(PackageInternalNs("_-3I"), "price_mc")
+   pushtrue
+   setproperty         QName(PackageNamespace(""), "visible")
+
+L11:
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "building")
+   findpropstrict      QName(PackageNamespace("flash.events"), "MouseEvent")
+   getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+   getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+   constructprop       QName(PackageNamespace("flash.events"), "MouseEvent"), 1
+   callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+   getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "player")
+   getproperty         QName(PackageNamespace(""), "upgradePanel")
+   getproperty         QName(PackageNamespace(""), "upgrade_btn")
+   pushdouble          0.4
+   pushstring          "glowFilter"
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "GLOW")
+   pushstring          "repeat"
+   pushbyte            3
+   newobject           2
+   callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+L31:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

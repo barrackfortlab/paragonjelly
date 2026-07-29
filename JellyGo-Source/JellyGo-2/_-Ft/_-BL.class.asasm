@@ -1,0 +1,228 @@
+class
+ refid "_-Ft:_-BL"
+ instance QName(PackageNamespace("_-Ft"), "_-BL")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Jj")
+  iinit
+   refid "_-Ft:_-BL/instance/init"
+   param QName(PackageNamespace(""), "uint")
+   param QName(PackageNamespace(""), "uint")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x97
+     ; 0xD3
+     ; 0xD3
+     ; 0xA9
+     ; 0x73
+     ; 0xD7
+L10:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     jump                L23
+
+     ; 0x94
+     ; 0x03
+     ; 0x92
+     ; 0x03
+     ; 0xC3
+     ; 0x02
+     ; 0xD3
+     ; 0xD7
+     ; 0xA0
+L23:
+     pushscope
+
+     getlocal3
+     dup
+     iffalse             L30
+
+     pop
+     getlocal1
+     convert_b
+L30:
+     iftrue              L40
+
+     getlocal0
+     constructsuper      0
+
+     getlocal            4
+     iffalse             L43
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "width")
+
+     getlocal            4
+     iffalse             L43
+
+L40:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "height")
+
+L43:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "width") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "height") type QName(PackageNamespace(""), "uint") end
+  trait method QName(PackageNamespace(""), "_-7Q")
+   method
+    refid "_-Ft:_-BL/instance/_-7Q"
+    param QName(PackageNamespace("_-Ft"), "_-BL")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0x76
+      ; 0x26
+      ; 0x92
+      ; 0x02
+      ; 0x75
+      ; 0x94
+      ; 0x02
+      ; 0xC0
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L65
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal2
+      iffalse             L67
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal3
+      dup
+      iffalse             L39
+
+      pop
+      getlocal1
+      jump                L38
+
+      ; 0xC6
+      ; 0x08
+      ; 0x02
+      ; 0xC1
+      ; 0x64
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L38:
+      convert_b
+L39:
+      iftrue              L69
+
+      ifngt               L65
+
+      getlocal3
+      iftrue              L77
+
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "width")
+      initproperty        QName(PackageNamespace(""), "width")
+
+      jump                L58
+
+      ; 0xC2
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x2B
+      ; 0xC7
+      ; 0x94
+      ; 0x02
+      ; 0x08
+      ; 0x02
+L58:
+      getlocal3
+      dup
+      iffalse             L64
+
+      pop
+      getlocal1
+      convert_b
+L64:
+      iftrue              L81
+
+L65:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "height")
+L67:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "height")
+L69:
+      ifngt               L81
+
+      getlocal3
+      dup
+      iffalse             L76
+
+      pop
+      getlocal0
+      convert_b
+L76:
+      iftrue              L81
+
+L77:
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "height")
+      initproperty        QName(PackageNamespace(""), "height")
+
+L81:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:_-BL/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

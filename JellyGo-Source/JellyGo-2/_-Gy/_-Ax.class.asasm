@@ -1,0 +1,102 @@
+class
+ refid "_-Gy:_-Ax"
+ instance QName(PackageNamespace("_-Gy"), "_-Ax")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Gv")
+  iinit
+   refid "_-Gy:_-Ax/instance/init"
+   param QName(PackageNamespace(""), "String")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L10
+
+     ; 0xD6
+     ; 0xD2
+     ; 0xD6
+     ; 0x21
+     ; 0x1D
+     ; 0xA2
+L10:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L19
+
+     pop
+     getlocal1
+     convert_b
+L19:
+     iffalse             L23
+
+     getlocal0
+     getlocal1
+     constructsuper      1
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-Gy:_-Ax/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x1D
+    ; 0xD2
+    ; 0x20
+    ; 0xA0
+    ; 0xB1
+    ; 0x73
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iftrue              L20
+
+    pop
+    getlocal0
+    convert_b
+L20:
+    iffalse             L24
+
+    findproperty        QName(PackageNamespace(""), "COMPLETE")
+    pushstring          "AnimatorComplete"
+    initproperty        QName(PackageNamespace(""), "COMPLETE")
+
+L24:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "COMPLETE") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("AnimatorComplete") end
+end ; class

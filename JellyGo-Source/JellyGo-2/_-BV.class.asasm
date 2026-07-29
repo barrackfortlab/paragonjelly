@@ -1,0 +1,68 @@
+class
+ refid "_-BV"
+ instance QName(PackageNamespace(""), "_-BV")
+  extends QName(PackageNamespace(""), "_-0F")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-BV")
+  iinit
+   refid "_-BV/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x91
+     ; 0x70
+     ; 0xA2
+     ; 0x2B
+     ; 0xD7
+     ; 0xAA
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L20
+
+     pop
+     getlocal1
+     convert_b
+L20:
+     iffalse             L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-BV/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,21 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#2"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 2
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "create_"
+   getlex              QName(PackageInternalNs("_-3I"), "weapon")
+   add
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

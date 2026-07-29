@@ -1,0 +1,17 @@
+method
+ refid "org.kaisergames.assets:_-HU/instance/init/inline_method#1"
+ param QName(PackageNamespace("flash.events"), "Event")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 1
+  localcount 2
+  initscopedepth 10
+  maxscopedepth 10
+  code
+   findpropstrict      QName(PackageNamespace(""), "update")
+   callpropvoid        QName(PackageNamespace(""), "update"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

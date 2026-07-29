@@ -1,0 +1,60 @@
+class
+ refid "_-7n"
+ instance QName(PackageNamespace(""), "_-7n")
+  extends QName(PackageNamespace(""), "_-4V")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-7n")
+  iinit
+   refid "_-7n/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x2A
+     ; 0x27
+     ; 0x76
+     ; 0xAE
+     ; 0xA0
+     ; 0x20
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-7n/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

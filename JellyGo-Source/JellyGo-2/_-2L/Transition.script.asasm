@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-2L:Transition/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Transition", [PackageNamespace("_-2L")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-2L:Transition"
+    popscope
+    initproperty        QName(PackageNamespace("_-2L"), "Transition")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-2L"), "Transition")
+  #include "Transition.class.asasm"
+ end ; trait
+end ; script

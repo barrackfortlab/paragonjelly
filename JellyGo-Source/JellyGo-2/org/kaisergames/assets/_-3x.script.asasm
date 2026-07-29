@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "org.kaisergames.assets:_-3x/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    pushnull
+    newclass            "org.kaisergames.assets:_-3x"
+    initproperty        QName(PackageNamespace("org.kaisergames.assets"), "_-3x")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("org.kaisergames.assets"), "_-3x") slotid 1
+  #include "_-3x.class.asasm"
+ end ; trait
+end ; script

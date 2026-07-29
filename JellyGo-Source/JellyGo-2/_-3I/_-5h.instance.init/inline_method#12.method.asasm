@@ -1,0 +1,33 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#12"
+ param QName(PackageNamespace("flash.events"), "MouseEvent")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 7
+  localcount 2
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "currentTarget")
+   getproperty         Multiname("upgrade_status_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   getproperty         Multiname("visible", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   iffalse             L16
+
+   getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "upgradePanel")
+   getproperty         QName(PackageNamespace(""), "upgrade_btn")
+   pushdouble          0.4
+   pushstring          "glowFilter"
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "GLOW")
+   pushstring          "repeat"
+   pushbyte            2
+   newobject           2
+   callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+L16:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

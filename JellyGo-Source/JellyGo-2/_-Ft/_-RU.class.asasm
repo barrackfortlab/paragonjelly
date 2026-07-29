@@ -1,0 +1,1752 @@
+class
+ refid "_-Ft:_-RU"
+ instance QName(PackageNamespace("_-Ft"), "_-RU")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-9b")
+  iinit
+   refid "_-Ft:_-RU/instance/init"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "void")
+   flag HAS_OPTIONAL
+   optional Integer(0)
+   optional Integer(0)
+   optional Integer(0)
+   optional Integer(0)
+   body
+    maxstack 5
+    localcount 7
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L10
+
+     ; 0xA5
+     ; 0x70
+     ; 0x76
+     ; 0x93
+     ; 0x97
+     ; 0xA7
+L10:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal            6
+     iftrue              L29
+
+     getlocal0
+     constructsuper      0
+
+     jump                L27
+
+     ; 0x94
+     ; 0x02
+     ; 0xAB
+     ; 0x30
+     ; 0xC3
+     ; 0x04
+     ; 0xC3
+     ; 0x05
+     ; 0xAF
+L27:
+     getlocal            5
+     iffalse             L34
+
+L29:
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "left")
+
+     getlocal            5
+     iffalse             L51
+
+L34:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "top")
+
+     getlocal            6
+     iftrue              L51
+
+     getlocal0
+     getlocal1
+     getlocal3
+     add
+     initproperty        QName(PackageNamespace(""), "right")
+
+     getlocal            5
+     iffalse             L51
+
+     getlocal0
+     getlocal2
+     getlocal            4
+     add
+     initproperty        QName(PackageNamespace(""), "bottom")
+
+L51:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "left") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PackageNamespace(""), "top") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PackageNamespace(""), "right") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PackageNamespace(""), "bottom") type QName(PackageNamespace(""), "int") end
+  trait getter QName(PackageNamespace(""), "y")
+   method
+    refid "_-Ft:_-RU/instance/y/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "y")
+   method
+    refid "_-Ft:_-RU/instance/y/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0xC3
+      ; 0x02
+      ; 0x78
+      ; 0x70
+      ; 0xA6
+      ; 0xAC
+      ; 0xC3
+      ; 0x02
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L20
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PackageNamespace(""), "top")
+
+L20:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "x")
+   method
+    refid "_-Ft:_-RU/instance/x/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "x")
+   method
+    refid "_-Ft:_-RU/instance/x/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x28
+      ; 0x76
+      ; 0x08
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0x21
+L13:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iftrue              L22
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PackageNamespace(""), "left")
+
+L22:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "height")
+   method
+    refid "_-Ft:_-RU/instance/height/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 4
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      jump                L10
+
+      ; 0xA3
+      ; 0x1F
+      ; 0xA9
+      ; 0xAC
+      ; 0xD2
+      ; 0xC0
+L10:
+      getproperty         QName(PackageNamespace(""), "bottom")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      subtract
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "height")
+   method
+    refid "_-Ft:_-RU/instance/height/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xC3
+      ; 0x02
+      ; 0x77
+      ; 0x57
+      ; 0x2A
+      ; 0x2B
+      ; 0xA4
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      jump                L22
+
+      ; 0xA7
+      ; 0xD2
+      ; 0x20
+      ; 0x94
+      ; 0x02
+      ; 0x28
+      ; 0xAB
+L22:
+      pushscope
+
+      getlocal2
+      iftrue              L41
+
+      getlocal1
+      pushbyte            0
+      ifnge               L41
+
+      getlocal2
+      dup
+      iffalse             L34
+
+      pop
+      getlocal3
+      convert_b
+L34:
+      iftrue              L41
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal1
+      add
+      initproperty        QName(PackageNamespace(""), "bottom")
+
+L41:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "width")
+   method
+    refid "_-Ft:_-RU/instance/width/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 4
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      jump                L10
+
+      ; 0x95
+      ; 0xC0
+      ; 0x1F
+      ; 0x95
+      ; 0xC1
+      ; 0x97
+L10:
+      getproperty         QName(PackageNamespace(""), "right")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      subtract
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "width")
+   method
+    refid "_-Ft:_-RU/instance/width/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L13
+
+      ; 0x08
+      ; 0x02
+      ; 0x85
+      ; 0xD6
+      ; 0x08
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0xA7
+L13:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L28
+
+      getlocal1
+      pushbyte            0
+      ifnge               L34
+
+      getlocal3
+      dup
+      iffalse             L27
+
+      pop
+      getlocal1
+      convert_b
+L27:
+      iftrue              L34
+
+L28:
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal1
+      add
+      initproperty        QName(PackageNamespace(""), "right")
+
+L34:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "clone")
+   method
+    refid "_-Ft:_-RU/instance/clone"
+    returns QName(PackageNamespace("_-Ft"), "_-RU")
+    body
+     maxstack 7
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-RU")
+      jump                L10
+
+      ; 0x1C
+      ; 0x29
+      ; 0xD2
+      ; 0xD2
+      ; 0xD7
+      ; 0x21
+L10:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "height")
+      constructprop       QName(PackageNamespace("_-Ft"), "_-RU"), 4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-Mo")
+   method
+    refid "_-Ft:_-RU/instance/_-Mo"
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x57
+      ; 0xC3
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0x97
+      ; 0xAA
+      ; 0x07
+L12:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      iffalse             L22
+
+      pop
+      getlocal1
+      convert_b
+L22:
+      iftrue              L67
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal1
+      subtract
+      initproperty        QName(PackageNamespace(""), "left")
+
+      jump                L38
+
+      ; 0xD7
+      ; 0x94
+      ; 0x02
+      ; 0xC4
+      ; 0x75
+      ; 0x77
+      ; 0x08
+      ; 0x02
+L38:
+      getlocal3
+      dup
+      iffalse             L44
+
+      pop
+      getlocal1
+      convert_b
+L44:
+      iftrue              L81
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal2
+      jump                L58
+
+      ; 0x20
+      ; 0xAC
+      ; 0xD6
+      ; 0xD6
+      ; 0xC2
+      ; 0x03
+      ; 0xC3
+      ; 0x03
+L58:
+      subtract
+      initproperty        QName(PackageNamespace(""), "top")
+
+      getlocal3
+      dup
+      iffalse             L66
+
+      pop
+      getlocal0
+      convert_b
+L66:
+      iftrue              L81
+
+L67:
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "right")
+      getlocal1
+      add
+      initproperty        QName(PackageNamespace(""), "right")
+
+      getlocal3
+      iftrue              L81
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bottom")
+      getlocal2
+      add
+      initproperty        QName(PackageNamespace(""), "bottom")
+
+L81:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-Ph")
+   method
+    refid "_-Ft:_-RU/instance/_-Ph"
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace("_-Ft"), "_-RU")
+    body
+     maxstack 9
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-RU")
+      jump                L10
+
+      ; 0x85
+      ; 0x82
+      ; 0xA9
+      ; 0x75
+      ; 0x23
+      ; 0x29
+L10:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal1
+      subtract
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal2
+      subtract
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal1
+      pushbyte            2
+      multiply
+      add
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "height")
+      getlocal2
+      pushbyte            2
+      multiply
+      add
+      constructprop       QName(PackageNamespace("_-Ft"), "_-RU"), 4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-Pt")
+   method
+    refid "_-Ft:_-RU/instance/_-Pt"
+    param QName(PackageNamespace("_-Ft"), "_-RU")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0x57
+      ; 0xC2
+      ; 0x02
+      ; 0x76
+      ; 0xAF
+      ; 0x23
+      ; 0x97
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iffalse             L40
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal2
+      dup
+      iffalse             L25
+
+      pop
+      getlocal2
+      convert_b
+L25:
+      iftrue              L103
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal2
+      iftrue              L90
+
+      greaterequals
+      dup
+      getlocal3
+      iffalse             L71
+
+      iffalse             L63
+
+      getlocal3
+      iffalse             L63
+
+      pop
+      getlocal3
+      iffalse             L101
+
+L40:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "right")
+      jump                L51
+
+      ; 0xC2
+      ; 0x02
+      ; 0xC0
+      ; 0xD6
+      ; 0x27
+      ; 0x07
+      ; 0x92
+      ; 0x02
+L51:
+      getlocal3
+      iffalse             L103
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "right")
+      getlocal3
+      dup
+      iftrue              L61
+
+      pop
+      getlocal1
+      convert_b
+L61:
+      iffalse             L105
+
+      lessequals
+L63:
+      dup
+      getlocal3
+      dup
+      iftrue              L70
+
+      pop
+      getlocal3
+      convert_b
+L70:
+      iffalse             L92
+
+L71:
+      iffalse             L91
+
+      pop
+      getlocal3
+      iffalse             L101
+
+      getlocal1
+      jump                L83
+
+      ; 0xC4
+      ; 0xD6
+      ; 0x57
+      ; 0xD2
+      ; 0x70
+      ; 0x27
+L83:
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal3
+      iffalse             L103
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal2
+      iftrue              L105
+
+L90:
+      greaterequals
+L91:
+      dup
+L92:
+      iffalse             L106
+
+      getlocal2
+      dup
+      iffalse             L99
+
+      pop
+      getlocal2
+      convert_b
+L99:
+      iftrue              L106
+
+      pop
+L101:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "bottom")
+L103:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bottom")
+L105:
+      lessequals
+L106:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "intersection")
+   method
+    refid "_-Ft:_-RU/instance/intersection"
+    param QName(PackageNamespace("_-Ft"), "_-RU")
+    returns QName(PackageNamespace("_-Ft"), "_-RU")
+    body
+     maxstack 7
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal3
+
+      jump                L10
+
+      ; 0x70
+      ; 0xB1
+      ; 0x82
+      ; 0x70
+      ; 0xD3
+      ; 0x29
+L10:
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-RU")
+      findpropstrict      QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "max")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      callproperty        QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "max"), 2
+      findpropstrict      QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "max")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+      callproperty        QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "max"), 2
+      constructprop       QName(PackageNamespace("_-Ft"), "_-RU"), 2
+      coerce              QName(PackageNamespace("_-Ft"), "_-RU")
+      setlocal2
+
+      getlocal            4
+      iftrue              L41
+
+      getlocal2
+      findpropstrict      QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "min")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "right")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "right")
+      callproperty        QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "min"), 2
+      setproperty         QName(PackageNamespace(""), "right")
+
+      getlocal3
+      iffalse             L66
+
+L41:
+      getlocal2
+      findpropstrict      QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "min")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "bottom")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bottom")
+      callproperty        QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "min"), 2
+      setproperty         QName(PackageNamespace(""), "bottom")
+
+      getlocal3
+      dup
+      jump                L61
+
+      ; 0x91
+      ; 0x94
+      ; 0x03
+      ; 0x08
+      ; 0x02
+      ; 0xD7
+      ; 0x94
+      ; 0x02
+      ; 0xC0
+L61:
+      iftrue              L65
+
+      pop
+      getlocal0
+      convert_b
+L65:
+      iffalse             L125
+
+L66:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal            4
+      dup
+      iffalse             L74
+
+      pop
+      getlocal0
+      convert_b
+L74:
+      iftrue              L115
+
+      pushbyte            0
+      getlocal3
+      dup
+      iftrue              L82
+
+      pop
+      getlocal0
+      convert_b
+L82:
+      iffalse             L116
+
+      lessequals
+      getlocal            4
+      dup
+      iffalse             L90
+
+      pop
+      getlocal1
+      convert_b
+L90:
+      iftrue              L117
+
+      dup
+      iftrue              L117
+
+      getlocal3
+      iffalse             L117
+
+      pop
+      jump                L106
+
+      ; 0xC3
+      ; 0x02
+      ; 0xC3
+      ; 0x03
+      ; 0x1E
+      ; 0xC4
+      ; 0x94
+      ; 0x02
+      ; 0xC0
+L106:
+      getlocal            4
+      dup
+      iffalse             L112
+
+      pop
+      getlocal0
+      convert_b
+L112:
+      iftrue              L128
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "height")
+L115:
+      pushbyte            0
+L116:
+      lessequals
+L117:
+      iffalse             L128
+
+      getlocal            4
+      dup
+      iffalse             L124
+
+      pop
+      getlocal0
+      convert_b
+L124:
+      iftrue              L128
+
+L125:
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-RU")
+      constructprop       QName(PackageNamespace("_-Ft"), "_-RU"), 0
+      returnvalue
+
+L128:
+      getlocal2
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "containsPoint")
+   method
+    refid "_-Ft:_-RU/instance/containsPoint"
+    param QName(PackageNamespace("_-Ft"), "_-5s")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal3
+
+      jump                L12
+
+      ; 0x92
+      ; 0x03
+      ; 0x1D
+      ; 0xB3
+      ; 0xD3
+      ; 0xD2
+      ; 0x92
+      ; 0x03
+L12:
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iffalse             L21
+
+      pop
+      getlocal1
+      convert_b
+L21:
+      iftrue              L104
+
+      getlocal2
+      iffalse             L104
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      greaterequals
+      getlocal            4
+      iftrue              L59
+
+      dup
+      getlocal3
+      iffalse             L67
+
+      iffalse             L59
+
+      pop
+      getlocal            4
+      iftrue              L128
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal3
+      dup
+      iftrue              L46
+
+      pop
+      getlocal1
+      convert_b
+L46:
+      iffalse             L169
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "right")
+      getlocal            4
+      dup
+      iffalse             L55
+
+      pop
+      getlocal3
+      convert_b
+L55:
+      iftrue              L188
+
+      lessequals
+      getlocal            4
+      iftrue              L97
+
+L59:
+      dup
+      getlocal3
+      dup
+      iftrue              L66
+
+      pop
+      getlocal1
+      convert_b
+L66:
+      iffalse             L175
+
+L67:
+      iffalse             L93
+
+      pop
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal            4
+      dup
+      iffalse             L77
+
+      pop
+      getlocal3
+      convert_b
+L77:
+      iftrue              L106
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      greaterequals
+      getlocal3
+      iffalse             L174
+
+      jump                L93
+
+      ; 0xD6
+      ; 0x94
+      ; 0x03
+      ; 0xD3
+      ; 0x93
+      ; 0xC3
+      ; 0x03
+      ; 0x94
+      ; 0x02
+L93:
+      dup
+      getlocal            4
+      iftrue              L175
+
+      iffalse             L103
+
+L97:
+      pop
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bottom")
+      lessequals
+L103:
+      returnvalue
+
+L104:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+L106:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal            4
+      dup
+      iffalse             L114
+
+      pop
+      getlocal1
+      convert_b
+L114:
+      iftrue              L132
+
+      greaterequals
+      dup
+      getlocal            4
+      iftrue              L141
+
+      iffalse             L133
+
+      getlocal3
+      dup
+      iftrue              L126
+
+      pop
+      getlocal1
+      convert_b
+L126:
+      iffalse             L189
+
+      pop
+L128:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "right")
+L132:
+      lessthan
+L133:
+      dup
+      getlocal3
+      dup
+      iftrue              L140
+
+      pop
+      getlocal1
+      convert_b
+L140:
+      iffalse             L175
+
+L141:
+      iffalse             L174
+
+      getlocal3
+      dup
+      iftrue              L148
+
+      pop
+      getlocal2
+      convert_b
+L148:
+      iffalse             L189
+
+      pop
+      getlocal            4
+      iftrue              L184
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal3
+      dup
+      iftrue              L168
+
+      pop
+      jump                L166
+
+      ; 0x95
+      ; 0x94
+      ; 0x02
+      ; 0xD2
+      ; 0xB0
+      ; 0x93
+      ; 0x74
+L166:
+      getlocal1
+      convert_b
+L168:
+      iffalse             L186
+
+L169:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal            4
+      iftrue              L188
+
+      greaterequals
+L174:
+      dup
+L175:
+      iffalse             L189
+
+      getlocal            4
+      dup
+      iffalse             L182
+
+      pop
+      getlocal2
+      convert_b
+L182:
+      iftrue              L189
+
+      pop
+L184:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+L186:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bottom")
+L188:
+      lessthan
+L189:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-2G")
+   method
+    refid "_-Ft:_-RU/instance/_-2G"
+    param QName(PackageNamespace("_-Ft"), "_-RU")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0x08
+      ; 0x02
+      ; 0x95
+      ; 0x76
+      ; 0x30
+      ; 0xD6
+      ; 0x91
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L44
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal3
+      iftrue              L62
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal2
+      dup
+      iftrue              L28
+
+      pop
+      getlocal0
+      convert_b
+L28:
+      iffalse             L116
+
+      equals
+      dup
+      getlocal2
+      dup
+      iftrue              L37
+
+      pop
+      getlocal1
+      convert_b
+L37:
+      iffalse             L70
+
+      iffalse             L67
+
+      getlocal2
+      iffalse             L109
+
+      pop
+      getlocal3
+      iftrue              L74
+
+L44:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal2
+      jump                L56
+
+      ; 0x77
+      ; 0x2B
+      ; 0x73
+      ; 0x96
+      ; 0x92
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+L56:
+      dup
+      iftrue              L61
+
+      pop
+      getlocal3
+      convert_b
+L61:
+      iffalse             L114
+
+L62:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal3
+      iftrue              L116
+
+      equals
+L67:
+      dup
+      getlocal3
+      iftrue              L110
+
+L70:
+      iffalse             L109
+
+      pop
+      getlocal3
+      iftrue              L112
+
+L74:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal3
+      dup
+      iffalse             L82
+
+      pop
+      getlocal3
+      convert_b
+L82:
+      iftrue              L114
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "width")
+      jump                L94
+
+      ; 0xC2
+      ; 0x02
+      ; 0x97
+      ; 0x91
+      ; 0xA6
+      ; 0xC2
+      ; 0x02
+      ; 0x28
+L94:
+      getlocal2
+      dup
+      iftrue              L100
+
+      pop
+      getlocal3
+      convert_b
+L100:
+      iffalse             L116
+
+      equals
+      getlocal3
+      dup
+      iffalse             L108
+
+      pop
+      getlocal3
+      convert_b
+L108:
+      iftrue              L111
+
+L109:
+      dup
+L110:
+      iffalse             L117
+
+L111:
+      pop
+L112:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "height")
+L114:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "height")
+L116:
+      equals
+L117:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:_-RU/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "_-Fm") flag FINAL dispid 3
+  method
+   refid "_-Ft:_-RU/class/_-Fm"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace("_-Ft"), "_-RU")
+   body
+    maxstack 8
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     jump                L11
+
+     ; 0x87
+     ; 0x94
+     ; 0x02
+     ; 0x85
+     ; 0x23
+     ; 0x28
+     ; 0x23
+L11:
+     getlocal1
+     getlocal2
+     getlocal3
+     getlocal1
+     subtract
+     getlocal            4
+     getlocal2
+     subtract
+     construct           4
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "max") flag FINAL dispid 4
+  method
+   refid "_-Ft:_-RU/class/_-Ft:_-RU/instance/intersection/max"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L12
+
+     ; 0xC7
+     ; 0xC1
+     ; 0xC3
+     ; 0x03
+     ; 0x07
+     ; 0xD7
+     ; 0xC2
+     ; 0x02
+L12:
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iftrue              L21
+
+     pop
+     getlocal1
+     convert_b
+L21:
+     iffalse             L46
+
+     jump                L31
+
+     ; 0x92
+     ; 0x03
+     ; 0x85
+     ; 0xA2
+     ; 0xC3
+     ; 0x02
+     ; 0xD7
+     ; 0xD2
+L31:
+     getlocal1
+     getlocal            4
+     iftrue              L66
+
+     getlocal2
+     jump                L44
+
+     ; 0xC6
+     ; 0x64
+     ; 0x92
+     ; 0x03
+     ; 0x1E
+     ; 0x82
+     ; 0x94
+     ; 0x02
+L44:
+     greaterthan
+     iffalse             L58
+
+L46:
+     getlocal1
+     getlocal3
+     iffalse             L57
+
+     convert_i
+     getlocal3
+     dup
+     iftrue              L56
+
+     pop
+     getlocal3
+     convert_b
+L56:
+     iffalse             L67
+
+L57:
+     jump                L67
+
+L58:
+     getlocal2
+     getlocal            4
+     dup
+     iffalse             L65
+
+     pop
+     getlocal2
+     convert_b
+L65:
+     iftrue              L67
+
+L66:
+     convert_i
+L67:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace("*", "_-Ft:_-RU/instance/intersection"), "min") flag FINAL dispid 5
+  method
+   refid "_-Ft:_-RU/class/_-Ft:_-RU/instance/intersection/min"
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "int")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 4
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L13
+
+     ; 0xD6
+     ; 0xD7
+     ; 0x94
+     ; 0x02
+     ; 0x08
+     ; 0x03
+     ; 0xC3
+     ; 0x03
+     ; 0x70
+L13:
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     dup
+     iffalse             L22
+
+     pop
+     getlocal0
+     convert_b
+L22:
+     iftrue              L55
+
+     getlocal1
+     getlocal3
+     dup
+     jump                L37
+
+     ; 0x94
+     ; 0x03
+     ; 0xC3
+     ; 0x03
+     ; 0x94
+     ; 0x02
+     ; 0xD3
+     ; 0x94
+     ; 0x02
+     ; 0x28
+L37:
+     iftrue              L41
+
+     pop
+     getlocal2
+     convert_b
+L41:
+     iffalse             L71
+
+     getlocal2
+     jump                L53
+
+     ; 0x94
+     ; 0x03
+     ; 0x92
+     ; 0x03
+     ; 0x96
+     ; 0xC3
+     ; 0x02
+     ; 0xAC
+     ; 0x57
+L53:
+     lessthan
+     iffalse             L72
+
+L55:
+     getlocal1
+     getlocal            4
+     dup
+     iffalse             L62
+
+     pop
+     getlocal2
+     convert_b
+L62:
+     iftrue              L75
+
+     convert_i
+     getlocal            4
+     dup
+     iffalse             L70
+
+     pop
+     getlocal0
+     convert_b
+L70:
+     iftrue              L75
+
+L71:
+     jump                L76
+
+L72:
+     getlocal2
+     getlocal3
+     iffalse             L76
+
+L75:
+     convert_i
+L76:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

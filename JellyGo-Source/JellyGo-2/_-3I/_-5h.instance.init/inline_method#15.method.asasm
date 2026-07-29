@@ -1,0 +1,37 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#15"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "labState")
+   getlex              QName(PackageNamespace("_-3I"), "_-Aq")
+   getproperty         QName(PackageNamespace(""), "_-Gr")
+   equals
+   dup
+   iffalse             L12
+
+   pop
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-H6")
+   getproperty         QName(PackageNamespace(""), "parent")
+   not
+L12:
+   iffalse             L19
+
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   findpropstrict      QName(PackageNamespace("flash.events"), "MouseEvent")
+   getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+   getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+   constructprop       QName(PackageNamespace("flash.events"), "MouseEvent"), 1
+   callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L19:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

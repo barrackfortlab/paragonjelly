@@ -1,0 +1,130 @@
+class
+ refid "_-3:_-HC"
+ instance QName(PackageNamespace("_-3"), "_-HC")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-1u")
+  iinit
+   refid "_-3:_-HC/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional False()
+   optional False()
+   body
+    maxstack 6
+    localcount 6
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xAF
+     ; 0xAA
+     ; 0x1E
+     ; 0xC3
+     ; 0x03
+     ; 0x08
+     ; 0x04
+     ; 0x29
+L12:
+     setlocal            4
+
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     iftrue              L23
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     constructsuper      3
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-3:_-HC/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x21
+    ; 0xD6
+    ; 0x90
+    ; 0x87
+    ; 0xC7
+    ; 0xD3
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    jump                L20
+
+    ; 0x1E
+    ; 0xA3
+    ; 0x21
+    ; 0xA8
+    ; 0xA1
+    ; 0x82
+L20:
+    getlocal1
+    iffalse             L37
+
+    findproperty        QName(PackageNamespace(""), "_-Bg")
+    pushstring          "emitterEmpty"
+    setproperty         QName(PackageNamespace(""), "_-Bg")
+
+    getlocal1
+    dup
+    iftrue              L31
+
+    pop
+    getlocal2
+    convert_b
+L31:
+    iffalse             L37
+
+    findproperty        QName(PackageNamespace(""), "_-M4")
+    pushstring          "emitterUpdated"
+    setproperty         QName(PackageNamespace(""), "_-M4")
+
+    getlocal2
+    iftrue              L40
+
+L37:
+    findproperty        QName(PackageNamespace(""), "_-Nq")
+    pushstring          "counterComplete"
+    setproperty         QName(PackageNamespace(""), "_-Nq")
+
+L40:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "_-Bg") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("emitterEmpty") end
+ trait slot QName(PackageNamespace(""), "_-M4") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("emitterUpdated") end
+ trait slot QName(PackageNamespace(""), "_-Nq") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("counterComplete") end
+end ; class

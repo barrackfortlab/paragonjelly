@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "_-ND:_-0S/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-0S", [PackageNamespace("_-ND")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-3I"), "case ")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-ND"), "_-48")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-ND"), "_-48")
+    newclass            "_-ND:_-0S"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-ND"), "_-0S")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-ND"), "_-0S")
+  #include "_-0S.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "_-B1:_-Kv/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Kv", [PackageNamespace("_-B1")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-Dt"), "_-8E")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-Dt"), "_-8E")
+    newclass            "_-B1:_-Kv"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-B1"), "_-Kv")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-B1"), "_-Kv")
+  #include "_-Kv.class.asasm"
+ end ; trait
+end ; script

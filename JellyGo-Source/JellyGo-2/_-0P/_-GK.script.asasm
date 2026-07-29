@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-0P:_-GK/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-GK", [PackageNamespace("_-0P")])
+    pushnull
+    newclass            "_-0P:_-GK"
+    initproperty        QName(PackageNamespace("_-0P"), "_-GK")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-0P"), "_-GK")
+  #include "_-GK.class.asasm"
+ end ; trait
+end ; script

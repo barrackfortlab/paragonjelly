@@ -1,0 +1,405 @@
+class
+ refid "_-RP:_-Mn"
+ instance QName(PackageInternalNs("_-RP"), "_-Mn")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-53")
+  iinit
+   refid "_-RP:_-Mn/instance/init"
+   body
+    maxstack 7
+    localcount 5
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0x29
+     ; 0xD2
+     ; 0x1D
+     ; 0x08
+     ; 0x03
+     ; 0x94
+     ; 0x03
+     ; 0xAC
+L12:
+     setlocal3
+
+     setlocal            4
+
+     pushfalse
+     pushtrue
+     setlocal1
+
+     getlocal3
+     iftrue              L21
+
+     newfunction         "_-RP:_-Mn/instance/init/inline_method"
+     pop
+L21:
+     jump                L49
+
+     ; 0x93
+     ; 0xA2
+     ; 0x27
+     ; 0xD0
+     ; 0x90
+     ; 0xC6
+     ; 0x10
+     ; 0x11
+     ; 0x00
+     ; 0x00
+     ; 0x2A
+     ; 0xA9
+     ; 0xD2
+     ; 0xA9
+     ; 0x10
+     ; 0x07
+     ; 0x00
+     ; 0x00
+     ; 0xAE
+     ; 0x23
+     ; 0x94
+     ; 0x02
+     ; 0xD2
+     ; 0xA6
+     ; 0x27
+     ; 0xD6
+     ; 0x75
+L49:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iffalse             L58
+
+     pop
+     getlocal2
+     convert_b
+L58:
+     iftrue              L70
+
+     getlocal1
+     iffalse             L70
+
+     getlocal3
+     dup
+     iffalse             L67
+
+     pop
+     getlocal0
+     convert_b
+L67:
+     iftrue              L70
+
+     getlocal0
+     constructsuper      0
+
+L70:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-RP:_-Mn/class/init"
+  body
+   maxstack 8
+   localcount 5
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal3
+
+    jump                L14
+
+    ; 0xD0
+    ; 0xC2
+    ; 0x02
+    ; 0xC2
+    ; 0x03
+    ; 0x08
+    ; 0x02
+    ; 0xD6
+    ; 0xC3
+    ; 0x03
+L14:
+    setlocal            4
+
+    pushfalse
+    pushtrue
+    getlocal3
+    dup
+    iftrue              L32
+
+    pop
+    getlocal1
+    convert_b
+    jump                L32
+
+    ; 0x08
+    ; 0x02
+    ; 0xD3
+    ; 0x23
+    ; 0x92
+    ; 0x03
+    ; 0x90
+    ; 0x28
+L32:
+    iffalse             L36
+
+    swap
+    getlocal3
+    iffalse             L38
+
+L36:
+    newfunction         "_-RP:_-Mn/class/init/inline_method"
+    pop
+L38:
+    jump                L45
+
+    ; 0x97
+    ; 0xD6
+    ; 0x97
+    ; 0xC1
+    ; 0x30
+    ; 0xC1
+L45:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal3
+    iffalse             L58
+
+    getlocal2
+    iffalse             L58
+
+    getlocal            4
+    iftrue              L58
+
+    findproperty        QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter")
+    pushbyte            0
+    setproperty         QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter")
+
+L58:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageInternalNs("_-RP"), "_-AR") flag FINAL dispid 3
+  method
+   refid "_-RP:_-Mn/class/_-RP:_-AR"
+   returns QName(PackageNamespace(""), "String")
+   body
+    maxstack 10
+    localcount 12
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L13
+
+     ; 0x27
+     ; 0x63
+     ; 0x04
+     ; 0x94
+     ; 0x06
+     ; 0x1D
+     ; 0xD3
+     ; 0x92
+     ; 0x02
+L13:
+     setlocal            10
+
+     setlocal            11
+
+     pushfalse
+     pushtrue
+     getlocal            11
+     dup
+     iftrue              L23
+
+     pop
+     getlocal1
+     convert_b
+L23:
+     iffalse             L27
+
+     swap
+     getlocal            10
+     iftrue              L29
+
+L27:
+     newfunction         "_-RP:_-Mn/class/_-RP:_-AR/inline_method"
+     pop
+L29:
+     jump                L38
+
+     ; 0x73
+     ; 0xC3
+     ; 0x02
+     ; 0xD0
+     ; 0x92
+     ; 0x06
+     ; 0x91
+     ; 0x95
+L38:
+     setlocal            8
+
+     setlocal            9
+
+     getlocal0
+     pushscope
+
+     findpropstrict      QName(PackageNamespace(""), "Date")
+     constructprop       QName(PackageNamespace(""), "Date"), 0
+     coerce              QName(PackageNamespace(""), "Date")
+     setlocal1
+
+     getlocal1
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "getTime"), 0
+     convert_d
+     setlocal2
+
+     getlex              QName(PackageNamespace(""), "Math")
+     callproperty        QName(PackageNamespace(""), "random"), 0
+     jump                L74
+
+     ; 0xC2
+     ; 0x03
+     ; 0xA1
+     ; 0xC6
+     ; 0xC3
+     ; 0x06
+     ; 0xC2
+     ; 0x04
+     ; 0xA6
+     ; 0x10
+     ; 0x08
+     ; 0x00
+     ; 0x00
+     ; 0x20
+     ; 0x77
+     ; 0x62
+     ; 0x05
+     ; 0x63
+     ; 0x07
+     ; 0x77
+     ; 0x73
+L74:
+     getlex              QName(PackageNamespace(""), "Number")
+     getproperty         QName(PackageNamespace(""), "MAX_VALUE")
+     multiply
+     getlocal            11
+     iffalse             L97
+
+     getlocal            9
+     getlocal            11
+     dup
+     iftrue              L86
+
+     pop
+     getlocal1
+     convert_b
+L86:
+     iffalse             L88
+
+     not
+L88:
+     iftrue              L97
+
+     getlocal            10
+     dup
+     iffalse             L95
+
+     pop
+     getlocal3
+     convert_b
+L95:
+     iftrue              L97
+
+     convert_d
+L97:
+     setlocal3
+
+     getlex              QName(PackageNamespace("flash.system"), "Capabilities")
+     getproperty         QName(PackageNamespace(""), "serverString")
+     coerce_s
+     setlocal            4
+
+     getlocal2
+     getlocal            4
+     add
+     jump                L128
+
+     ; 0x92
+     ; 0x06
+     ; 0xC3
+     ; 0x03
+     ; 0x30
+     ; 0x62
+     ; 0x04
+     ; 0x23
+     ; 0xA8
+     ; 0x10
+     ; 0x09
+     ; 0x00
+     ; 0x00
+     ; 0x95
+     ; 0xC7
+     ; 0x70
+     ; 0x63
+     ; 0x07
+     ; 0xC3
+     ; 0x03
+     ; 0x94
+     ; 0x08
+L128:
+     getlocal3
+     add
+     findpropstrict      QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter")
+     dup
+     setlocal            6
+
+     getproperty         QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter")
+     convert_d
+     dup
+     increment
+     setlocal            7
+
+     getlocal            6
+     getlocal            7
+     setproperty         QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter")
+
+     kill                7
+     kill                6
+     add
+     coerce_s
+     setlocal            5
+
+     getlex              QName(PackageInternalNs("_-RP"), "_-N3")
+     getlocal            5
+     callproperty        QName(PackageNamespace(""), "MD5"), 1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace("*", "_-RP:_-Mn/class"), "counter") slotid 1 type QName(PackageNamespace(""), "Number") value Integer(0) end
+end ; class

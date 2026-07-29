@@ -1,0 +1,20 @@
+method
+ refid "_-3I:_-Ot/instance/_-3I:_-Ot/_-2t/inline_method#0"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Ot"), "container")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Ot"), "_-QB")
+   callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Ot"), "_-QB")
+   callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

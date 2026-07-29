@@ -1,0 +1,410 @@
+class
+ refid "_-Gf:_-OD"
+ instance QName(PackageNamespace("_-Gf"), "_-OD")
+  extends QName(PackageNamespace("_-O1"), "_-Se")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-H9")
+  iinit
+   refid "_-Gf:_-OD/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xB3
+     ; 0xA0
+     ; 0x64
+     ; 0x78
+     ; 0x90
+     ; 0xA8
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(ProtectedNamespace("_-H9"), "renderParticles") flag OVERRIDE
+   method
+    refid "_-Gf:_-OD/instance/_-H9:renderParticles"
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 8
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x92
+      ; 0x02
+      ; 0x63
+      ; 0x06
+      ; 0x08
+      ; 0x06
+      ; 0x70
+      ; 0x21
+      ; 0xC7
+L13:
+      setlocal            6
+
+      setlocal            7
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("_-At"), "_-4N")
+      setlocal2
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      setlocal3
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal            4
+
+      pushbyte            0
+      setlocal            5
+
+      jump                L87
+
+L30:
+      label
+      findpropstrict      QName(PackageNamespace("_-At"), "_-4N")
+      getlocal1
+      getlocal            5
+      jump                L42
+
+      ; 0xD2
+      ; 0x29
+      ; 0x92
+      ; 0x03
+      ; 0x64
+      ; 0xD2
+      ; 0x64
+L42:
+      getproperty         MultinameL([PrivateNamespace("*", "_-Gf:_-OD/instance/_-H9:renderParticles#0"), PackageNamespace(""), PrivateNamespace("*", "_-Gf:_-OD/instance/_-H9:renderParticles#1"), PackageNamespace("_-Gf"), PackageInternalNs("_-Gf"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-H9"), StaticProtectedNs("_-H9"), StaticProtectedNs("_-EM"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher")])
+      callproperty        QName(PackageNamespace("_-At"), "_-4N"), 1
+      coerce              QName(PackageNamespace("_-At"), "_-4N")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      setlocal3
+
+      getlocal            7
+      dup
+      iftrue              L56
+
+      pop
+      getlocal0
+      convert_b
+L56:
+      iffalse             L86
+
+      jump                L67
+
+      ; 0x08
+      ; 0x03
+      ; 0x92
+      ; 0x05
+      ; 0x2A
+      ; 0xD2
+      ; 0x92
+      ; 0x02
+      ; 0xD1
+L67:
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "colorTransform")
+      setproperty         QName(PackageNamespace(""), "colorTransform")
+
+      getlocal            7
+      iffalse             L87
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-R4")
+      setproperty         QName(PackageNamespace(""), "matrix")
+
+      getlocal            6
+      dup
+      iffalse             L85
+
+      pop
+      getlocal3
+      convert_b
+L85:
+      iftrue              L87
+
+L86:
+      inclocal_i          5
+L87:
+      getlocal            5
+      getlocal            4
+      iflt                L30
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-H9"), "addParticle") flag OVERRIDE
+   method
+    refid "_-Gf:_-OD/instance/_-H9:addParticle"
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 6
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xB0
+      ; 0x30
+      ; 0xD3
+      ; 0xC2
+      ; 0x02
+      ; 0x73
+      ; 0xC5
+L11:
+      setlocal            4
+
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      dup
+      iftrue              L21
+
+      pop
+      getlocal0
+      convert_b
+L21:
+      iffalse             L25
+
+      getlocal0
+      getlocal1
+      callsupervoid       QName(ProtectedNamespace("_-EM"), "addParticle"), 1
+L25:
+      getlocal1
+      getlex              QName(PackageNamespace("_-At"), "_-4N")
+      astypelate
+      coerce              QName(PackageNamespace("_-At"), "_-4N")
+      setlocal2
+
+      getlocal            5
+      dup
+      jump                L42
+
+      ; 0x90
+      ; 0xC2
+      ; 0x04
+      ; 0xB3
+      ; 0xC2
+      ; 0x04
+      ; 0xD6
+      ; 0x63
+      ; 0x04
+L42:
+      iftrue              L46
+
+      pop
+      getlocal1
+      convert_b
+L46:
+      iffalse             L52
+
+      findpropstrict      QName(PackageNamespace(""), "addChildAt")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      pushbyte            0
+      callpropvoid        QName(PackageNamespace(""), "addChildAt"), 2
+
+L52:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      setlocal3
+
+      getlocal            5
+      jump                L68
+
+      ; 0x92
+      ; 0x04
+      ; 0x94
+      ; 0x04
+      ; 0xA3
+      ; 0x08
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0xD7
+L68:
+      dup
+      iftrue              L73
+
+      pop
+      getlocal0
+      convert_b
+L73:
+      iffalse             L91
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "colorTransform")
+      setproperty         QName(PackageNamespace(""), "colorTransform")
+
+      getlocal            4
+      dup
+      iffalse             L85
+
+      pop
+      getlocal3
+      convert_b
+L85:
+      iftrue              L91
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-R4")
+      setproperty         QName(PackageNamespace(""), "matrix")
+
+L91:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-H9"), "removeParticle") flag OVERRIDE
+   method
+    refid "_-Gf:_-OD/instance/_-H9:removeParticle"
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0xC2
+      ; 0x02
+      ; 0xD6
+      ; 0xA2
+      ; 0x94
+      ; 0x02
+      ; 0x91
+      ; 0x1E
+L12:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      jump                L24
+
+      ; 0xD3
+      ; 0x08
+      ; 0x02
+      ; 0xA9
+      ; 0xAD
+      ; 0xAD
+      ; 0xD2
+L24:
+      getlocal2
+      dup
+      iffalse             L30
+
+      pop
+      getlocal1
+      convert_b
+L30:
+      iftrue              L42
+
+      findpropstrict      QName(PackageNamespace(""), "removeChild")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "_-Ao")
+      callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+      getlocal3
+      dup
+      iftrue              L41
+
+      pop
+      getlocal1
+      convert_b
+L41:
+      iffalse             L45
+
+L42:
+      getlocal0
+      getlocal1
+      callsupervoid       QName(ProtectedNamespace("_-EM"), "removeParticle"), 1
+L45:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Gf:_-OD/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,42 @@
+method
+ refid "_-3I:_-IG/instance/_-F9/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "int")
+ body
+  maxstack 5
+  localcount 3
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(PackageNamespace(""), "int")
+   findpropstrict      QName(PackageNamespace(""), "Distance")
+   getlocal1
+   getlex              QName(PackageInternalNs("_-3I"), "to")
+   callproperty        QName(PackageNamespace(""), "Distance"), 2
+   pushbyte            50
+   divide
+   findpropstrict      QName(PackageNamespace(""), "buildingStrength")
+   getlocal1
+   callproperty        QName(PackageNamespace(""), "buildingStrength"), 1
+   add
+   findpropstrict      QName(PackageNamespace(""), "Distance")
+   getlocal2
+   getlex              QName(PackageInternalNs("_-3I"), "to")
+   callproperty        QName(PackageNamespace(""), "Distance"), 2
+   pushbyte            50
+   divide
+   findpropstrict      QName(PackageNamespace(""), "buildingStrength")
+   getlocal2
+   callproperty        QName(PackageNamespace(""), "buildingStrength"), 1
+   add
+   subtract
+   pushdouble          0.5
+   add
+   callproperty        QName(PackageNamespace(""), "int"), 1
+   getlex              QName(PackageInternalNs("_-3I"), "sign")
+   multiply
+   returnvalue
+  end ; code
+ end ; body
+end ; method

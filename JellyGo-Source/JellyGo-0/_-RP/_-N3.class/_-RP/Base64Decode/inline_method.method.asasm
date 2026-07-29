@@ -1,0 +1,24 @@
+method
+ refid "_-RP:_-N3/class/_-RP:Base64Decode/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 20
+  localcount 20
+  initscopedepth 10
+  maxscopedepth 20
+  code
+L0:
+   newfunction         "_-RP:_-N3/class/_-RP:Base64Decode"
+   pop
+   ; Error: Out-of-bounds constant index
+   ; 0x40
+   ; 0xAA
+   ; 0x1E
+L5:
+   pop
+   newclass            "_-RP:_-OP"
+   pop
+  end ; code
+  try from L0 to L0 target L5 type null name null end
+ end ; body
+end ; method

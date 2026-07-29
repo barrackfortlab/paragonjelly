@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-Dt:_-8E/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-8E", [PackageNamespace("_-Dt")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    newclass            "_-Dt:_-8E"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-Dt"), "_-8E")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Dt"), "_-8E")
+  #include "_-8E.class.asasm"
+ end ; trait
+end ; script

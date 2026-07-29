@@ -1,0 +1,53 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#7"
+ param QName(PackageNamespace("flash.events"), "MouseEvent")
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ flag HAS_OPTIONAL
+ optional Null()
+ body
+  maxstack 3
+  localcount 3
+  initscopedepth 6
+  maxscopedepth 7
+  code
+   newactivation
+   dup
+   setlocal2
+
+   pushscope
+
+   getscopeobject      0
+   getlocal1
+   setslot             1
+
+   findproperty        QName(PackageInternalNs("_-3I"), "mouseOver")
+   pushfalse
+   setproperty         QName(PackageInternalNs("_-3I"), "mouseOver")
+
+   getscopeobject      0
+   getslot             1
+   iftrue              L20
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   getlex              QName(PackageInternalNs("_-3I"), "neededTypes")
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   jump                L25
+
+L20:
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   newfunction         "_-3I:_-5h/instance/init/inline_method#6"
+   pushshort           2000
+   callpropvoid        QName(PackageNamespace(""), "setTimeout"), 2
+
+L25:
+   returnvoid
+  end ; code
+  trait slot QName(PackageInternalNs("_-3I"), "e") slotid 1 type QName(PackageNamespace("flash.events"), "MouseEvent") value Null() end
+ end ; body
+end ; method

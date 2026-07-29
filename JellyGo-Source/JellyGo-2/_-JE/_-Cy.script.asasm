@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-JE:_-Cy/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-JE:_-Cy"
+    popscope
+    initproperty        QName(PackageNamespace("_-JE"), "_-Cy")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-JE"), "_-Cy") slotid 1
+  #include "_-Cy.class.asasm"
+ end ; trait
+end ; script

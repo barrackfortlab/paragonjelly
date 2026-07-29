@@ -1,0 +1,28 @@
+method
+ refid "_-3I:_-IG/instance/sortByStrength/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "int")
+ body
+  maxstack 4
+  localcount 3
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(PackageNamespace(""), "int")
+   findpropstrict      QName(PackageNamespace(""), "buildingStrength")
+   getlocal1
+   callproperty        QName(PackageNamespace(""), "buildingStrength"), 1
+   findpropstrict      QName(PackageNamespace(""), "buildingStrength")
+   getlocal2
+   callproperty        QName(PackageNamespace(""), "buildingStrength"), 1
+   subtract
+   pushdouble          0.5
+   add
+   callproperty        QName(PackageNamespace(""), "int"), 1
+   getlex              QName(PackageInternalNs("_-3I"), "sign")
+   multiply
+   returnvalue
+  end ; code
+ end ; body
+end ; method

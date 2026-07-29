@@ -1,0 +1,62 @@
+class
+ refid "_-3I:_-G4"
+ instance QName(PackageNamespace("_-3I"), "_-G4")
+  extends QName(PackageNamespace("mx.core"), "ByteArrayAsset")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-2s")
+  iinit
+   refid "_-3I:_-G4/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xD3
+     ; 0xA3
+     ; 0xAF
+     ; 0x20
+     ; 0x26
+     ; 0x75
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-3I:_-G4/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

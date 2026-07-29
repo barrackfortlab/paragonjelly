@@ -1,0 +1,25 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#19"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "String")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findproperty        QName(PackageInternalNs("_-3I"), "step")
+   pushbyte            2
+   setproperty         QName(PackageInternalNs("_-3I"), "step")
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "good"
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

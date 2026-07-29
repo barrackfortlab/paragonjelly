@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-3I:_-Ot/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Ot", [PackageNamespace("_-3I")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-3I:_-Ot"
+    popscope
+    initproperty        QName(PackageNamespace("_-3I"), "_-Ot")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-3I"), "_-Ot")
+  #include "_-Ot.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,137 @@
+class
+ refid "_-Hf"
+ instance QName(PackageNamespace(""), "_-Hf")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Hf")
+  iinit
+   refid "_-Hf/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x2B
+     ; 0xB3
+     ; 0x82
+     ; 0x87
+     ; 0x20
+     ; 0xA2
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iffalse             L20
+
+     pop
+     getlocal0
+     convert_b
+L20:
+     iftrue              L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "barracks_l4_n100") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l0_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l1_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l0_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "background") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "fort_l2_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n25") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "house_l0_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l0_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n50") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l2_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n40") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l2_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l2_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l2_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n4") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l0_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n100") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l0_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n50") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n40") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n1") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l2_n75") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "boss_l0_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "house_l0_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l0_n0") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l4_n25") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "_-4Z") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n25") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n25") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l3_n80") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "boss_l0_n70") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n40") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l4_n50") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l0_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l4_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l4_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l2_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l4_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l4_n10") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l2_n0") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l3_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n15") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l2_n2") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n50") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l2_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l1_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "fort_l0_n5") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n20") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "lab_l0_n50") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l2_n30") type QName(PackageNamespace(""), "_-Fx") end
+  trait slot QName(PackageNamespace(""), "barracks_l1_n15") type QName(PackageNamespace(""), "_-Fx") end
+ end ; instance
+ cinit
+  refid "_-Hf/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,28 @@
+method
+ refid "_-FN:_-Oi/instance/_-FN:_-Oi/_-Iv/inline_method#0"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 14
+  maxscopedepth 14
+  code
+   getlex              QName(PackageNamespace(""), "stage")
+   getlex              QName(PackageNamespace("flash.events"), "Event")
+   getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+   getlex              QName(PrivateNamespace("*", "_-FN:_-Oi"), "_-0q")
+   callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+   getlex              QName(PrivateNamespace("*", "_-FN:_-Oi"), "level")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "cacheAsBitmap")
+
+   getlex              QName(PackageNamespace(""), "stage")
+   getlex              QName(PackageNamespace("flash.display"), "StageQuality")
+   getproperty         QName(PackageNamespace(""), "MEDIUM")
+   setproperty         QName(PackageNamespace(""), "quality")
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

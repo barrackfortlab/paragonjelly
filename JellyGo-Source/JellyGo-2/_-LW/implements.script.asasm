@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-LW:implements/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("implements", [PackageNamespace("_-LW")])
+    pushnull
+    newclass            "_-LW:implements"
+    initproperty        QName(PackageNamespace("_-LW"), "implements")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-LW"), "implements")
+  #include "implements.class.asasm"
+ end ; trait
+end ; script

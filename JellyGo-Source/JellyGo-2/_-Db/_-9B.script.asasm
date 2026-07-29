@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-Db:_-9B/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-Db:_-9B"
+    popscope
+    initproperty        QName(PackageNamespace("_-Db"), "_-9B")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Db"), "_-9B") slotid 1
+  #include "_-9B.class.asasm"
+ end ; trait
+end ; script

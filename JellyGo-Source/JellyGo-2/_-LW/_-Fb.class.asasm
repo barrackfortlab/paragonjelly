@@ -1,0 +1,207 @@
+class
+ refid "_-LW:_-Fb"
+ instance QName(PackageNamespace("_-LW"), "_-Fb")
+  extends QName(PackageNamespace("_-LW"), "_-JW")
+  implements Multiname("implements", [PackageNamespace("_-LW")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-1b")
+  iinit
+   refid "_-LW:_-Fb/instance/init"
+   flag NEED_REST
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L12
+
+     ; 0xC2
+     ; 0x02
+     ; 0xA1
+     ; 0xD6
+     ; 0xD6
+     ; 0xD0
+     ; 0x08
+     ; 0x02
+L12:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L21
+
+     pop
+     getlocal3
+     convert_b
+L21:
+     iffalse             L83
+
+     getlocal1
+     getlocal2
+     dup
+     iftrue              L29
+
+     pop
+     getlocal1
+     convert_b
+L29:
+     iffalse             L86
+
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            1
+     equals
+     getlocal3
+     dup
+     iffalse             L51
+
+     pop
+     jump                L49
+
+     ; 0xC2
+     ; 0x02
+     ; 0xC3
+     ; 0x02
+     ; 0xC2
+     ; 0x02
+     ; 0x93
+     ; 0x92
+     ; 0x02
+     ; 0x92
+     ; 0x02
+L49:
+     getlocal1
+     convert_b
+L51:
+     iftrue              L82
+
+     dup
+     iffalse             L82
+
+     getlocal2
+     iffalse             L82
+
+     pop
+     getlocal2
+     dup
+     iftrue              L63
+
+     pop
+     getlocal0
+     convert_b
+L63:
+     iffalse             L83
+
+     getlocal1
+     getlocal2
+     iffalse             L91
+
+     jump                L76
+
+     ; 0x73
+     ; 0x93
+     ; 0xC2
+     ; 0x02
+     ; 0xC2
+     ; 0x02
+     ; 0x85
+     ; 0x1D
+L76:
+     pushbyte            0
+     getlocal3
+     iftrue              L87
+
+     getproperty         MultinameL([PrivateNamespace("*", "_-LW:_-Fb/instance/init#0"), PackageNamespace(""), PrivateNamespace("*", "_-LW:_-Fb/instance/init#1"), PackageNamespace("_-LW"), PackageInternalNs("_-LW"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-1b"), StaticProtectedNs("_-1b"), StaticProtectedNs("_-6v")])
+     getlex              QName(PackageNamespace(""), "Array")
+     istypelate
+L82:
+     iffalse             L90
+
+L83:
+     getlocal1
+     getlocal3
+     iftrue              L91
+
+L86:
+     pushbyte            0
+L87:
+     getproperty         MultinameL([PrivateNamespace("*", "_-LW:_-Fb/instance/init#0"), PackageNamespace(""), PrivateNamespace("*", "_-LW:_-Fb/instance/init#1"), PackageNamespace("_-LW"), PackageInternalNs("_-LW"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-1b"), StaticProtectedNs("_-1b"), StaticProtectedNs("_-6v")])
+     coerce              QName(PackageNamespace(""), "Array")
+     jump                L92
+
+L90:
+     getlocal1
+L91:
+     coerce              QName(PackageNamespace(""), "Array")
+L92:
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal1
+
+     getlocal3
+     iftrue              L99
+
+     getlocal0
+     getlocal1
+     constructsuper      1
+
+L99:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageNamespace(""), "add")
+   method
+    refid "_-LW:_-Fb/instance/add"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace("_-LW"), "_-17")
+    body
+     maxstack 4
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(ProtectedNamespace("_-6v"), "_-6C")
+      jump                L10
+
+      ; 0xB1
+      ; 0xA4
+      ; 0x23
+      ; 0xB3
+      ; 0x73
+      ; 0xB3
+L10:
+      getlocal1
+      callproperty        QName(ProtectedNamespace("_-6v"), "_-6C"), 1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-LW:_-Fb/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,29 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#8"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "uint")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 3
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-OZ")
+   callpropvoid        QName(PackageNamespace(""), "_-DG"), 0
+
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   getlex              QName(PackageInternalNs("_-3I"), "youHaveMoreJelliesOrAllSelected")
+   getlex              QName(PackageInternalNs("_-3I"), "selectAllBuildingsAction")
+   callpropvoid        QName(PackageNamespace(""), "_-Aw"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

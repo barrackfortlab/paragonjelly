@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-DD:_-QC/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    newclass            "_-DD:_-QC"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-DD"), "_-QC")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-DD"), "_-QC") slotid 1
+  #include "_-QC.class.asasm"
+ end ; trait
+end ; script

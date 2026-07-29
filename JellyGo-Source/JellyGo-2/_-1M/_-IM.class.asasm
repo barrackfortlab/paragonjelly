@@ -1,0 +1,125 @@
+class
+ refid "_-1M:_-IM"
+ instance QName(PackageNamespace("_-1M"), "_-IM")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-JO")
+  iinit
+   refid "_-1M:_-IM/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x1F
+     ; 0x2A
+     ; 0x93
+     ; 0x1C
+     ; 0x1E
+     ; 0x23
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L25
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iftrue              L24
+
+     pop
+     getlocal0
+     convert_b
+L24:
+     iffalse             L30
+
+L25:
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            14
+     getlocal0
+     getproperty         QName(PackageInternalNs("_-1M"), "frame15")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+L30:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("_-1M"), "frame15")
+   method
+    refid "_-1M:_-IM/instance/_-1M:frame15"
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xA8
+      ; 0xD3
+      ; 0xC5
+      ; 0x30
+      ; 0x1F
+      ; 0xD7
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      dup
+      iffalse             L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iftrue              L23
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+L23:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-1M:_-IM/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

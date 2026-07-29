@@ -1,0 +1,99 @@
+class
+ refid "_-LW:_-17"
+ instance QName(PackageNamespace("_-LW"), "_-17")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-LW:_-17/instance/init"
+  end ; method
+  trait getter QName(Namespace("_-S3"), "listener")
+   method
+    refid "_-LW:_-17/instance/_-S3:listener/getter"
+    returns QName(PackageNamespace(""), "Function")
+   end ; method
+  end ; trait
+  trait setter QName(Namespace("_-S3"), "listener")
+   method
+    refid "_-LW:_-17/instance/_-S3:listener/setter"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-S3"), "params")
+   method
+    refid "_-LW:_-17/instance/_-S3:params/getter"
+    returns QName(PackageNamespace(""), "Array")
+   end ; method
+  end ; trait
+  trait setter QName(Namespace("_-S3"), "params")
+   method
+    refid "_-LW:_-17/instance/_-S3:params/setter"
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-S3"), "_-Iq")
+   method
+    refid "_-LW:_-17/instance/_-S3:_-Iq/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-S3"), "priority")
+   method
+    refid "_-LW:_-17/instance/_-S3:priority/getter"
+    returns QName(PackageNamespace(""), "int")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-S3"), "enabled")
+   method
+    refid "_-LW:_-17/instance/_-S3:enabled/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+   end ; method
+  end ; trait
+  trait setter QName(Namespace("_-S3"), "enabled")
+   method
+    refid "_-LW:_-17/instance/_-S3:enabled/setter"
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-S3"), "execute0")
+   method
+    refid "_-LW:_-17/instance/_-S3:execute0"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-S3"), "execute1")
+   method
+    refid "_-LW:_-17/instance/_-S3:execute1"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-S3"), "_-IR")
+   method
+    refid "_-LW:_-17/instance/_-S3:_-IR"
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-S3"), "remove")
+   method
+    refid "_-LW:_-17/instance/_-S3:remove"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-LW:_-17/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

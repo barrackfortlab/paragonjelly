@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-O1:_-13/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-13", [PackageNamespace("_-O1")])
+    pushnull
+    newclass            "_-O1:_-13"
+    initproperty        QName(PackageNamespace("_-O1"), "_-13")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-O1"), "_-13")
+  #include "_-13.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,25 @@
+method
+ refid "var:_-R1/class/_-HF/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 4
+  maxscopedepth 4
+  code
+   getlex              QName(PackageInternalNs("var"), "menu")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "cacheAsBitmap")
+
+   getlex              QName(PackageInternalNs("var"), "callback")
+   pushnull
+   ifeq                L9
+
+   findpropstrict      QName(PackageInternalNs("var"), "callback")
+   callproplex         QName(PackageInternalNs("var"), "callback"), 0
+   pop
+L9:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

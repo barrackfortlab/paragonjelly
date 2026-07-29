@@ -1,0 +1,24 @@
+method
+ refid "_-RP:_-Mn/class/_-RP:_-AR/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 20
+  localcount 20
+  initscopedepth 10
+  maxscopedepth 20
+  code
+L0:
+   newfunction         "_-RP:_-Mn/class/_-RP:_-AR"
+   pop
+   ; Error: Out-of-bounds constant index
+   ; 0x40
+   ; 0xB5
+   ; 0x0C
+L5:
+   pop
+   newclass            "_-3z:_-Mz"
+   pop
+  end ; code
+  try from L0 to L0 target L5 type null name null end
+ end ; body
+end ; method

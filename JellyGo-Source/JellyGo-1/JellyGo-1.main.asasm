@@ -1,0 +1,8 @@
+#version 4
+program
+ minorversion 16
+ majorversion 46
+
+ #include "com/avoxgames/jelly/Screenshots_mc.script.asasm"
+
+end ; program

@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-PO:BezierPlugin/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("BezierPlugin", [PackageNamespace("_-PO")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    newclass            "_-PO:BezierPlugin"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-PO"), "BezierPlugin")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-PO"), "BezierPlugin")
+  #include "BezierPlugin.class.asasm"
+ end ; trait
+end ; script

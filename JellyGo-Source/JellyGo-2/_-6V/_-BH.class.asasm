@@ -1,0 +1,180 @@
+class
+ refid "_-6V:_-BH"
+ instance QName(PackageNamespace("_-6V"), "_-BH")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-E1")
+  iinit
+   refid "_-6V:_-BH/instance/init"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace("_-6V"), "_-BH")
+   param QName(PackageNamespace(""), "int")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional Integer(0)
+   body
+    maxstack 4
+    localcount 11
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xA2
+     ; 0xC5
+     ; 0x94
+     ; 0x08
+     ; 0xD2
+     ; 0xD0
+     ; 0x08
+     ; 0x07
+L12:
+     setlocal            9
+
+     setlocal            10
+
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal            9
+     dup
+     iffalse             L24
+
+     pop
+     getlocal2
+     convert_b
+L24:
+     iftrue              L86
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "target")
+
+     getlocal            10
+     iffalse             L83
+
+     getlocal0
+     getlocal2
+     jump                L41
+
+     ; 0x63
+     ; 0x04
+     ; 0xA1
+     ; 0x94
+     ; 0x05
+     ; 0x96
+     ; 0xAA
+     ; 0xD2
+L41:
+     initproperty        QName(PackageNamespace(""), "_-88")
+
+     getlocal            10
+     iffalse             L68
+
+     getlocal0
+     getlocal3
+     initproperty        QName(PackageNamespace(""), "start")
+
+     getlocal            10
+     dup
+     iftrue              L53
+
+     pop
+     getlocal2
+     convert_b
+L53:
+     iffalse             L80
+
+     getlocal0
+     jump                L66
+
+     ; 0x63
+     ; 0x06
+     ; 0x82
+     ; 0x08
+     ; 0x04
+     ; 0x73
+     ; 0x94
+     ; 0x02
+     ; 0xC3
+     ; 0x02
+L66:
+     getlocal            4
+     initproperty        QName(PackageNamespace(""), "change")
+
+L68:
+     getlocal0
+     getlocal            5
+     initproperty        QName(PackageNamespace(""), "name")
+
+     getlocal0
+     getlocal            6
+     initproperty        QName(PackageNamespace(""), "_-SL")
+
+     getlocal            9
+     iftrue              L80
+
+     getlocal            7
+     iffalse             L86
+
+     getlocal            9
+     iftrue              L83
+
+L80:
+     getlocal            7
+     getlocal0
+     setproperty         QName(PackageNamespace(""), "_-43")
+
+L83:
+     getlocal0
+     getlocal            7
+     initproperty        QName(PackageNamespace(""), "_-CI")
+
+L86:
+     getlocal0
+     getlocal            8
+     initproperty        QName(PackageNamespace(""), "priority")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "target") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "_-88") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "start") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "change") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "name") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "priority") type QName(PackageNamespace(""), "int") end
+  trait slot QName(PackageNamespace(""), "_-SL") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(PackageNamespace(""), "_-CI") type QName(PackageNamespace("_-6V"), "_-BH") end
+  trait slot QName(PackageNamespace(""), "_-43") type QName(PackageNamespace("_-6V"), "_-BH") end
+ end ; instance
+ cinit
+  refid "_-6V:_-BH/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

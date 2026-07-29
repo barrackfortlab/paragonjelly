@@ -1,0 +1,19 @@
+method
+ refid "_-3I:_-BG/instance/_-M9/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-BA")
+ param QName(PackageNamespace(""), "int")
+ param null
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 1
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   callproperty        QName(PackageNamespace(""), "_-BY"), 0
+   not
+   returnvalue
+  end ; code
+ end ; body
+end ; method

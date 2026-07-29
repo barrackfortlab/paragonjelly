@@ -1,0 +1,33 @@
+method
+ refid "_-Gj:_-Sv/instance/_-3w:_-O5/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 5
+  localcount 1
+  initscopedepth 10
+  maxscopedepth 10
+  code
+   findpropstrict      QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "switchState")
+   getlex              QName(PackageInternalNs("_-Gj"), "state")
+   callpropvoid        QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "switchState"), 1
+
+   getlex              QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "currentState")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "currentState")
+   pushtrue
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "screenTransition")
+   getlex              QName(PrivateNamespace("*", "_-Gj:_-Sv/instance"), "currentState")
+   getlex              QName(PackageInternalNs("_-Gj"), "transition")
+   getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+   getproperty         QName(PackageNamespace(""), "IN")
+   pushdouble          0.5
+   callpropvoid        QName(PackageNamespace(""), "start"), 4
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

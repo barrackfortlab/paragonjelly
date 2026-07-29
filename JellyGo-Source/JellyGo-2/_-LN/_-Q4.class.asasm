@@ -1,0 +1,622 @@
+class
+ refid "_-LN:_-Q4"
+ instance QName(PackageNamespace("_-LN"), "_-Q4")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-S2")
+  iinit
+   refid "_-LN:_-Q4/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xC6
+     ; 0x26
+     ; 0xC7
+     ; 0xB1
+     ; 0xA2
+     ; 0x77
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "created_barracks") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "created_forts") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "created_labs") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "upgrades") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "upgrades_cost") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "jellies_survived") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "jellies_produced") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "jellies_killed") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "jellies_killed_fort") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "lab_captures") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "lab_freezes") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "lab_infects") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "bonuses") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "captured_neutral") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "captured_total") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "maxed_barracks") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "maxed_forts") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "maxed_labs") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "moves") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "time") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "score") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PackageNamespace(""), "stars") type QName(PackageNamespace(""), "uint") end
+  trait method QName(PackageNamespace(""), "load")
+   method
+    refid "_-LN:_-Q4/instance/load"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L12
+
+      ; 0xA2
+      ; 0xC4
+      ; 0x28
+      ; 0xB0
+      ; 0xC3
+      ; 0x02
+      ; 0xC2
+      ; 0x05
+L12:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushundefined
+      coerce_a
+      setlocal2
+
+      pushbyte            0
+      setlocal3
+
+      getlocal1
+      jump                L30
+
+      ; 0x08
+      ; 0x05
+      ; 0xD3
+      ; 0xA1
+      ; 0x92
+      ; 0x05
+      ; 0xB0
+      ; 0xA4
+L30:
+      coerce_a
+      setlocal            4
+
+      jump                L52
+
+L33:
+      label
+      getlocal            4
+      getlocal3
+      nextname
+      coerce_a
+      setlocal2
+
+      getlocal            6
+      dup
+      iffalse             L45
+
+      pop
+      getlocal3
+      convert_b
+L45:
+      iftrue              L52
+
+      getlocal0
+      getlocal2
+      getlocal1
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-LN:_-Q4"), PrivateNamespace("*", "_-LN:_-Q4/instance"), PackageNamespace(""), PackageNamespace("_-LN"), PackageInternalNs("_-LN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-S2"), StaticProtectedNs("_-S2")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-LN:_-Q4"), PrivateNamespace("*", "_-LN:_-Q4/instance"), PackageNamespace(""), PackageNamespace("_-LN"), PackageInternalNs("_-LN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-S2"), StaticProtectedNs("_-S2")])
+
+L52:
+      hasnext2            4, 3
+      iftrue              L33
+
+      kill                4
+      kill                3
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "save")
+   method
+    refid "_-LN:_-Q4/instance/save"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "calculateScore")
+   method
+    refid "_-LN:_-Q4/instance/calculateScore"
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "uint")
+    returns QName(PackageNamespace(""), "uint")
+    body
+     maxstack 6
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xA4
+      ; 0x2A
+      ; 0xB0
+      ; 0xD2
+      ; 0x1F
+      ; 0xD3
+L10:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      getlocal            6
+      dup
+      iftrue              L20
+
+      pop
+      getlocal3
+      convert_b
+L20:
+      iffalse             L34
+
+      getlocal0
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "time")
+
+      getlocal            6
+      dup
+      iftrue              L30
+
+      pop
+      getlocal0
+      convert_b
+L30:
+      iffalse             L34
+
+      getlocal0
+      getlocal2
+      setproperty         QName(PackageNamespace(""), "jellies_survived")
+
+L34:
+      getlocal3
+      getlocal1
+      divide
+      getlocal            5
+      iftrue              L40
+
+      convert_d
+L40:
+      dup
+      setlocal            4
+
+      getlocal            5
+      iftrue              L66
+
+      pushbyte            1
+      ifnlt               L84
+
+      getlocal            5
+      dup
+      iffalse             L52
+
+      pop
+      getlocal0
+      convert_b
+L52:
+      iftrue              L166
+
+      getlocal            4
+      getlocal            6
+      iffalse             L66
+
+      getlocal            4
+      multiply
+      getlocal            6
+      dup
+      iftrue              L64
+
+      pop
+      getlocal2
+      convert_b
+L64:
+      iffalse             L66
+
+      convert_d
+L66:
+      setlocal            4
+
+      getlocal            6
+      dup
+      iftrue              L83
+
+      pop
+      jump                L81
+
+      ; 0xC3
+      ; 0x04
+      ; 0xC2
+      ; 0x03
+      ; 0x63
+      ; 0x04
+      ; 0xD2
+      ; 0x20
+      ; 0x82
+L81:
+      getlocal0
+      convert_b
+L83:
+      iffalse             L166
+
+L84:
+      getlocal0
+      getlocal2
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "jellies_killed")
+      add
+      getlocal            6
+      dup
+      iftrue              L95
+
+      pop
+      getlocal0
+      convert_b
+L95:
+      iffalse             L165
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "upgrades_cost")
+      getlocal            6
+      dup
+      iftrue              L104
+
+      pop
+      getlocal3
+      convert_b
+L104:
+      iffalse             L122
+
+      add
+      getlocal            6
+      dup
+      iftrue              L112
+
+      pop
+      getlocal3
+      convert_b
+L112:
+      iffalse             L165
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "jellies_killed_fort")
+      getlocal            6
+      dup
+      iftrue              L121
+
+      pop
+      getlocal3
+      convert_b
+L121:
+      iffalse             L151
+
+L122:
+      pushdouble          0.5
+      multiply
+      getlocal            6
+      dup
+      iftrue              L130
+
+      pop
+      getlocal1
+      convert_b
+L130:
+      iffalse             L155
+
+      add
+      getlocal            5
+      dup
+      iffalse             L148
+
+      jump                L145
+
+      ; 0x92
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0x96
+      ; 0x63
+      ; 0x04
+      ; 0x27
+      ; 0x78
+L145:
+      pop
+      getlocal1
+      convert_b
+L148:
+      iftrue              L163
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "captured_neutral")
+L151:
+      pushbyte            10
+      multiply
+      getlocal            5
+      iftrue              L164
+
+L155:
+      add
+      getlocal            6
+      dup
+      iftrue              L162
+
+      pop
+      getlocal3
+      convert_b
+L162:
+      iffalse             L165
+
+L163:
+      getlocal            4
+L164:
+      multiply
+L165:
+      initproperty        QName(PackageNamespace(""), "score")
+
+L166:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "score")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "add")
+   method
+    refid "_-LN:_-Q4/instance/add"
+    param QName(PackageNamespace("_-LN"), "_-Q4")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x08
+      ; 0x04
+      ; 0x2B
+      ; 0xC3
+      ; 0x04
+      ; 0xC3
+      ; 0x02
+      ; 0x97
+      ; 0xAE
+L13:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal2
+
+      pushbyte            0
+      setlocal3
+
+      jump                L34
+
+      ; 0x63
+      ; 0x05
+      ; 0xC3
+      ; 0x05
+      ; 0x63
+      ; 0x04
+      ; 0x62
+      ; 0x05
+      ; 0xA2
+      ; 0xC2
+      ; 0x02
+L34:
+      getlocal0
+      coerce_a
+      setlocal            4
+
+      jump                L56
+
+L38:
+      label
+      getlocal            4
+      getlocal3
+      nextname
+      coerce_s
+      setlocal2
+
+      getlocal            5
+      iftrue              L56
+
+      getlocal0
+      getlocal2
+      getlocal0
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-LN:_-Q4"), PrivateNamespace("*", "_-LN:_-Q4/instance"), PackageNamespace(""), PackageNamespace("_-LN"), PackageInternalNs("_-LN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-S2"), StaticProtectedNs("_-S2")])
+      getlocal1
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-LN:_-Q4"), PrivateNamespace("*", "_-LN:_-Q4/instance"), PackageNamespace(""), PackageNamespace("_-LN"), PackageInternalNs("_-LN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-S2"), StaticProtectedNs("_-S2")])
+      add
+      setproperty         MultinameL([PrivateNamespace("*", "_-LN:_-Q4"), PrivateNamespace("*", "_-LN:_-Q4/instance"), PackageNamespace(""), PackageNamespace("_-LN"), PackageInternalNs("_-LN"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-S2"), StaticProtectedNs("_-S2")])
+
+L56:
+      hasnext2            4, 3
+      iftrue              L38
+
+      kill                4
+      kill                3
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "clone")
+   method
+    refid "_-LN:_-Q4/instance/clone"
+    returns QName(PackageNamespace("_-LN"), "_-Q4")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x57
+      ; 0x08
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0xAA
+L14:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-LN"), "_-Q4")
+      constructprop       QName(PackageNamespace("_-LN"), "_-Q4"), 0
+      coerce              QName(PackageNamespace("_-LN"), "_-Q4")
+      setlocal1
+
+      getlocal3
+      iffalse             L27
+
+      getlocal1
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+L27:
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-LN:_-Q4/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x23
+    ; 0xC7
+    ; 0x75
+    ; 0x73
+    ; 0x21
+    ; 0x30
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iftrue              L20
+
+    pop
+    getlocal1
+    convert_b
+L20:
+    iffalse             L24
+
+    findproperty        QName(PrivateNamespace("*", "_-LN:_-Q4"), "_-80")
+    pushint             1096175448
+    initproperty        QName(PrivateNamespace("*", "_-LN:_-Q4"), "_-80")
+
+L24:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace("*", "_-LN:_-Q4"), "_-80") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(1096175448) end
+end ; class

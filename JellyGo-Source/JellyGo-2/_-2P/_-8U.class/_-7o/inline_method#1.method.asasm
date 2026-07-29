@@ -1,0 +1,18 @@
+method
+ refid "_-2P:_-8U/class/_-7o/inline_method#1"
+ param QName(PackageNamespace("flash.events"), "KeyboardEvent")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 2
+  initscopedepth 4
+  maxscopedepth 4
+  code
+   getlex              QName(PackageNamespace("_-2P"), "_-8U")
+   getlocal1
+   callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

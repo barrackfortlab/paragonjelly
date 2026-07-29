@@ -1,0 +1,161 @@
+class
+ refid "_-6O:_-Eg"
+ instance QName(PackageNamespace("_-6O"), "_-Eg")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("var ")
+  iinit
+   refid "_-6O:_-Eg/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xC4
+     ; 0x82
+     ; 0xA4
+     ; 0x07
+     ; 0x1D
+     ; 0x85
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iffalse             L20
+
+     pop
+     getlocal1
+     convert_b
+L20:
+     iftrue              L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-6O:_-Eg/class/init"
+  body
+   maxstack 6
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xD1
+    ; 0xAD
+    ; 0x95
+    ; 0xA7
+    ; 0x74
+    ; 0x85
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    dup
+    iftrue              L19
+
+    pop
+    getlocal0
+    convert_b
+L19:
+    iffalse             L49
+
+    findproperty        QName(PackageNamespace(""), "_-GA")
+    pushstring          "freeze"
+    jump                L29
+
+    ; 0x20
+    ; 0xD0
+    ; 0x21
+    ; 0x75
+    ; 0x96
+    ; 0xB1
+L29:
+    initproperty        QName(PackageNamespace(""), "_-GA")
+
+    getlocal1
+    iffalse             L59
+
+    findproperty        QName(PackageNamespace(""), "_-NZ")
+    pushstring          "infect"
+    initproperty        QName(PackageNamespace(""), "_-NZ")
+
+    jump                L42
+
+    ; 0xD1
+    ; 0x70
+    ; 0xAC
+    ; 0xAE
+    ; 0x75
+    ; 0x1E
+L42:
+    getlocal2
+    dup
+    iffalse             L48
+
+    pop
+    getlocal2
+    convert_b
+L48:
+    iftrue              L65
+
+L49:
+    findproperty        QName(PackageNamespace(""), "_-EL")
+    pushstring          "capture"
+    initproperty        QName(PackageNamespace(""), "_-EL")
+
+    getlocal1
+    dup
+    iftrue              L58
+
+    pop
+    getlocal1
+    convert_b
+L58:
+    iffalse             L65
+
+L59:
+    findproperty        QName(PackageNamespace(""), "_-H3")
+    getlex              QName(PackageNamespace(""), "_-GA")
+    getlex              QName(PackageNamespace(""), "_-NZ")
+    getlex              QName(PackageNamespace(""), "_-EL")
+    newarray            3
+    initproperty        QName(PackageNamespace(""), "_-H3")
+
+L65:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-GA") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("freeze") end
+ trait const QName(PackageNamespace(""), "_-NZ") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("infect") end
+ trait const QName(PackageNamespace(""), "_-EL") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("capture") end
+ trait const QName(PackageNamespace(""), "_-H3") slotid 4 type QName(PackageNamespace(""), "Array") end
+end ; class

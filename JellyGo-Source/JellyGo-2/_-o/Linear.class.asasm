@@ -1,0 +1,440 @@
+class
+ refid "_-o:Linear"
+ instance QName(PackageNamespace("_-o"), "Linear")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-C9")
+  iinit
+   refid "_-o:Linear/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xA8
+     ; 0x27
+     ; 0xD1
+     ; 0x97
+     ; 0x96
+     ; 0x95
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-o:Linear/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x75
+    ; 0x1E
+    ; 0xD1
+    ; 0xD7
+    ; 0xA1
+    ; 0xA2
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L19
+
+    findproperty        QName(PackageNamespace(""), "_-HL")
+    pushbyte            0
+    initproperty        QName(PackageNamespace(""), "_-HL")
+
+L19:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-HL") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(0) end
+ trait method QName(PackageNamespace(""), "easeNone") flag FINAL dispid 3
+  method
+   refid "_-o:Linear/class/easeNone"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xAF
+     ; 0xD2
+     ; 0x63
+     ; 0x04
+     ; 0xAB
+     ; 0x78
+     ; 0x63
+     ; 0x04
+L12:
+     setlocal            5
+
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            5
+     iftrue              L31
+
+     getlocal1
+     getlocal            6
+     iffalse             L32
+
+     multiply
+     getlocal            5
+     iftrue              L33
+
+     getlocal            4
+     getlocal            5
+     iftrue              L32
+
+     divide
+     getlocal            5
+     iftrue              L33
+
+L31:
+     getlocal2
+L32:
+     add
+L33:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeIn") flag FINAL dispid 4
+  method
+   refid "_-o:Linear/class/easeIn"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L13
+
+     ; 0x94
+     ; 0x04
+     ; 0xD3
+     ; 0x92
+     ; 0x03
+     ; 0x08
+     ; 0x04
+     ; 0xAC
+     ; 0xC0
+L13:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            6
+     iftrue              L49
+
+     getlocal1
+     jump                L28
+
+     ; 0x63
+     ; 0x04
+     ; 0x74
+     ; 0x29
+     ; 0x1C
+     ; 0xA7
+     ; 0x29
+L28:
+     getlocal            5
+     dup
+     iftrue              L34
+
+     pop
+     getlocal0
+     convert_b
+L34:
+     iffalse             L46
+
+     multiply
+     getlocal            5
+     dup
+     iftrue              L42
+
+     pop
+     getlocal2
+     convert_b
+L42:
+     iffalse             L49
+
+     getlocal            4
+     getlocal            5
+     iffalse             L50
+
+L46:
+     divide
+     getlocal            5
+     iffalse             L51
+
+L49:
+     getlocal2
+L50:
+     add
+L51:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeOut") flag FINAL dispid 5
+  method
+   refid "_-o:Linear/class/easeOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L14
+
+     ; 0xD6
+     ; 0xD2
+     ; 0x94
+     ; 0x02
+     ; 0xC3
+     ; 0x03
+     ; 0x92
+     ; 0x05
+     ; 0x08
+     ; 0x04
+L14:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            5
+     iffalse             L58
+
+     getlocal1
+     getlocal            5
+     dup
+     jump                L34
+
+     ; 0xC3
+     ; 0x05
+     ; 0x28
+     ; 0xC3
+     ; 0x05
+     ; 0xC3
+     ; 0x05
+     ; 0xC3
+     ; 0x02
+     ; 0xAC
+L34:
+     iftrue              L38
+
+     pop
+     getlocal0
+     convert_b
+L38:
+     iffalse             L59
+
+     multiply
+     getlocal            6
+     dup
+     iffalse             L46
+
+     pop
+     getlocal3
+     convert_b
+L46:
+     iftrue              L58
+
+     getlocal            4
+     getlocal            6
+     iftrue              L59
+
+     divide
+     getlocal            5
+     dup
+     iftrue              L57
+
+     pop
+     getlocal3
+     convert_b
+L57:
+     iffalse             L60
+
+L58:
+     getlocal2
+L59:
+     add
+L60:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeInOut") flag FINAL dispid 6
+  method
+   refid "_-o:Linear/class/easeInOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L14
+
+     ; 0x94
+     ; 0x03
+     ; 0x94
+     ; 0x03
+     ; 0xAD
+     ; 0xD3
+     ; 0x08
+     ; 0x03
+     ; 0x08
+     ; 0x05
+L14:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            5
+     dup
+     iftrue              L33
+
+     pop
+     getlocal3
+     jump                L32
+
+     ; 0xD7
+     ; 0x1E
+     ; 0x74
+     ; 0xAD
+     ; 0xC2
+     ; 0x03
+     ; 0x08
+     ; 0x04
+L32:
+     convert_b
+L33:
+     iffalse             L40
+
+     getlocal1
+     getlocal            5
+     iffalse             L57
+
+     multiply
+     getlocal            5
+     iffalse             L58
+
+L40:
+     getlocal            4
+     getlocal            6
+     dup
+     iffalse             L47
+
+     pop
+     getlocal3
+     convert_b
+L47:
+     iftrue              L57
+
+     divide
+     getlocal            6
+     dup
+     iffalse             L55
+
+     pop
+     getlocal2
+     convert_b
+L55:
+     iftrue              L58
+
+     getlocal2
+L57:
+     add
+L58:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

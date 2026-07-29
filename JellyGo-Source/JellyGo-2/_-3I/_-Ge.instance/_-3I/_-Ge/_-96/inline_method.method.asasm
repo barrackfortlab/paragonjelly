@@ -1,0 +1,56 @@
+method
+ refid "_-3I:_-Ge/instance/_-3I:_-Ge/_-96/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "int")
+ body
+  maxstack 3
+  localcount 5
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageNamespace(""), "Math")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "n")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "defense")
+   multiply
+   callproperty        QName(PackageNamespace(""), "ceil"), 1
+   coerce_a
+   setlocal3
+
+   getlex              QName(PackageNamespace(""), "Math")
+   getlocal2
+   getproperty         QName(PackageNamespace(""), "n")
+   getlocal2
+   getproperty         QName(PackageNamespace(""), "defense")
+   multiply
+   callproperty        QName(PackageNamespace(""), "ceil"), 1
+   coerce_a
+   setlocal            4
+
+   getlocal3
+   getlex              QName(PackageInternalNs("_-3I"), "maxDefense")
+   ifngt               L24
+
+   findproperty        QName(PackageInternalNs("_-3I"), "maxDefense")
+   getlocal3
+   setproperty         QName(PackageInternalNs("_-3I"), "maxDefense")
+
+L24:
+   getlocal            4
+   getlex              QName(PackageInternalNs("_-3I"), "maxDefense")
+   ifngt               L30
+
+   findproperty        QName(PackageInternalNs("_-3I"), "maxDefense")
+   getlocal            4
+   setproperty         QName(PackageInternalNs("_-3I"), "maxDefense")
+
+L30:
+   getlocal            4
+   getlocal3
+   subtract
+   returnvalue
+  end ; code
+ end ; body
+end ; method

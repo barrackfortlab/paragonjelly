@@ -1,0 +1,37 @@
+method
+ refid "_-FN:_-Oi/instance/_-FN:_-Oi/_-Iv/inline_method#1"
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ body
+  maxstack 2
+  localcount 2
+  initscopedepth 14
+  maxscopedepth 15
+  code
+   newactivation
+   dup
+   setlocal1
+
+   pushscope
+
+   getlex              QName(PrivateNamespace("*", "_-FN:_-Oi"), "story")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PrivateNamespace("*", "_-FN:_-Oi"), "level")
+   pushtrue
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(ProtectedNamespace("_-0H"), "fade")
+   getlex              QName(PrivateNamespace("*", "_-FN:_-Oi"), "FADE_DURATION")
+   callpropvoid        QName(PackageNamespace(""), "fadeOut"), 1
+
+   getlex              QName(ProtectedNamespace("_-0H"), "fade")
+   getproperty         QName(PackageNamespace(""), "done")
+   newfunction         "_-FN:_-Oi/instance/_-FN:_-Oi/_-Iv/inline_method#0"
+   callpropvoid        QName(PackageNamespace(""), "addOnce"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

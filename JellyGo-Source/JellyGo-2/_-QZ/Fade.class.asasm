@@ -1,0 +1,507 @@
+class
+ refid "_-QZ:Fade"
+ instance QName(PackageNamespace("_-QZ"), "Fade")
+  extends QName(PackageNamespace("_-QZ"), "_-6K")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("static")
+  iinit
+   refid "_-QZ:Fade/instance/init"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   flag HAS_OPTIONAL
+   optional Integer(1)
+   optional Integer(0)
+   body
+    maxstack 5
+    localcount 5
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L11
+
+     ; 0xC2
+     ; 0x02
+     ; 0x23
+     ; 0x73
+     ; 0xD2
+     ; 0xC5
+     ; 0x30
+L11:
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     iftrue              L70
+
+     getlocal0
+     constructsuper      0
+
+     getlocal            4
+     dup
+     iffalse             L33
+
+     pop
+     getlocal0
+     jump                L32
+
+     ; 0x20
+     ; 0x08
+     ; 0x03
+     ; 0xD6
+     ; 0x08
+     ; 0x02
+     ; 0xD2
+     ; 0x27
+L32:
+     convert_b
+L33:
+     iftrue              L70
+
+     findproperty        QName(PackageNamespace(""), "priority")
+     pushbyte            -5
+     initproperty        QName(PackageNamespace(""), "priority")
+
+     getlocal            4
+     jump                L47
+
+     ; 0x92
+     ; 0x02
+     ; 0xA0
+     ; 0x94
+     ; 0x03
+     ; 0xAE
+     ; 0x30
+     ; 0xD2
+L47:
+     dup
+     iffalse             L52
+
+     pop
+     getlocal0
+     convert_b
+L52:
+     iftrue              L70
+
+     getlocal0
+     getlocal1
+     getlocal3
+     iffalse             L59
+
+     getlocal2
+     subtract
+L59:
+     initproperty        QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+
+     getlocal            4
+     dup
+     iffalse             L66
+
+     pop
+     getlocal2
+     convert_b
+L66:
+     iftrue              L70
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+
+L70:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y") type QName(PackageNamespace(""), "Number") end
+  trait getter QName(PackageNamespace(""), "_-0B")
+   method
+    refid "_-QZ:Fade/instance/_-0B/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xAA
+      ; 0x29
+      ; 0xD1
+      ; 0x57
+      ; 0x2B
+      ; 0xD7
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+      getlocal1
+      dup
+      iftrue              L21
+
+      pop
+      getlocal0
+      convert_b
+L21:
+      iffalse             L25
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+      add
+L25:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "_-0B")
+   method
+    refid "_-QZ:Fade/instance/_-0B/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0xC1
+      ; 0xD0
+      ; 0xC3
+      ; 0x02
+      ; 0x30
+      ; 0xAF
+      ; 0xD0
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      jump                L22
+
+      ; 0x20
+      ; 0x94
+      ; 0x02
+      ; 0xD6
+      ; 0x1F
+      ; 0xB0
+      ; 0x76
+L22:
+      getlocal2
+      dup
+      iftrue              L28
+
+      pop
+      getlocal3
+      convert_b
+L28:
+      iffalse             L42
+
+      getlocal0
+      getlocal1
+      getlocal3
+      dup
+      iffalse             L37
+
+      pop
+      getlocal2
+      convert_b
+L37:
+      iftrue              L41
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+      subtract
+L41:
+      initproperty        QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+
+L42:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "_-KF")
+   method
+    refid "_-QZ:Fade/instance/_-KF/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "_-KF")
+   method
+    refid "_-QZ:Fade/instance/_-KF/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L14
+
+      ; 0x94
+      ; 0x02
+      ; 0xD6
+      ; 0x94
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0xB1
+L14:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L55
+
+      getlocal0
+      getlocal0
+      jump                L32
+
+      ; 0xC3
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x26
+      ; 0xB1
+L32:
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+      getlocal2
+      iffalse             L44
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+      getlocal3
+      iftrue              L43
+
+      add
+      getlocal2
+      iffalse             L44
+
+      getlocal1
+L43:
+      subtract
+L44:
+      initproperty        QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+
+      getlocal2
+      dup
+      iftrue              L51
+
+      pop
+      getlocal3
+      convert_b
+L51:
+      iffalse             L55
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+
+L55:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "update") flag OVERRIDE
+   method
+    refid "_-QZ:Fade/instance/update"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L13
+
+      ; 0xA7
+      ; 0x90
+      ; 0xD6
+      ; 0x92
+      ; 0x03
+      ; 0xC2
+      ; 0x03
+      ; 0xC3
+      ; 0x04
+L13:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-5y")
+      getlocal            5
+      dup
+      iftrue              L24
+
+      pop
+      getlocal0
+      convert_b
+L24:
+      iffalse             L51
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:Fade/instance"), "_-Rw")
+      getlocal            5
+      dup
+      iftrue              L43
+
+      pop
+      getlocal3
+      convert_b
+      jump                L43
+
+      ; 0x29
+      ; 0x63
+      ; 0x05
+      ; 0x92
+      ; 0x04
+      ; 0x76
+      ; 0x21
+      ; 0x63
+      ; 0x05
+L43:
+      iffalse             L47
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-2c")
+      multiply
+L47:
+      add
+      getlocal            6
+      iftrue              L51
+
+      convert_d
+L51:
+      setlocal            4
+
+      getlocal            5
+      dup
+      iftrue              L68
+
+      pop
+      getlocal0
+      jump                L67
+
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x05
+      ; 0x92
+      ; 0x04
+      ; 0xD7
+      ; 0x28
+      ; 0x97
+L67:
+      convert_b
+L68:
+      iffalse             L90
+
+      getlocal2
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "color")
+      pushint             16777215
+      bitand
+      getlocal            5
+      dup
+      iftrue              L80
+
+      pop
+      getlocal1
+      convert_b
+L80:
+      iffalse             L89
+
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal            4
+      pushshort           255
+      multiply
+      callproperty        QName(PackageNamespace(""), "round"), 1
+      pushbyte            24
+      lshift
+      bitor
+L89:
+      setproperty         QName(PackageNamespace(""), "color")
+
+L90:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-QZ:Fade/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

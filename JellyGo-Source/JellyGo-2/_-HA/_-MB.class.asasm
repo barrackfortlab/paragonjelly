@@ -1,0 +1,681 @@
+class
+ refid "_-HA:_-MB"
+ instance QName(PackageNamespace("_-HA"), "_-MB")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-RW")
+  iinit
+   refid "_-HA:_-MB/instance/init"
+   param QName(PackageNamespace("_-Ft"), "_-BL")
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L13
+
+     ; 0x76
+     ; 0x21
+     ; 0x08
+     ; 0x02
+     ; 0xC2
+     ; 0x02
+     ; 0x70
+     ; 0xC2
+     ; 0x02
+L13:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     jump                L25
+
+     ; 0xAE
+     ; 0x92
+     ; 0x02
+     ; 0xA9
+     ; 0x95
+     ; 0x29
+     ; 0xD2
+L25:
+     getlocal2
+     iftrue              L42
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("_-LW"), "_-Fb")
+     constructprop       QName(PackageNamespace("_-LW"), "_-Fb"), 0
+     initproperty        QName(PackageNamespace(""), "done")
+
+     getlocal3
+     iffalse             L45
+
+     getlocal0
+     constructsuper      0
+
+     getlocal3
+     dup
+     iftrue              L41
+
+     pop
+     getlocal1
+     convert_b
+L41:
+     iffalse             L45
+
+L42:
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t")
+
+L45:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "done") type QName(PackageNamespace("_-LW"), "_-Fb") end
+  trait slot QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager") type QName(PackageNamespace("fl.transitions"), "TransitionManager") end
+  trait slot QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade") type QName(PackageNamespace("_-Pe"), "_-1g") end
+  trait slot QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t") type QName(PackageNamespace("_-Ft"), "_-BL") end
+  trait method QName(PackageNamespace(""), "start")
+   method
+    refid "_-HA:_-MB/instance/start"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "Class")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional Double(0.5)
+    optional Null()
+    body
+     maxstack 13
+     localcount 8
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            6
+
+      jump                L11
+
+      ; 0xC6
+      ; 0xB0
+      ; 0xD2
+      ; 0x08
+      ; 0x06
+      ; 0x57
+      ; 0xA8
+L11:
+      setlocal            7
+
+      getlocal0
+      pushscope
+
+      getlocal            6
+      dup
+      iftrue              L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iffalse             L31
+
+      getlocal            5
+      getlocal            7
+      dup
+      iffalse             L28
+
+      pop
+      getlocal3
+      convert_b
+L28:
+      iftrue              L32
+
+      pushnull
+      ifeq                L34
+
+L31:
+      getlocal            5
+L32:
+      coerce              QName(PackageNamespace(""), "Function")
+      jump                L37
+
+L34:
+      getlex              QName(PackageNamespace("fl.motion.easing"), "Linear")
+      getproperty         QName(PackageNamespace(""), "easeNone")
+      coerce              QName(PackageNamespace(""), "Function")
+L37:
+      coerce              QName(PackageNamespace(""), "Function")
+      setlocal            5
+
+      getlocal            6
+      iffalse             L241
+
+      getlocal2
+      getlex              QName(PackageNamespace("fl.transitions"), "Fade")
+      ifne                L160
+
+      getlocal            7
+      dup
+      iffalse             L50
+
+      pop
+      getlocal0
+      convert_b
+L50:
+      iftrue              L145
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+      getlocal            6
+      dup
+      iftrue              L59
+
+      pop
+      getlocal3
+      convert_b
+L59:
+      iffalse             L129
+
+      iftrue              L97
+
+      getlocal0
+      getlocal            7
+      dup
+      iffalse             L68
+
+      pop
+      getlocal2
+      convert_b
+L68:
+      iftrue              L75
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t")
+      coerce              QName(PackageNamespace("_-Ft"), "_-BL")
+      dup
+      iftrue              L82
+
+      pop
+L75:
+      findpropstrict      QName(PackageNamespace("_-Ft"), "_-BL")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "height")
+      constructprop       QName(PackageNamespace("_-Ft"), "_-BL"), 2
+      coerce              QName(PackageNamespace("_-Ft"), "_-BL")
+L82:
+      initproperty        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t")
+
+      getlocal            7
+      iftrue              L241
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("_-Pe"), "_-1g")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t")
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-8t")
+      getproperty         QName(PackageNamespace(""), "height")
+      pushbyte            0
+      pushbyte            1
+      constructprop       QName(PackageNamespace("_-Pe"), "_-1g"), 4
+      initproperty        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+
+L97:
+      getlocal1
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      getlocal            6
+      dup
+      iftrue              L115
+
+      pop
+      getlocal1
+      convert_b
+      jump                L115
+
+      ; 0xC3
+      ; 0x02
+      ; 0x29
+      ; 0xD3
+      ; 0x96
+      ; 0xAC
+      ; 0xB3
+L115:
+      iffalse             L190
+
+      getlocal3
+      getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+      getproperty         QName(PackageNamespace(""), "IN")
+      ifne                L139
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+      getlocal            7
+      dup
+      iffalse             L128
+
+      pop
+      getlocal3
+      convert_b
+L128:
+      iftrue              L147
+
+L129:
+      getlocal            4
+      getlocal            6
+      dup
+      iftrue              L136
+
+      pop
+      getlocal2
+      convert_b
+L136:
+      iffalse             L144
+
+      callpropvoid        QName(PackageNamespace(""), "fadeOut"), 1
+
+      jump                L145
+
+L139:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+      getlocal            6
+      iffalse             L147
+
+      getlocal            4
+L144:
+      callpropvoid        QName(PackageNamespace(""), "fadeIn"), 1
+
+L145:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "fade")
+L147:
+      getproperty         QName(PackageNamespace(""), "done")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "done")
+      getproperty         QName(PackageNamespace(""), "dispatch")
+      callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+      getlocal            7
+      dup
+      iffalse             L158
+
+      pop
+      getlocal2
+      convert_b
+L158:
+      iftrue              L241
+
+      jump                L241
+
+L160:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("fl.transitions"), "TransitionManager")
+      getlocal1
+      constructprop       QName(PackageNamespace("fl.transitions"), "TransitionManager"), 1
+      initproperty        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+
+      getlocal            6
+      iffalse             L226
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+      getlocal            7
+      dup
+      iffalse             L175
+
+      pop
+      getlocal2
+      convert_b
+L175:
+      iftrue              L199
+
+      pushstring          "allTransitionsInDone"
+      getlocal            6
+      dup
+      iftrue              L183
+
+      pop
+      getlocal0
+      convert_b
+L183:
+      iffalse             L220
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "onComplete")
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L190:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+      getlocal            6
+      dup
+      iftrue              L198
+
+      pop
+      getlocal2
+      convert_b
+L198:
+      iffalse             L228
+
+L199:
+      pushstring          "allTransitionsOutDone"
+      getlocal            7
+      dup
+      iffalse             L219
+
+      pop
+      getlocal3
+      jump                L218
+
+      ; 0xC2
+      ; 0x03
+      ; 0x94
+      ; 0x06
+      ; 0x63
+      ; 0x04
+      ; 0x08
+      ; 0x04
+      ; 0x62
+      ; 0x04
+      ; 0xC2
+      ; 0x03
+L218:
+      convert_b
+L219:
+      iftrue              L229
+
+L220:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "onComplete")
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L226:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+L228:
+      pushstring          "type"
+L229:
+      getlocal2
+      pushstring          "direction"
+      getlocal3
+      pushstring          "duration"
+      getlocal            4
+      pushstring          "easing"
+      getlocal            5
+      pushstring          "shape"
+      getlex              QName(PackageNamespace("fl.transitions"), "Iris")
+      getproperty         QName(PackageNamespace(""), "CIRCLE")
+      newobject           5
+      callpropvoid        QName(PackageNamespace(""), "startTransition"), 1
+
+L241:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "onComplete")
+   method
+    refid "_-HA:_-MB/instance/_-HA:_-MB/instance/onComplete"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L13
+
+      ; 0xC2
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0xAA
+      ; 0xA4
+      ; 0xAC
+      ; 0x92
+      ; 0x02
+L13:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iftrue              L27
+
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-Ar"), 0
+
+      getlocal2
+      dup
+      iftrue              L26
+
+      pop
+      getlocal1
+      convert_b
+L26:
+      iffalse             L30
+
+L27:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "done")
+      callpropvoid        QName(PackageNamespace(""), "dispatch"), 0
+
+L30:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-Ar")
+   method
+    refid "_-HA:_-MB/instance/_-HA:_-MB/instance/_-Ar"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xD0
+      ; 0xAE
+      ; 0xD3
+      ; 0x28
+      ; 0x23
+      ; 0xA4
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      iffalse             L67
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+      getlocal1
+      iffalse             L53
+
+      pushstring          "allTransitionsInDone"
+      getlocal1
+      dup
+      iftrue              L33
+
+      jump                L30
+
+      ; 0x20
+      ; 0x57
+      ; 0xD1
+      ; 0x1F
+      ; 0xD0
+      ; 0xA7
+L30:
+      pop
+      getlocal1
+      convert_b
+L33:
+      iffalse             L54
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "onComplete")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      jump                L44
+
+      ; 0x2B
+      ; 0x96
+      ; 0xD3
+      ; 0xC6
+      ; 0x97
+      ; 0x1D
+L44:
+      getlocal1
+      dup
+      iftrue              L50
+
+      pop
+      getlocal2
+      convert_b
+L50:
+      iffalse             L67
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+L53:
+      pushstring          "allTransitionsOutDone"
+L54:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "onComplete")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal1
+      dup
+      iftrue              L63
+
+      pop
+      getlocal0
+      convert_b
+L63:
+      iffalse             L67
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "manager")
+
+L67:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "destroy")
+   method
+    refid "_-HA:_-MB/instance/destroy"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xD2
+      ; 0xD6
+      ; 0xA3
+      ; 0x20
+      ; 0xA6
+      ; 0x26
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      iffalse             L24
+
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "_-HA:_-MB/instance"), "_-Ar"), 0
+
+      getlocal2
+      dup
+      iffalse             L23
+
+      pop
+      getlocal2
+      convert_b
+L23:
+      iftrue              L27
+
+L24:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "done")
+      callpropvoid        QName(PackageNamespace(""), "removeAll"), 0
+
+L27:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-HA:_-MB/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

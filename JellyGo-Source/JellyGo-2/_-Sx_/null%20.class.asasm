@@ -1,0 +1,85 @@
+class
+ refid "_-Sx:null "
+ instance QName(PackageNamespace("_-Sx"), "null ")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-K")
+  iinit
+   refid "_-Sx:null /instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x97
+     ; 0x93
+     ; 0xD7
+     ; 0x27
+     ; 0x87
+     ; 0xC0
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-Sx:null /class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xAE
+    ; 0xA5
+    ; 0xAF
+    ; 0x93
+    ; 0x30
+    ; 0xC1
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    iffalse             L18
+
+    findproperty        QName(PackageNamespace(""), "_-FQ")
+    pushbyte            0
+    setproperty         QName(PackageNamespace(""), "_-FQ")
+
+L18:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "_-FQ") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(0) end
+end ; class

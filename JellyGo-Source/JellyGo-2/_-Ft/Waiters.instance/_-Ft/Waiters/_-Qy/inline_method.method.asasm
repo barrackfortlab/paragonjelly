@@ -1,0 +1,17 @@
+method
+ refid "_-Ft:Waiters/instance/_-Ft:Waiters/_-Qy/inline_method"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+   callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+   getlex              QName(PackageInternalNs("_-Ft"), "expirationTime")
+   greaterequals
+   returnvalue
+  end ; code
+ end ; body
+end ; method

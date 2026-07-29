@@ -1,0 +1,28 @@
+method
+ refid "_-3z:TweenMax/class/_-LY/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageInternalNs("_-3z"), "onCompleteProxy")
+   pushnull
+   ifeq                L7
+
+   getlex              QName(PackageInternalNs("_-3z"), "onCompleteProxy")
+   pushnull
+   getlex              QName(PackageInternalNs("_-3z"), "onCompleteParamsProxy")
+   callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "apply"), 2
+
+L7:
+   getlex              QName(PackageInternalNs("_-3z"), "onCompleteAll")
+   pushnull
+   getlex              QName(PackageInternalNs("_-3z"), "onCompleteAllParams")
+   callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "apply"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

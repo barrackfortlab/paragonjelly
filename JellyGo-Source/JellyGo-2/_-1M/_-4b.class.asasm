@@ -1,0 +1,116 @@
+class
+ refid "_-1M:_-4b"
+ instance QName(PackageNamespace("_-1M"), "_-4b")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Lh")
+  iinit
+   refid "_-1M:_-4b/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xC6
+     ; 0xA4
+     ; 0x1D
+     ; 0x1C
+     ; 0x27
+     ; 0xD1
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L24
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iffalse             L23
+
+     pop
+     getlocal2
+     convert_b
+L23:
+     iftrue              L29
+
+L24:
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            22
+     getlocal0
+     getproperty         QName(PackageInternalNs("_-1M"), "frame23")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+L29:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("_-1M"), "frame23")
+   method
+    refid "_-1M:_-4b/instance/_-1M:frame23"
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x75
+      ; 0xA2
+      ; 0xAD
+      ; 0xC1
+      ; 0xAF
+      ; 0x87
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iftrue              L17
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+L17:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-1M:_-4b/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

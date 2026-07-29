@@ -1,0 +1,41 @@
+script
+ sinit
+  refid "org.kaisergames.assets:GamesOneLogo_sound/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("GamesOneLogo_sound", [PackageNamespace("org.kaisergames.assets")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("mx.core"), "SoundAsset")
+    pushscope
+
+    getlex              QName(PackageNamespace("mx.core"), "SoundAsset")
+    newclass            "org.kaisergames.assets:GamesOneLogo_sound"
+    popscope
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("org.kaisergames.assets"), "GamesOneLogo_sound")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("org.kaisergames.assets"), "GamesOneLogo_sound")
+  #include "GamesOneLogo_sound.class.asasm"
+ end ; trait
+end ; script

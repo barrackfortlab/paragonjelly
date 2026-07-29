@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "com.avoxgames.jelly:_-Ia/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Ia", [PackageNamespace("com.avoxgames.jelly")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "com.avoxgames.jelly:_-Ia"
+    popscope
+    initproperty        QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+  #include "_-Ia.class.asasm"
+ end ; trait
+end ; script

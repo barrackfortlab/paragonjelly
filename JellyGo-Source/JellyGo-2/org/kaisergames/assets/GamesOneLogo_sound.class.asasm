@@ -1,0 +1,68 @@
+class
+ refid "org.kaisergames.assets:GamesOneLogo_sound"
+ instance QName(PackageNamespace("org.kaisergames.assets"), "GamesOneLogo_sound")
+  extends QName(PackageNamespace("mx.core"), "SoundAsset")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-7g")
+  iinit
+   refid "org.kaisergames.assets:GamesOneLogo_sound/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 7
+    maxscopedepth 8
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xB3
+     ; 0xA4
+     ; 0x97
+     ; 0x93
+     ; 0xA7
+     ; 0xC4
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal0
+     convert_b
+L19:
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+L22:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "org.kaisergames.assets:GamesOneLogo_sound/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 6
+   maxscopedepth 7
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,453 @@
+class
+ refid "_-OV"
+ instance QName(PackageNamespace(""), "_-OV")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-OV")
+  iinit
+   refid "_-OV/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xC1
+     ; 0x90
+     ; 0xAF
+     ; 0x20
+     ; 0xAB
+     ; 0xD1
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-OV/class/init"
+  body
+   maxstack 78
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xC4
+    ; 0x73
+    ; 0xC4
+    ; 0x23
+    ; 0xC1
+    ; 0xA2
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    dup
+    iftrue              L19
+
+    pop
+    getlocal0
+    convert_b
+L19:
+    iffalse             L192
+
+    findproperty        QName(PackageNamespace(""), "_-L9")
+    pushbyte            20
+    pushbyte            30
+    pushbyte            54
+    pushbyte            48
+    pushbyte            45
+    pushbyte            66
+    dup
+    pushbyte            46
+    pushbyte            106
+    pushbyte            70
+    pushbyte            66
+    pushbyte            63
+    pushshort           147
+    pushshort           140
+    pushbyte            84
+    pushbyte            120
+    pushbyte            74
+    pushshort           130
+    pushbyte            72
+    pushshort           135
+    pushshort           158
+    pushshort           139
+    pushbyte            113
+    pushbyte            98
+    pushshort           149
+    pushshort           164
+    pushbyte            119
+    pushshort           148
+    pushshort           138
+    pushbyte            123
+    pushshort           133
+    pushbyte            101
+    pushbyte            82
+    pushshort           140
+    pushshort           278
+    pushshort           195
+    pushshort           156
+    pushshort           216
+    pushshort           188
+    pushshort           246
+    pushbyte            116
+    pushshort           323
+    pushshort           310
+    pushshort           351
+    pushshort           398
+    pushshort           133
+    pushshort           178
+    pushbyte            112
+    pushbyte            118
+    pushshort           168
+    pushbyte            88
+    pushshort           171
+    pushshort           198
+    pushbyte            123
+    pushshort           210
+    pushshort           264
+    pushshort           204
+    pushshort           262
+    pushshort           182
+    pushshort           162
+    pushshort           202
+    pushshort           135
+    pushshort           221
+    pushshort           172
+    pushshort           321
+    jump                L93
+
+    ; 0x20
+    ; 0x78
+    ; 0xC6
+    ; 0xD3
+    ; 0xD7
+    ; 0x1E
+L93:
+    pushshort           303
+    pushshort           229
+    pushshort           259
+    pushshort           157
+    pushshort           288
+    pushshort           143
+    pushshort           217
+    pushshort           389
+    pushshort           214
+    pushshort           245
+    newarray            75
+    initproperty        QName(PackageNamespace(""), "_-L9")
+
+    getlocal2
+    iftrue              L192
+
+    findproperty        QName(PrivateNamespace("*", "_-OV/class"), "_-Nc")
+    pushbyte            5
+    pushbyte            20
+    pushbyte            30
+    pushbyte            100
+    pushbyte            30
+    pushshort           164
+    pushshort           210
+    pushbyte            50
+    pushshort           372
+    pushbyte            70
+    pushshort           165
+    pushshort           173
+    pushshort           398
+    pushshort           350
+    pushshort           338
+    pushshort           562
+    pushshort           329
+    pushshort           456
+    pushshort           318
+    pushshort           629
+    pushshort           818
+    pushshort           658
+    pushshort           283
+    pushshort           290
+    pushshort           518
+    pushshort           805
+    pushshort           356
+    pushshort           327
+    pushshort           400
+    pushshort           353
+    pushshort           665
+    pushshort           285
+    pushshort           366
+    pushshort           773
+    pushshort           1486
+    pushshort           1273
+    pushshort           656
+    pushshort           1266
+    pushshort           1133
+    pushshort           2577
+    pushshort           866
+    pushshort           1663
+    pushshort           1477
+    pushshort           2988
+    pushshort           4580
+    pushshort           577
+    pushshort           693
+    pushshort           469
+    pushshort           666
+    pushshort           467
+    pushshort           488
+    pushshort           548
+    pushshort           1005
+    pushshort           429
+    jump                L169
+
+    ; 0xD0
+    ; 0x07
+    ; 0xA6
+    ; 0x75
+    ; 0x78
+    ; 0x73
+L169:
+    pushshort           852
+    pushshort           727
+    pushshort           687
+    pushshort           665
+    pushshort           360
+    pushshort           800
+    pushshort           902
+    pushshort           758
+    pushshort           1169
+    pushshort           863
+    pushshort           1869
+    pushshort           1776
+    pushshort           1637
+    pushshort           2029
+    pushshort           956
+    pushshort           2734
+    pushshort           1377
+    pushshort           789
+    pushshort           2215
+    pushshort           2146
+    pushshort           4040
+    newarray            75
+    initproperty        QName(PrivateNamespace("*", "_-OV/class"), "_-Nc")
+
+L192:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-L9") slotid 1 type QName(PackageNamespace(""), "Array") end
+ trait const QName(PrivateNamespace("*", "_-OV/class"), "_-Nc") slotid 2 type QName(PackageNamespace(""), "Array") end
+ trait method QName(PackageNamespace(""), "_-NG") flag FINAL dispid 3
+  method
+   refid "_-OV/class/_-NG"
+   param QName(PackageNamespace(""), "uint")
+   param QName(PackageNamespace(""), "uint")
+   returns QName(PackageNamespace(""), "uint")
+   body
+    maxstack 5
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0x21
+     ; 0x08
+     ; 0x02
+     ; 0xD3
+     ; 0xA5
+     ; 0xD3
+     ; 0xD6
+L11:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iffalse             L21
+
+     pop
+     getlocal3
+     convert_b
+L21:
+     iftrue              L35
+
+     getlocal1
+     decrement
+     convert_u
+     getlocal            4
+     iffalse             L43
+
+     setlocal1
+
+     getlocal3
+     dup
+     iffalse             L34
+
+     pop
+     getlocal3
+     convert_b
+L34:
+     iftrue              L73
+
+L35:
+     getlocal2
+     getlocal            4
+     dup
+     iftrue              L42
+
+     pop
+     getlocal0
+     convert_b
+L42:
+     iffalse             L113
+
+L43:
+     getlex              QName(PrivateNamespace("*", "_-OV/class"), "_-Nc")
+     getlocal            4
+     iffalse             L98
+
+     getlocal1
+     jump                L54
+
+     ; 0x1F
+     ; 0xD1
+     ; 0x76
+     ; 0x64
+     ; 0xB0
+     ; 0x20
+L54:
+     getlocal            4
+     iffalse             L99
+
+     getproperty         MultinameL([PrivateNamespace("*", "_-OV/class"), PackageNamespace(""), PrivateNamespace("*", "_-OV/class/_-NG"), PackageInternalNs(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-OV"), StaticProtectedNs("_-OV")])
+     greaterequals
+     getlocal            4
+     dup
+     iftrue              L64
+
+     pop
+     getlocal2
+     convert_b
+L64:
+     iffalse             L103
+
+     iffalse             L94
+
+     getlocal3
+     dup
+     iffalse             L72
+
+     pop
+     getlocal0
+     convert_b
+L72:
+     iftrue              L104
+
+L73:
+     pushbyte            3
+     getlocal3
+     dup
+     iffalse             L80
+
+     pop
+     getlocal2
+     convert_b
+L80:
+     iftrue              L115
+
+     convert_u
+     getlocal            4
+     iffalse             L113
+
+     jump                L93
+
+     ; 0xD6
+     ; 0xC1
+     ; 0xC2
+     ; 0x03
+     ; 0xD0
+     ; 0x08
+     ; 0x02
+     ; 0xD3
+L93:
+     jump                L116
+
+L94:
+     getlocal2
+     getlocal3
+     iftrue              L113
+
+     getlex              QName(PrivateNamespace("*", "_-OV/class"), "_-Nc")
+L98:
+     getlocal1
+L99:
+     getproperty         MultinameL([PrivateNamespace("*", "_-OV/class"), PackageNamespace(""), PrivateNamespace("*", "_-OV/class/_-NG"), PackageInternalNs(""), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-OV"), StaticProtectedNs("_-OV")])
+     pushdouble          0.7
+     multiply
+     greaterequals
+L103:
+     iffalse             L114
+
+L104:
+     pushbyte            2
+     getlocal            4
+     dup
+     iftrue              L111
+
+     pop
+     getlocal3
+     convert_b
+L111:
+     iffalse             L115
+
+     convert_u
+L113:
+     jump                L116
+
+L114:
+     pushbyte            1
+L115:
+     convert_u
+L116:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

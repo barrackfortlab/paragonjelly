@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-Gj:_-5H/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-5H", [PackageNamespace("_-Gj")])
+    pushnull
+    newclass            "_-Gj:_-5H"
+    initproperty        QName(PackageNamespace("_-Gj"), "_-5H")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Gj"), "_-5H")
+  #include "_-5H.class.asasm"
+ end ; trait
+end ; script

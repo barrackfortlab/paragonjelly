@@ -1,0 +1,26 @@
+method
+ refid "_-Dt:_-8E/instance/removeParticle/inline_method"
+ param QName(PackageNamespace("_-3"), "_-HC")
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ARGUMENTS
+ body
+  maxstack 3
+  localcount 3
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+   getlex              QName(PackageNamespace("_-3"), "_-HC")
+   getproperty         QName(PackageNamespace(""), "_-M4")
+   getlocal2
+   getproperty         Multiname("callee", [PrivateNamespace("*", "_-Dt:_-8E/instance#0"), ProtectedNamespace("_-EI"), PrivateNamespace("*", "_-Dt:_-8E/instance#1"), PackageNamespace(""), PackageNamespace("_-Dt"), PackageInternalNs("_-Dt"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-EI"), StaticProtectedNs("flash.events:EventDispatcher")])
+   callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+   findpropstrict      QName(PackageNamespace(""), "removeParticle")
+   getlex              QName(PackageInternalNs("_-Dt"), "particle")
+   callpropvoid        QName(PackageNamespace(""), "removeParticle"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

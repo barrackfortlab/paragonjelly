@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "fl.transitions:Fade/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("Fade", [PackageNamespace("fl.transitions")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+    pushscope
+
+    getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+    newclass            "fl.transitions:Fade"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("fl.transitions"), "Fade")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("fl.transitions"), "Fade")
+  #include "Fade.class.asasm"
+ end ; trait
+end ; script

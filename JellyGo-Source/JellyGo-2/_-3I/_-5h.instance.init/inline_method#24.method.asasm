@@ -1,0 +1,20 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#24"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   callproperty        QName(PackageNamespace(""), "_-Of"), 0
+   pushdouble          0.01
+   callproperty        QName(PackageNamespace(""), "getEmptyBuildings"), 1
+   getproperty         QName(PackageNamespace(""), "NumBuildings")
+   pushbyte            0
+   equals
+   returnvalue
+  end ; code
+ end ; body
+end ; method

@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-OC:_-6w/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-6w", [PackageNamespace("_-OC")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-OC:_-6w"
+    popscope
+    initproperty        QName(PackageNamespace("_-OC"), "_-6w")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-OC"), "_-6w")
+  #include "_-6w.class.asasm"
+ end ; trait
+end ; script

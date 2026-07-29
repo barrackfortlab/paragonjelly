@@ -1,0 +1,30 @@
+class
+ refid "_-2L:_-Lu"
+ instance QName(PackageNamespace("_-2L"), "_-Lu")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-2L:_-Lu/instance/init"
+  end ; method
+  trait method QName(Namespace("_-6J"), "parse")
+   method
+    refid "_-2L:_-Lu/instance/_-6J:parse"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace("_-2L"), "Transition")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-2L:_-Lu/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

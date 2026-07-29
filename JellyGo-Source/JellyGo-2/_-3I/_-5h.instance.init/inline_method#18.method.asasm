@@ -1,0 +1,31 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#18"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-OZ")
+   callpropvoid        QName(PackageNamespace(""), "_-DG"), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   callproperty        QName(PackageNamespace(""), "_-Nh"), 0
+   getproperty         QName(PackageNamespace(""), "NumBuildings")
+   pushbyte            2
+   ifne                L14
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "click"
+   getlex              QName(PackageInternalNs("_-3I"), "step")
+   add
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+L14:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

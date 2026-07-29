@@ -1,0 +1,711 @@
+class
+ refid "_-2n:_-ED"
+ instance QName(PackageNamespace("_-2n"), "_-ED")
+  extends QName(PackageNamespace("flash.events"), "EventDispatcher")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-b")
+  iinit
+   refid "_-2n:_-ED/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x91
+     ; 0x1D
+     ; 0x73
+     ; 0x95
+     ; 0x93
+     ; 0x96
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iftrue              L19
+
+     pop
+     getlocal2
+     convert_b
+L19:
+     iffalse             L24
+
+     getlocal0
+     constructsuper      0
+
+     getlocal1
+     iffalse             L28
+
+L24:
+     getlocal0
+     findpropstrict      QName(PackageNamespace("flash.display"), "Shape")
+     constructprop       QName(PackageNamespace("flash.display"), "Shape"), 0
+     initproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_shape")
+
+L28:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-2n:_-ED"), "_shape") type QName(PackageNamespace("flash.display"), "Shape") end
+  trait slot QName(PrivateNamespace("*", "_-2n:_-ED"), "_time") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PrivateNamespace("*", "_-2n:_-ED"), "_-2Q") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait method QName(PrivateNamespace("*", "_-2n:_-ED"), "_-SQ")
+   method
+    refid "_-2n:_-ED/instance/_-2n:_-ED/_-SQ"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x87
+      ; 0xA8
+      ; 0x76
+      ; 0xA3
+      ; 0xD6
+      ; 0xAC
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iffalse             L19
+
+      pop
+      getlocal0
+      convert_b
+L19:
+      iftrue              L51
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_shape")
+      jump                L29
+
+      ; 0x75
+      ; 0x1D
+      ; 0xC0
+      ; 0xA7
+      ; 0x1C
+      ; 0x64
+L29:
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_-Bj")
+      pushfalse
+      pushbyte            0
+      jump                L42
+
+      ; 0xB1
+      ; 0xB0
+      ; 0x30
+      ; 0x77
+      ; 0x2A
+      ; 0xA1
+L42:
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      getlocal2
+      dup
+      iffalse             L50
+
+      pop
+      getlocal2
+      convert_b
+L50:
+      iftrue              L62
+
+L51:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+      callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+      initproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_time")
+
+      getlocal2
+      dup
+      iffalse             L61
+
+      pop
+      getlocal0
+      convert_b
+L61:
+      iftrue              L65
+
+L62:
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_-2Q")
+
+L65:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-2n:_-ED"), "get")
+   method
+    refid "_-2n:_-ED/instance/_-2n:_-ED/get"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x78
+      ; 0x96
+      ; 0xA6
+      ; 0x97
+      ; 0xB1
+      ; 0x82
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      jump                L20
+
+      ; 0x1C
+      ; 0xD0
+      ; 0x85
+      ; 0x29
+      ; 0xAF
+      ; 0x90
+L20:
+      getlocal1
+      dup
+      iftrue              L26
+
+      pop
+      getlocal2
+      convert_b
+L26:
+      iffalse             L39
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_shape")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_-Bj")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal1
+      iffalse             L39
+
+      getlocal0
+      pushfalse
+      initproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_-2Q")
+
+L39:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-2n:_-ED"), "_-Bj")
+   method
+    refid "_-2n:_-ED/instance/_-2n:_-ED/_-Bj"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L14
+
+      ; 0x92
+      ; 0x02
+      ; 0xA9
+      ; 0xC3
+      ; 0x04
+      ; 0xC2
+      ; 0x04
+      ; 0x92
+      ; 0x03
+      ; 0x96
+L14:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_time")
+      convert_i
+      setlocal2
+
+      getlocal            5
+      iftrue              L38
+
+      getlocal0
+      jump                L35
+
+      ; 0x08
+      ; 0x04
+      ; 0xC3
+      ; 0x02
+      ; 0x94
+      ; 0x03
+      ; 0xD2
+      ; 0xD6
+      ; 0xC2
+      ; 0x04
+L35:
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getTimer")
+      callproperty        QName(PackageNamespace("flash.utils"), "getTimer"), 0
+      initproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_time")
+
+L38:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_time")
+      getlocal            5
+      iftrue              L46
+
+      getlocal2
+      subtract
+      getlocal            4
+      iffalse             L51
+
+L46:
+      pushdouble          0.001
+      multiply
+      getlocal            5
+      iftrue              L51
+
+      convert_d
+L51:
+      setlocal3
+
+      getlocal            4
+      iffalse             L61
+
+      findpropstrict      QName(PackageNamespace(""), "dispatchEvent")
+      findpropstrict      QName(PackageNamespace("_-3"), "_-EZ")
+      getlex              QName(PackageNamespace("_-3"), "_-EZ")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      getlocal3
+      constructprop       QName(PackageNamespace("_-3"), "_-EZ"), 2
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L61:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "addEventListener") flag OVERRIDE
+   method
+    refid "_-2n:_-ED/instance/addEventListener"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional Integer(0)
+    optional False()
+    body
+     maxstack 8
+     localcount 8
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0x26
+      ; 0x97
+      ; 0xD7
+      ; 0x26
+      ; 0x08
+      ; 0x05
+      ; 0x1D
+L11:
+      setlocal            6
+
+      setlocal            7
+
+      getlocal0
+      pushscope
+
+      getlocal            7
+      iffalse             L77
+
+      getlocal0
+      getlocal1
+      getlocal2
+      getlocal3
+      getlocal            4
+      getlocal            5
+      callsupervoid       QName(PackageNamespace(""), "addEventListener"), 5
+      getlocal            7
+      iffalse             L69
+
+      getlocal0
+      jump                L36
+
+      ; 0x73
+      ; 0x94
+      ; 0x03
+      ; 0xA0
+      ; 0x28
+      ; 0x94
+      ; 0x02
+      ; 0xD3
+L36:
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_-2Q")
+      getlocal            6
+      iftrue              L66
+
+      not
+      getlocal            7
+      dup
+      iftrue              L56
+
+      pop
+      getlocal1
+      convert_b
+      jump                L56
+
+      ; 0xC1
+      ; 0x92
+      ; 0x06
+      ; 0x77
+      ; 0x94
+      ; 0x03
+      ; 0xA5
+      ; 0x62
+      ; 0x04
+L56:
+      iffalse             L66
+
+      dup
+      iffalse             L74
+
+      getlocal            6
+      dup
+      iffalse             L65
+
+      pop
+      getlocal0
+      convert_b
+L65:
+      iftrue              L74
+
+L66:
+      pop
+      getlocal            6
+      iftrue              L77
+
+L69:
+      findpropstrict      QName(PackageNamespace(""), "hasEventListener")
+      getlex              QName(PackageNamespace("_-3"), "_-EZ")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      callproperty        QName(PackageNamespace(""), "hasEventListener"), 1
+      convert_b
+L74:
+      iffalse             L79
+
+      getlocal            6
+      iftrue              L79
+
+L77:
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "_-2n:_-ED"), "_-SQ"), 0
+
+L79:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeEventListener") flag OVERRIDE
+   method
+    refid "_-2n:_-ED/instance/removeEventListener"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L15
+
+      ; 0xC2
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0xC2
+      ; 0x02
+      ; 0xAB
+      ; 0x94
+      ; 0x03
+      ; 0x08
+      ; 0x02
+L15:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      dup
+      iffalse             L24
+
+      pop
+      getlocal2
+      convert_b
+L24:
+      iftrue              L95
+
+      getlocal0
+      getlocal1
+      getlocal2
+      getlocal3
+      callsupervoid       QName(PackageNamespace(""), "removeEventListener"), 3
+      getlocal            4
+      dup
+      iftrue              L36
+
+      pop
+      getlocal2
+      convert_b
+L36:
+      iffalse             L95
+
+      jump                L48
+
+      ; 0x94
+      ; 0x02
+      ; 0x08
+      ; 0x04
+      ; 0xD0
+      ; 0x74
+      ; 0x94
+      ; 0x03
+      ; 0xC2
+      ; 0x04
+L48:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_-2Q")
+      getlocal            4
+      iffalse             L60
+
+      convert_b
+      getlocal            4
+      dup
+      iftrue              L59
+
+      pop
+      getlocal2
+      convert_b
+L59:
+      iffalse             L72
+
+L60:
+      dup
+      iffalse             L85
+
+      getlocal            4
+      iffalse             L85
+
+      jump                L72
+
+      ; 0xA9
+      ; 0xD6
+      ; 0xC6
+      ; 0xC3
+      ; 0x04
+      ; 0x2B
+      ; 0xC4
+L72:
+      pop
+      getlocal            5
+      dup
+      iffalse             L79
+
+      pop
+      getlocal3
+      convert_b
+L79:
+      iftrue              L95
+
+      findpropstrict      QName(PackageNamespace(""), "hasEventListener")
+      getlex              QName(PackageNamespace("_-3"), "_-EZ")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      callproperty        QName(PackageNamespace(""), "hasEventListener"), 1
+      not
+L85:
+      iffalse             L95
+
+      getlocal            5
+      dup
+      iffalse             L92
+
+      pop
+      getlocal3
+      convert_b
+L92:
+      iftrue              L95
+
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "_-2n:_-ED"), "get"), 0
+
+L95:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-2n:_-ED/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PrivateNamespace("*", "_-2n:_-ED"), "_-55") slotid 1 type QName(PackageNamespace("_-2n"), "_-ED") end
+ trait getter QName(PackageNamespace(""), "instance") flag FINAL dispid 3
+  method
+   refid "_-2n:_-ED/class/instance/getter"
+   returns QName(PackageNamespace("_-2n"), "_-ED")
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x96
+     ; 0x57
+     ; 0x29
+     ; 0xB1
+     ; 0xAB
+     ; 0x27
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iftrue              L26
+
+     pop
+     getlocal2
+     jump                L25
+
+     ; 0x75
+     ; 0xA7
+     ; 0x97
+     ; 0x70
+     ; 0xC5
+     ; 0xB0
+L25:
+     convert_b
+L26:
+     iffalse             L48
+
+     getlex              QName(PrivateNamespace("*", "_-2n:_-ED"), "_-55")
+     getlocal2
+     dup
+     iffalse             L34
+
+     pop
+     getlocal2
+     convert_b
+L34:
+     iftrue              L49
+
+     pushnull
+     ifne                L48
+
+     getlocal2
+     dup
+     iffalse             L43
+
+     pop
+     getlocal0
+     convert_b
+L43:
+     iftrue              L48
+
+     findproperty        QName(PrivateNamespace("*", "_-2n:_-ED"), "_-55")
+     getlocal0
+     construct           0
+     setproperty         QName(PrivateNamespace("*", "_-2n:_-ED"), "_-55")
+
+L48:
+     getlex              QName(PrivateNamespace("*", "_-2n:_-ED"), "_-55")
+L49:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

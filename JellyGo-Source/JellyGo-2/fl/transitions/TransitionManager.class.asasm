@@ -1,0 +1,1000 @@
+class
+ refid "fl.transitions:TransitionManager"
+ instance QName(PackageNamespace("fl.transitions"), "TransitionManager")
+  extends QName(PackageNamespace("flash.events"), "EventDispatcher")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("fl.transitions:TransitionManager")
+  iinit
+   refid "fl.transitions:TransitionManager/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   body
+    maxstack 13
+    localcount 2
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     getlex              QName(PackageNamespace("fl.transitions"), "TransitionManager")
+     initproperty        QName(PackageNamespace(""), "type")
+
+     getlocal0
+     pushstring          "x"
+     pushnull
+     pushstring          "y"
+     pushnull
+     pushstring          "scaleX"
+     pushnull
+     pushstring          "scaleY"
+     pushnull
+     pushstring          "alpha"
+     pushnull
+     pushstring          "rotation"
+     pushnull
+     newobject           6
+     initproperty        QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_visualPropList")
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "content")
+
+     getlocal0
+     newobject           0
+     initproperty        QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "type") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "className") type QName(PackageNamespace(""), "String") value Utf8("TransitionManager") end
+  trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PackageNamespace(""), "_innerBounds") type QName(PackageNamespace("flash.geom"), "Rectangle") end
+  trait slot QName(PackageNamespace(""), "_width") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(PackageNamespace(""), "_height") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_contentAppearance") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_visualPropList") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_triggerEvent") type QName(PackageNamespace(""), "String") end
+  trait setter QName(PackageNamespace(""), "content")
+   method
+    refid "fl.transitions:TransitionManager/instance/content/setter"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      setproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "saveContentAppearance"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "content")
+   method
+    refid "fl.transitions:TransitionManager/instance/content/getter"
+    returns QName(PackageNamespace("flash.display"), "MovieClip")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "transitionsList")
+   method
+    refid "fl.transitions:TransitionManager/instance/transitionsList/getter"
+    returns QName(PackageNamespace(""), "Object")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "numTransitions")
+   method
+    refid "fl.transitions:TransitionManager/instance/numTransitions/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 2
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal2
+
+      pushbyte            0
+      convert_d
+      setlocal1
+
+      pushbyte            0
+      setlocal3
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      coerce_a
+      setlocal            4
+
+      jump                L25
+
+L15:
+      label
+      getlocal            4
+      getlocal3
+      nextvalue
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal2
+
+      getlocal1
+      increment
+      convert_d
+      setlocal1
+
+L25:
+      hasnext2            4, 3
+      iftrue              L15
+
+      kill                4
+      kill                3
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "numInTransitions")
+   method
+    refid "fl.transitions:TransitionManager/instance/numInTransitions/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 2
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal3
+
+      pushbyte            0
+      convert_d
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal2
+
+      pushbyte            0
+      setlocal            4
+
+      getlocal2
+      coerce_a
+      setlocal            5
+
+      jump                L31
+
+L18:
+      label
+      getlocal            5
+      getlocal            4
+      nextvalue
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "direction")
+      iftrue              L31
+
+      getlocal1
+      increment
+      convert_d
+      setlocal1
+
+L31:
+      hasnext2            5, 4
+      iftrue              L18
+
+      kill                5
+      kill                4
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "numOutTransitions")
+   method
+    refid "fl.transitions:TransitionManager/instance/numOutTransitions/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 2
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal3
+
+      pushbyte            0
+      convert_d
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal2
+
+      pushbyte            0
+      setlocal            4
+
+      getlocal2
+      coerce_a
+      setlocal            5
+
+      jump                L31
+
+L18:
+      label
+      getlocal            5
+      getlocal            4
+      nextvalue
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal3
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "direction")
+      iffalse             L31
+
+      getlocal1
+      increment
+      convert_d
+      setlocal1
+
+L31:
+      hasnext2            5, 4
+      iftrue              L18
+
+      kill                5
+      kill                4
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "contentAppearance")
+   method
+    refid "fl.transitions:TransitionManager/instance/contentAppearance/getter"
+    returns QName(PackageNamespace(""), "Object")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_contentAppearance")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "startTransition")
+   method
+    refid "fl.transitions:TransitionManager/instance/startTransition"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace("fl.transitions"), "Transition")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal0
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "findTransition"), 1
+      callpropvoid        QName(PackageNamespace(""), "removeTransition"), 1
+
+      getlocal1
+      getproperty         Multiname("type", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      coerce              QName(PackageNamespace(""), "Class")
+      setlocal2
+
+      getlocal2
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      getlocal1
+      getlocal0
+      construct           3
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal3
+
+      getlocal0
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "addTransition"), 1
+
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "start"), 0
+
+      getlocal3
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "addTransition")
+   method
+    refid "fl.transitions:TransitionManager/instance/addTransition"
+    param QName(PackageNamespace("fl.transitions"), "Transition")
+    returns QName(PackageNamespace("fl.transitions"), "Transition")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getlex              QName(PackageNamespace("fl.transitions"), "TransitionManager")
+      dup
+      setlocal2
+
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "IDCount")
+      increment_i
+      dup
+      setlocal3
+
+      getlocal2
+      getlocal3
+      setproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "IDCount")
+
+      kill                3
+      kill                2
+      setproperty         QName(PackageNamespace(""), "ID")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "ID")
+      getlocal1
+      setproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeTransition")
+   method
+    refid "fl.transitions:TransitionManager/instance/removeTransition"
+    param QName(PackageNamespace("fl.transitions"), "Transition")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      not
+      dup
+      iftrue              L10
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      not
+L10:
+      dup
+      iftrue              L19
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "ID")
+      getproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      not
+L19:
+      iffalse             L22
+
+      pushfalse
+      returnvalue
+
+L22:
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "cleanUp"), 0
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "ID")
+      deleteproperty      MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "findTransition")
+   method
+    refid "fl.transitions:TransitionManager/instance/findTransition"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace("fl.transitions"), "Transition")
+    body
+     maxstack 2
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal2
+
+      pushbyte            0
+      setlocal3
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      coerce_a
+      setlocal            4
+
+      jump                L25
+
+L12:
+      label
+      getlocal            4
+      getlocal3
+      nextvalue
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "type")
+      getlocal1
+      getproperty         Multiname("type", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      ifne                L25
+
+      getlocal2
+      returnvalue
+
+L25:
+      hasnext2            4, 3
+      iftrue              L12
+
+      kill                4
+      kill                3
+      pushnull
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeAllTransitions")
+   method
+    refid "fl.transitions:TransitionManager/instance/removeAllTransitions"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal1
+
+      pushbyte            0
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_transitions")
+      coerce_a
+      setlocal3
+
+      jump                L23
+
+L12:
+      label
+      getlocal3
+      getlocal2
+      nextvalue
+      coerce              QName(PackageNamespace("fl.transitions"), "Transition")
+      setlocal1
+
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "cleanUp"), 0
+
+      getlocal0
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "removeTransition"), 1
+
+L23:
+      hasnext2            3, 2
+      iftrue              L12
+
+      kill                3
+      kill                2
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "saveContentAppearance")
+   method
+    refid "fl.transitions:TransitionManager/instance/saveContentAppearance"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal2
+
+      pushnull
+      coerce_s
+      setlocal3
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_contentAppearance")
+      iftrue              L52
+
+      getlocal0
+      newobject           0
+      dup
+      setlocal            4
+
+      setproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_contentAppearance")
+
+      getlocal            4
+      kill                4
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal2
+
+      pushbyte            0
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_visualPropList")
+      coerce_a
+      setlocal            5
+
+      jump                L43
+
+L31:
+      label
+      getlocal            5
+      getlocal            4
+      nextname
+      coerce_s
+      setlocal3
+
+      getlocal2
+      getlocal3
+      getlocal1
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      setproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+L43:
+      hasnext2            5, 4
+      iftrue              L31
+
+      kill                5
+      kill                4
+      getlocal2
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "transform")
+      getproperty         QName(PackageNamespace(""), "colorTransform")
+      setproperty         Multiname("colorTransform", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+L52:
+      getlocal0
+      getlocal1
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "getBounds"), 1
+      findpropstrict      QName(PackageNamespace("flash.geom"), "Rectangle")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stage")
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stage")
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stage")
+      getproperty         QName(PackageNamespace(""), "stageWidth")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stage")
+      getproperty         QName(PackageNamespace(""), "stageHeight")
+      constructprop       QName(PackageNamespace("flash.geom"), "Rectangle"), 4
+      callproperty        QName(PackageNamespace(""), "intersection"), 1
+      setproperty         QName(PackageNamespace(""), "_innerBounds")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_innerBounds")
+      getproperty         QName(PackageNamespace(""), "width")
+      setproperty         QName(PackageNamespace(""), "_width")
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_innerBounds")
+      getproperty         QName(PackageNamespace(""), "height")
+      setproperty         QName(PackageNamespace(""), "_height")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "restoreContentAppearance")
+   method
+    refid "fl.transitions:TransitionManager/instance/restoreContentAppearance"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal3
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_contentAppearance")
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal2
+
+      pushbyte            0
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_visualPropList")
+      coerce_a
+      setlocal            5
+
+      jump                L32
+
+L20:
+      label
+      getlocal            5
+      getlocal            4
+      nextname
+      coerce_s
+      setlocal3
+
+      getlocal1
+      getlocal3
+      getlocal2
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      setproperty         MultinameL([PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+L32:
+      hasnext2            5, 4
+      iftrue              L20
+
+      kill                5
+      kill                4
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "transform")
+      getlocal2
+      getproperty         Multiname("colorTransform", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      setproperty         QName(PackageNamespace(""), "colorTransform")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageInternalNs("fl.transitions"), "transitionInDone")
+   method
+    refid "fl.transitions:TransitionManager/instance/fl.transitions:transitionInDone"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushfalse
+      setlocal2
+
+      getlocal0
+      getlocal1
+      getproperty         Multiname("target", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      callpropvoid        QName(PackageNamespace(""), "removeTransition"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "numInTransitions")
+      pushbyte            0
+      ifne                L40
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      getproperty         QName(PackageNamespace(""), "visible")
+      convert_b
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_triggerEvent")
+      pushstring          "hide"
+      equals
+      dup
+      iftrue              L28
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_triggerEvent")
+      pushstring          "hideChild"
+      equals
+L28:
+      iffalse             L33
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L33:
+      getlocal2
+      iffalse             L40
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "Event")
+      pushstring          "allTransitionsInDone"
+      constructprop       QName(PackageNamespace("flash.events"), "Event"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L40:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageInternalNs("fl.transitions"), "transitionOutDone")
+   method
+    refid "fl.transitions:TransitionManager/instance/fl.transitions:transitionOutDone"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      pushfalse
+      setlocal2
+
+      getlocal0
+      getlocal1
+      getproperty         Multiname("target", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+      callpropvoid        QName(PackageNamespace(""), "removeTransition"), 1
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "numOutTransitions")
+      pushbyte            0
+      ifne                L47
+
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "restoreContentAppearance"), 0
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      getproperty         QName(PackageNamespace(""), "visible")
+      convert_b
+      setlocal2
+
+      getlocal2
+      convert_b
+      dup
+      iffalse             L35
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_triggerEvent")
+      pushstring          "hide"
+      equals
+      dup
+      iftrue              L35
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_triggerEvent")
+      pushstring          "hideChild"
+      equals
+L35:
+      iffalse             L40
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "_content")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+L40:
+      getlocal2
+      iffalse             L47
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "Event")
+      pushstring          "allTransitionsOutDone"
+      constructprop       QName(PackageNamespace("flash.events"), "Event"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L47:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "fl.transitions:TransitionManager/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "IDCount")
+    pushbyte            0
+    setproperty         QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "IDCount")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PrivateNamespace("*", "fl.transitions:TransitionManager#0"), "IDCount") slotid 1 type QName(PackageNamespace(""), "int") value Integer(0) end
+ trait method QName(PackageNamespace(""), "start") flag FINAL dispid 3
+  method
+   refid "fl.transitions:TransitionManager/class/start"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Object")
+   returns QName(PackageNamespace("fl.transitions"), "Transition")
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal1
+     getproperty         Multiname("__transitionManager", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+     iftrue              L10
+
+     getlocal1
+     getlocal0
+     getlocal1
+     construct           1
+     setproperty         Multiname("__transitionManager", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+L10:
+     getlocal2
+     getproperty         Multiname("direction", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+     pushbyte            1
+     ifne                L19
+
+     getlocal1
+     getproperty         Multiname("__transitionManager", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+     pushstring          "hide"
+     setproperty         Multiname("_triggerEvent", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+     jump                L23
+
+L19:
+     getlocal1
+     getproperty         Multiname("__transitionManager", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+     pushstring          "reveal"
+     setproperty         Multiname("_triggerEvent", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+L23:
+     getlocal1
+     getproperty         Multiname("__transitionManager", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")])
+     getlocal2
+     callproperty        Multiname("startTransition", [PrivateNamespace("*", "fl.transitions:TransitionManager#0"), PrivateNamespace("*", "fl.transitions:TransitionManager#1"), PackageNamespace(""), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:TransitionManager"), StaticProtectedNs("fl.transitions:TransitionManager"), StaticProtectedNs("flash.events:EventDispatcher")]), 1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-At:_-4N/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-4N", [PackageNamespace("_-At")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-OC"), "_-6w")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-OC"), "_-6w")
+    newclass            "_-At:_-4N"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-At"), "_-4N")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-At"), "_-4N")
+  #include "_-4N.class.asasm"
+ end ; trait
+end ; script

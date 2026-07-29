@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-6V:package/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("package", [PackageNamespace("_-6V")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-6V:package"
+    popscope
+    initproperty        QName(PackageNamespace("_-6V"), "package")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-6V"), "package")
+  #include "package.class.asasm"
+ end ; trait
+end ; script

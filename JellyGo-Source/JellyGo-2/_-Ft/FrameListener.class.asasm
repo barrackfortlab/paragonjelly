@@ -1,0 +1,627 @@
+class
+ refid "_-Ft:FrameListener"
+ instance QName(PackageNamespace("_-Ft"), "FrameListener")
+  extends QName(PackageNamespace(""), "Object")
+  implements Multiname("_-5H", [PackageNamespace("_-Gj")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-OU")
+  iinit
+   refid "_-Ft:FrameListener/instance/init"
+   param QName(PrivateNamespace("*", "_-Ft:FrameListener#1"), "Enforcer")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L13
+
+     ; 0xAB
+     ; 0xC3
+     ; 0x02
+     ; 0xD6
+     ; 0xD6
+     ; 0x94
+     ; 0x02
+     ; 0x92
+     ; 0x02
+L13:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     jump                L26
+
+     ; 0xC3
+     ; 0x02
+     ; 0x57
+     ; 0xC3
+     ; 0x02
+     ; 0x91
+     ; 0xAE
+     ; 0x92
+     ; 0x02
+L26:
+     getlocal3
+     iftrue              L37
+
+     getlocal0
+     constructsuper      0
+
+     getlocal3
+     dup
+     iffalse             L36
+
+     pop
+     getlocal0
+     convert_b
+L36:
+     iftrue              L42
+
+L37:
+     getlocal1
+     pushnull
+     ifne                L46
+
+     getlocal3
+     iftrue              L46
+
+L42:
+     findpropstrict      QName(PackageNamespace(""), "Error")
+     pushstring          "Hey!  You can't do that!  Call getInstance() instead!"
+     constructprop       QName(PackageNamespace(""), "Error"), 1
+     throw
+
+L46:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq") type QName(PackageNamespace(""), "Array") end
+  trait slot QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage") type QName(PackageNamespace("flash.display"), "Stage") end
+  trait method QName(PackageNamespace(""), "_-36")
+   method
+    refid "_-Ft:FrameListener/instance/_-36"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "Function")
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 7
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x1D
+      ; 0x96
+      ; 0x87
+      ; 0x28
+      ; 0xC2
+      ; 0x03
+      ; 0x92
+      ; 0x04
+L12:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      iftrue              L45
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+      getlocal            6
+      dup
+      iftrue              L26
+
+      pop
+      getlocal0
+      convert_b
+L26:
+      iffalse             L77
+
+      iftrue              L75
+
+      getlocal            6
+      jump                L39
+
+      ; 0x78
+      ; 0x94
+      ; 0x05
+      ; 0xB1
+      ; 0x08
+      ; 0x05
+      ; 0x94
+      ; 0x04
+      ; 0x1C
+L39:
+      dup
+      iftrue              L44
+
+      pop
+      getlocal2
+      convert_b
+L44:
+      iffalse             L66
+
+L45:
+      getlocal0
+      newarray            0
+      initproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+
+      getlocal            6
+      iffalse             L66
+
+      jump                L60
+
+      ; 0x94
+      ; 0x02
+      ; 0xAA
+      ; 0x94
+      ; 0x02
+      ; 0x1D
+      ; 0x57
+      ; 0xC3
+      ; 0x04
+L60:
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stage")
+      initproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage")
+
+      getlocal            6
+      iffalse             L75
+
+L66:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Ca")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal            6
+      iffalse             L83
+
+L75:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+L77:
+      getlocal1
+      getlocal2
+      getlocal3
+      getlocal            4
+      newarray            4
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+L83:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Ca")
+   method
+    refid "_-Ft:FrameListener/instance/_-Ft:FrameListener/_-Ca"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 7
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0xAD
+      ; 0xC3
+      ; 0x05
+      ; 0xC2
+      ; 0x03
+      ; 0xA4
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x02
+L14:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_u
+      setlocal2
+
+      pushbyte            0
+      convert_u
+      setlocal3
+
+      jump                L119
+
+L30:
+      label
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      coerce              QName(PackageNamespace(""), "Array")
+      dup
+      setlocal            4
+
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      getproperty         Multiname("currentFrame", [PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      getlocal            4
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      ifnge               L98
+
+      getlocal            5
+      dup
+      iffalse             L51
+
+      pop
+      getlocal2
+      convert_b
+L51:
+      iftrue              L97
+
+      getlocal            4
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      getlex              QName(PackageNamespace(""), "Function")
+      astypelate
+      pushnull
+      jump                L68
+
+      ; 0x62
+      ; 0x04
+      ; 0x73
+      ; 0x92
+      ; 0x05
+      ; 0x2B
+      ; 0x77
+      ; 0x92
+      ; 0x03
+L68:
+      getlocal            4
+      pushbyte            3
+      getproperty         MultinameL([PrivateNamespace("*", "_-Ft:FrameListener#1"), PackageNamespace(""), PrivateNamespace("*", "_-Ft:FrameListener#0"), PackageNamespace("_-Ft"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageInternalNs("_-Ft"), ProtectedNamespace("_-OU"), StaticProtectedNs("_-OU")])
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "apply"), 2
+
+      getlocal            6
+      iffalse             L88
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+      getlocal            5
+      iftrue              L90
+
+      getlocal3
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+      getlocal            5
+      dup
+      iffalse             L87
+
+      pop
+      getlocal1
+      convert_b
+L87:
+      iftrue              L97
+
+L88:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+L90:
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_u
+      getlocal            6
+      iffalse             L118
+
+      setlocal2
+
+      getlocal            5
+      iftrue              L119
+
+L97:
+      jump                L119
+
+L98:
+      getlocal3
+      getlocal            5
+      dup
+      iffalse             L115
+
+      pop
+      getlocal1
+      convert_b
+      jump                L115
+
+      ; 0x92
+      ; 0x04
+      ; 0x92
+      ; 0x02
+      ; 0xC3
+      ; 0x03
+      ; 0x07
+      ; 0x78
+      ; 0xD7
+L115:
+      iftrue              L118
+
+      increment
+      convert_u
+L118:
+      setlocal3
+
+L119:
+      getlocal3
+      getlocal            5
+      iftrue              L132
+
+      getlocal2
+      iflt                L30
+
+      getlocal            6
+      dup
+      iftrue              L130
+
+      pop
+      getlocal2
+      convert_b
+L130:
+      iffalse             L138
+
+      getlocal2
+L132:
+      pushbyte            0
+      ifne                L138
+
+      getlocal            6
+      iffalse             L138
+
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "destroy"), 0
+
+L138:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "destroy")
+   method
+    refid "_-Ft:FrameListener/instance/destroy"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x21
+      ; 0x23
+      ; 0x76
+      ; 0xC6
+      ; 0x77
+      ; 0xA8
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      dup
+      iffalse             L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iftrue              L54
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage")
+      jump                L30
+
+      ; 0x78
+      ; 0x93
+      ; 0xA8
+      ; 0x77
+      ; 0xC1
+      ; 0x2A
+L30:
+      iffalse             L54
+
+      getlocal1
+      dup
+      iffalse             L44
+
+      pop
+      getlocal0
+      convert_b
+      jump                L44
+
+      ; 0xAF
+      ; 0xB3
+      ; 0xC1
+      ; 0xC1
+      ; 0xAB
+      ; 0x1E
+L44:
+      iftrue              L54
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ENTER_FRAME")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Ca")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal2
+      iffalse             L64
+
+L54:
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "stage")
+
+      getlocal1
+      iftrue              L64
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-Fq")
+
+      getlocal1
+      iftrue              L67
+
+L64:
+      findproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+      pushnull
+      setproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+
+L67:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:FrameListener/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55") slotid 1 type QName(PackageNamespace("_-Ft"), "FrameListener") end
+ trait method QName(PackageNamespace(""), "getInstance") flag FINAL dispid 3
+  method
+   refid "_-Ft:FrameListener/class/getInstance"
+   returns QName(PackageNamespace("_-Ft"), "FrameListener")
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x29
+     ; 0x70
+     ; 0xB1
+     ; 0x2A
+     ; 0x07
+     ; 0xAB
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iffalse             L45
+
+     getlex              QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+     jump                L23
+
+     ; 0xA2
+     ; 0xAB
+     ; 0xB0
+     ; 0x1E
+     ; 0x82
+     ; 0xA3
+L23:
+     getlocal1
+     dup
+     iftrue              L29
+
+     pop
+     getlocal1
+     convert_b
+L29:
+     iffalse             L46
+
+     pushnull
+     ifne                L45
+
+     getlocal1
+     dup
+     iftrue              L38
+
+     pop
+     getlocal2
+     convert_b
+L38:
+     iffalse             L45
+
+     findproperty        QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+     getlocal0
+     findpropstrict      QName(PrivateNamespace("*", "_-Ft:FrameListener#1"), "Enforcer")
+     constructprop       QName(PrivateNamespace("*", "_-Ft:FrameListener#1"), "Enforcer"), 0
+     construct           1
+     setproperty         QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+
+L45:
+     getlex              QName(PrivateNamespace("*", "_-Ft:FrameListener#0"), "_-55")
+L46:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

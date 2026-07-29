@@ -1,0 +1,39 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#16"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 7
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "labState")
+   getlex              QName(PackageNamespace("_-3I"), "_-Aq")
+   getproperty         QName(PackageNamespace(""), "_-Gr")
+   ifne                L22
+
+   getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-H6")
+   getproperty         QName(PackageNamespace(""), "freeze_btn")
+   pushdouble          0.4
+   pushstring          "glowFilter"
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "GLOW")
+   pushstring          "repeat"
+   pushbyte            2
+   newobject           2
+   callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "click"
+   getlex              QName(PackageInternalNs("_-3I"), "step")
+   add
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+L22:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

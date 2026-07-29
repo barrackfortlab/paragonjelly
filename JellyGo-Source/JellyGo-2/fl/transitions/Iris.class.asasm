@@ -1,0 +1,1244 @@
+class
+ refid "fl.transitions:Iris"
+ instance QName(PackageNamespace("fl.transitions"), "Iris")
+  extends QName(PackageNamespace("fl.transitions"), "Transition")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("fl.transitions:Iris")
+  iinit
+   refid "fl.transitions:Iris/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace("fl.transitions"), "TransitionManager")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     constructsuper      3
+
+     getlocal2
+     getproperty         Multiname("startPoint", [PrivateNamespace("*", "fl.transitions:Iris/instance/init#1"), PackageNamespace(""), PrivateNamespace("*", "fl.transitions:Iris/instance/init#0"), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), ProtectedNamespace("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     iffalse             L14
+
+     getlocal0
+     getlocal2
+     getproperty         Multiname("startPoint", [PrivateNamespace("*", "fl.transitions:Iris/instance/init#1"), PackageNamespace(""), PrivateNamespace("*", "fl.transitions:Iris/instance/init#0"), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), ProtectedNamespace("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+
+L14:
+     getlocal2
+     getproperty         Multiname("shape", [PrivateNamespace("*", "fl.transitions:Iris/instance/init#1"), PackageNamespace(""), PrivateNamespace("*", "fl.transitions:Iris/instance/init#0"), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), ProtectedNamespace("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     iffalse             L21
+
+     getlocal0
+     getlocal2
+     getproperty         Multiname("shape", [PrivateNamespace("*", "fl.transitions:Iris/instance/init#1"), PackageNamespace(""), PrivateNamespace("*", "fl.transitions:Iris/instance/init#0"), PackageNamespace("fl.transitions"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), ProtectedNamespace("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Iris"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_shape")
+
+L21:
+     getlocal0
+     getlex              QName(PackageNamespace(""), "Math")
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+     callproperty        QName(PackageNamespace(""), "max"), 2
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_maxDimension")
+
+     getlocal0
+     getlex              QName(PackageNamespace(""), "Math")
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+     callproperty        QName(PackageNamespace(""), "min"), 2
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_minDimension")
+
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+     pushbyte            2
+     modulo
+     iffalse             L45
+
+     getlocal0
+     pushtrue
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_cornerMode")
+
+L45:
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_shape")
+     getlex              QName(PackageNamespace(""), "SQUARE")
+     ifne                L62
+
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_cornerMode")
+     iffalse             L57
+
+     getlocal0
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_renderSquareCorner")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_renderFunction")
+
+     jump                L61
+
+L57:
+     getlocal0
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_renderSquareEdge")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_renderFunction")
+
+L61:
+     jump                L70
+
+L62:
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_shape")
+     getlex              QName(PackageNamespace(""), "CIRCLE")
+     ifne                L70
+
+     getlocal0
+     getlocal0
+     getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_renderCircle")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Iris"), "_renderFunction")
+
+L70:
+     getlocal0
+     callpropvoid        QName(ProtectedNamespace("fl.transitions:Iris"), "_initMask"), 0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait getter QName(PackageNamespace(""), "type") flag OVERRIDE
+   method
+    refid "fl.transitions:Iris/instance/type/getter"
+    returns QName(PackageNamespace(""), "Class")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getglobalscope
+      getslot             1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_mask") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint") type QName(PackageNamespace(""), "uint") value Integer(5) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_cornerMode") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_shape") type QName(PackageNamespace(""), "String") value Utf8("SQUARE") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_maxDimension") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_minDimension") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Iris"), "_renderFunction") type QName(PackageNamespace(""), "Function") end
+  trait method QName(PackageNamespace(""), "start") flag OVERRIDE
+   method
+    refid "fl.transitions:Iris/instance/start"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+      setproperty         QName(PackageNamespace(""), "mask")
+
+      getlocal0
+      callsupervoid       QName(PackageNamespace(""), "start"), 0
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "cleanUp") flag OVERRIDE
+   method
+    refid "fl.transitions:Iris/instance/cleanUp"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+      callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      pushnull
+      setproperty         QName(PackageNamespace(""), "mask")
+
+      getlocal0
+      callsupervoid       QName(PackageNamespace(""), "cleanUp"), 0
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_initMask")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_initMask"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 4
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal1
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.display"), "MovieClip")
+      constructprop       QName(PackageNamespace("flash.display"), "MovieClip"), 0
+      dup
+      setlocal3
+
+      setproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+
+      getlocal3
+      kill                3
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal1
+
+      getlocal1
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_innerBounds")
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      setlocal2
+
+      jump                L167
+
+L27:
+      label
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L37:
+      label
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L52:
+      label
+      getlocal1
+      pushbyte            90
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L65:
+      label
+      getlocal1
+      pushbyte            90
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L83:
+      label
+      getlocal1
+      pushshort           180
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L96:
+      label
+      getlocal1
+      pushshort           180
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L114:
+      label
+      getlocal1
+      pushbyte            -90
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L127:
+      label
+      getlocal1
+      pushbyte            -90
+      setproperty         QName(PackageNamespace(""), "rotation")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L145:
+      label
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "left")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "right")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "top")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "bottom")
+      add
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "y")
+
+      jump                L225
+
+L165:
+      label
+      jump                L225
+
+L167:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      setlocal3
+
+      pushbyte            1
+      getlocal3
+      ifstrictne          L175
+
+      pushbyte            0
+      jump                L223
+
+L175:
+      pushbyte            4
+      getlocal3
+      ifstrictne          L180
+
+      pushbyte            1
+      jump                L223
+
+L180:
+      pushbyte            3
+      getlocal3
+      ifstrictne          L185
+
+      pushbyte            2
+      jump                L223
+
+L185:
+      pushbyte            2
+      getlocal3
+      ifstrictne          L190
+
+      pushbyte            3
+      jump                L223
+
+L190:
+      pushbyte            9
+      getlocal3
+      ifstrictne          L195
+
+      pushbyte            4
+      jump                L223
+
+L195:
+      pushbyte            6
+      getlocal3
+      ifstrictne          L200
+
+      pushbyte            5
+      jump                L223
+
+L200:
+      pushbyte            7
+      getlocal3
+      ifstrictne          L205
+
+      pushbyte            6
+      jump                L223
+
+L205:
+      pushbyte            8
+      getlocal3
+      ifstrictne          L210
+
+      pushbyte            7
+      jump                L223
+
+L210:
+      pushbyte            5
+      getlocal3
+      ifstrictne          L215
+
+      pushbyte            8
+      jump                L223
+
+L215:
+      jump                L222
+
+      ; 0x24
+      ; 0x09
+      ; 0x10
+      ; 0x02
+      ; 0x00
+      ; 0x00
+L222:
+      pushbyte            9
+L223:
+      kill                3
+      lookupswitch        L165, [L27, L37, L52, L65, L83, L96, L114, L127, L145, L165]
+
+L225:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_render") flag OVERRIDE
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_render"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("fl.transitions:Iris"), "_renderFunction"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_renderCircle")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_renderCircle"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "clear"), 0
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      pushint             16711680
+      callpropvoid        QName(PackageNamespace(""), "beginFill"), 1
+
+      pushbyte            0
+      convert_d
+      setlocal3
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      pushbyte            5
+      ifne                L46
+
+      pushdouble          0.5
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      add
+      callproperty        QName(PackageNamespace(""), "sqrt"), 1
+      multiply
+      convert_d
+      setlocal3
+
+      getlocal0
+      getlocal2
+      pushbyte            0
+      dup
+      getlocal1
+      getlocal3
+      multiply
+      callpropvoid        QName(PackageNamespace(""), "drawCircle"), 4
+
+      jump                L136
+
+L46:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_cornerMode")
+      iffalse             L71
+
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      add
+      callproperty        QName(PackageNamespace(""), "sqrt"), 1
+      convert_d
+      setlocal3
+
+      getlocal0
+      getlocal2
+      getlocal1
+      getlocal3
+      multiply
+      callpropvoid        QName(ProtectedNamespace("fl.transitions:Iris"), "_drawQuarterCircle"), 2
+
+      jump                L136
+
+L71:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      pushbyte            4
+      equals
+      dup
+      iftrue              L82
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      pushbyte            6
+      equals
+L82:
+      iffalse             L101
+
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      pushdouble          0.25
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      add
+      callproperty        QName(PackageNamespace(""), "sqrt"), 1
+      convert_d
+      setlocal3
+
+      jump                L130
+
+L101:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      pushbyte            2
+      equals
+      dup
+      iftrue              L112
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      pushbyte            8
+      equals
+L112:
+      iffalse             L130
+
+      getlex              QName(PackageNamespace(""), "Math")
+      pushdouble          0.25
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      add
+      callproperty        QName(PackageNamespace(""), "sqrt"), 1
+      convert_d
+      setlocal3
+
+L130:
+      getlocal0
+      getlocal2
+      getlocal1
+      getlocal3
+      multiply
+      callpropvoid        QName(ProtectedNamespace("fl.transitions:Iris"), "_drawHalfCircle"), 2
+
+L136:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "endFill"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_drawQuarterCircle")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_drawQuarterCircle"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 5
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      convert_d
+      setlocal3
+
+      pushbyte            0
+      convert_d
+      setlocal            4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      pushbyte            0
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlocal2
+      getlocal            4
+      add
+      getlocal3
+      getlocal2
+      getlocal            4
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_drawHalfCircle")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_drawHalfCircle"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 5
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      convert_d
+      setlocal3
+
+      pushbyte            0
+      convert_d
+      setlocal            4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      pushbyte            0
+      getlocal2
+      negate
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlocal2
+      negate
+      getlocal            4
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      negate
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      negate
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      getlocal2
+      getlocal3
+      add
+      getlocal            4
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal2
+      multiply
+      getlocal            4
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal2
+      multiply
+      getlocal3
+      add
+      getlocal2
+      getlocal            4
+      add
+      getlocal3
+      getlocal2
+      getlocal            4
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      pushbyte            0
+      dup
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_renderSquareEdge")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_renderSquareEdge"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 7
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "clear"), 0
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      pushint             16711680
+      callpropvoid        QName(PackageNamespace(""), "beginFill"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      convert_u
+      setlocal3
+
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      convert_d
+      setlocal            4
+
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      convert_d
+      setlocal            5
+
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_maxDimension")
+      multiply
+      convert_d
+      setlocal            6
+
+      getlocal3
+      pushbyte            4
+      equals
+      dup
+      iftrue              L44
+
+      pop
+      getlocal3
+      pushbyte            6
+      equals
+L44:
+      iffalse             L55
+
+      getlocal0
+      getlocal2
+      pushbyte            0
+      pushdouble          -0.5
+      getlocal            5
+      multiply
+      getlocal            4
+      getlocal            5
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+      jump                L79
+
+L55:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      ifnlt               L70
+
+      getlocal0
+      getlocal2
+      pushbyte            0
+      pushdouble          -0.5
+      getlocal            6
+      multiply
+      getlocal            5
+      getlocal            4
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+      jump                L79
+
+L70:
+      getlocal0
+      getlocal2
+      pushbyte            0
+      pushdouble          -0.5
+      getlocal            6
+      multiply
+      getlocal            6
+      getlocal            6
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+L79:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "endFill"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Iris"), "_renderSquareCorner")
+   method
+    refid "fl.transitions:Iris/instance/fl.transitions:Iris:_renderSquareCorner"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_mask")
+      coerce              QName(PackageNamespace("flash.display"), "MovieClip")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "clear"), 0
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      pushint             16711680
+      callpropvoid        QName(PackageNamespace(""), "beginFill"), 1
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Iris"), "_startPoint")
+      convert_u
+      setlocal3
+
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+      multiply
+      convert_d
+      setlocal            4
+
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+      multiply
+      convert_d
+      setlocal            5
+
+      getlocal3
+      pushbyte            5
+      ifne                L44
+
+      getlocal0
+      getlocal2
+      pushdouble          -0.5
+      getlocal            4
+      multiply
+      pushdouble          -0.5
+      getlocal            5
+      multiply
+      getlocal            4
+      getlocal            5
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+      jump                L69
+
+L44:
+      getlocal3
+      pushbyte            3
+      equals
+      dup
+      iftrue              L53
+
+      pop
+      getlocal3
+      pushbyte            7
+      equals
+L53:
+      iffalse             L62
+
+      getlocal0
+      getlocal2
+      pushbyte            0
+      dup
+      getlocal            5
+      getlocal            4
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+      jump                L69
+
+L62:
+      getlocal0
+      getlocal2
+      pushbyte            0
+      dup
+      getlocal            4
+      getlocal            5
+      callpropvoid        QName(PackageNamespace(""), "drawBox"), 5
+
+L69:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "endFill"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "fl.transitions:Iris/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "SQUARE")
+    pushstring          "SQUARE"
+    initproperty        QName(PackageNamespace(""), "SQUARE")
+
+    findproperty        QName(PackageNamespace(""), "CIRCLE")
+    pushstring          "CIRCLE"
+    initproperty        QName(PackageNamespace(""), "CIRCLE")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "SQUARE") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("SQUARE") end
+ trait const QName(PackageNamespace(""), "CIRCLE") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("CIRCLE") end
+end ; class

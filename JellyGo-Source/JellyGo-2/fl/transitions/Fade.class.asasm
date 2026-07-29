@@ -1,0 +1,102 @@
+class
+ refid "fl.transitions:Fade"
+ instance QName(PackageNamespace("fl.transitions"), "Fade")
+  extends QName(PackageNamespace("fl.transitions"), "Transition")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("fl.transitions:Fade")
+  iinit
+   refid "fl.transitions:Fade/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace("fl.transitions"), "TransitionManager")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     constructsuper      3
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "manager")
+     getproperty         QName(PackageNamespace(""), "contentAppearance")
+     getproperty         Multiname("alpha", [PrivateNamespace("*", "fl.transitions:Fade/instance/init#1"), PackageNamespace("fl.transitions"), PackageNamespace(""), PrivateNamespace("*", "fl.transitions:Fade/instance/init#0"), PackageInternalNs("fl.transitions"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.display"), ProtectedNamespace("fl.transitions:Fade"), StaticProtectedNs("fl.transitions:Fade"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(ProtectedNamespace("fl.transitions:Fade"), "_alphaFinal")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait getter QName(PackageNamespace(""), "type") flag OVERRIDE
+   method
+    refid "fl.transitions:Fade/instance/type/getter"
+    returns QName(PackageNamespace(""), "Class")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace("fl.transitions"), "Fade")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(ProtectedNamespace("fl.transitions:Fade"), "_alphaFinal") type QName(PackageNamespace(""), "Number") end
+  trait method QName(ProtectedNamespace("fl.transitions:Fade"), "_render") flag OVERRIDE
+   method
+    refid "fl.transitions:Fade/instance/fl.transitions:Fade:_render"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Fade"), "_alphaFinal")
+      getlocal1
+      multiply
+      setproperty         QName(PackageNamespace(""), "alpha")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "fl.transitions:Fade/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

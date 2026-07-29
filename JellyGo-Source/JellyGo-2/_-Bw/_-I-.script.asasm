@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-Bw:_-I-/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-I-", [PackageNamespace("_-Bw")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    newclass            "_-Bw:_-I-"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-Bw"), "_-I-")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Bw"), "_-I-")
+  #include "_-I-.class.asasm"
+ end ; trait
+end ; script

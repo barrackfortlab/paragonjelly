@@ -1,0 +1,41 @@
+script
+ sinit
+  refid "_-Ft:EventListenerManager/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-Ft:EventListenerManager"
+    popscope
+    initproperty        QName(PackageNamespace("_-Ft"), "EventListenerManager")
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-Ft:EventListenerManager/Listener"
+    popscope
+    initproperty        QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Ft"), "EventListenerManager") slotid 1
+  #include "EventListenerManager.class.asasm"
+ end ; trait
+ trait class QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener") slotid 2
+  #include "EventListenerManager/Listener.class.asasm"
+ end ; trait
+end ; script

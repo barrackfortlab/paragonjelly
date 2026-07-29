@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "fl.motion.easing:Linear/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "fl.motion.easing:Linear"
+    popscope
+    initproperty        QName(PackageNamespace("fl.motion.easing"), "Linear")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("fl.motion.easing"), "Linear") slotid 1
+  #include "Linear.class.asasm"
+ end ; trait
+end ; script

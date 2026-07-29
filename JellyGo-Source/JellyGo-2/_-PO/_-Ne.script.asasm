@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-PO:_-Ne/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    newclass            "_-PO:_-Ne"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-PO"), "_-Ne")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-PO"), "_-Ne") slotid 1
+  #include "_-Ne.class.asasm"
+ end ; trait
+end ; script

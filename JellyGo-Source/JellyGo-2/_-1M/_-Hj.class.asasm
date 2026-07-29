@@ -1,0 +1,140 @@
+class
+ refid "_-1M:_-Hj"
+ instance QName(PackageNamespace("_-1M"), "_-Hj")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-0R")
+  iinit
+   refid "_-1M:_-Hj/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x64
+     ; 0xAA
+     ; 0x95
+     ; 0x1E
+     ; 0x93
+     ; 0x95
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     jump                L21
+
+     ; 0xD1
+     ; 0x97
+     ; 0xA9
+     ; 0x74
+     ; 0x07
+     ; 0x95
+L21:
+     getlocal2
+     dup
+     iftrue              L27
+
+     pop
+     getlocal2
+     convert_b
+L27:
+     iffalse             L37
+
+     getlocal0
+     constructsuper      0
+
+     getlocal1
+     dup
+     iffalse             L36
+
+     pop
+     getlocal0
+     convert_b
+L36:
+     iftrue              L42
+
+L37:
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            19
+     getlocal0
+     getproperty         QName(PackageInternalNs("_-1M"), "frame20")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+L42:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("_-1M"), "frame20")
+   method
+    refid "_-1M:_-Hj/instance/_-1M:frame20"
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x70
+      ; 0x27
+      ; 0x20
+      ; 0xD2
+      ; 0xAC
+      ; 0xD6
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iffalse             L19
+
+      pop
+      getlocal2
+      convert_b
+L19:
+      iftrue              L22
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+L22:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-1M:_-Hj/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

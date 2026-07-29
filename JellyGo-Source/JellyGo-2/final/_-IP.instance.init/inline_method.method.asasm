@@ -1,0 +1,21 @@
+method
+ refid "final:_-IP/instance/init/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 10
+  maxscopedepth 10
+  code
+   getlex              QName(PackageInternalNs("final"), "onFinish")
+   pushnull
+   ifeq                L6
+
+   findpropstrict      QName(PackageInternalNs("final"), "onFinish")
+   callproplex         QName(PackageInternalNs("final"), "onFinish"), 0
+   pop
+L6:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

@@ -1,0 +1,116 @@
+class
+ refid "_-1M:_-SP"
+ instance QName(PackageNamespace("_-1M"), "_-SP")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-8A")
+  iinit
+   refid "_-1M:_-SP/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xD6
+     ; 0xD3
+     ; 0xA7
+     ; 0x85
+     ; 0x74
+     ; 0xD0
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L25
+
+     getlocal0
+     constructsuper      0
+
+     getlocal1
+     iftrue              L25
+
+     findpropstrict      QName(PackageNamespace(""), "addFrameScript")
+     pushbyte            15
+     getlocal0
+     getproperty         QName(PackageInternalNs("_-1M"), "frame16")
+     callpropvoid        QName(PackageNamespace(""), "addFrameScript"), 2
+
+L25:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageInternalNs("_-1M"), "frame16")
+   method
+    refid "_-1M:_-SP/instance/_-1M:frame16"
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xA7
+      ; 0xA8
+      ; 0x91
+      ; 0x78
+      ; 0x97
+      ; 0x30
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iffalse             L19
+
+      pop
+      getlocal1
+      convert_b
+L19:
+      iftrue              L22
+
+      findpropstrict      QName(PackageNamespace(""), "stop")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+L22:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-1M:_-SP/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

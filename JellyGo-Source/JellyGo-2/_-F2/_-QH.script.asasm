@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "_-F2:_-QH/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-QH", [PackageNamespace("_-F2")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-Bo")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-4Q")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-F2"), "_-4Q")
+    newclass            "_-F2:_-QH"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-F2"), "_-QH")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-F2"), "_-QH")
+  #include "_-QH.class.asasm"
+ end ; trait
+end ; script

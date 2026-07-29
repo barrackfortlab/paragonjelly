@@ -1,0 +1,29 @@
+method
+ refid "_-3I:_-IG/instance/getBuildingsInRect/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "int")
+ param TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageNamespace("_-3I"), "_-Aq")>)
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "p")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "x")
+   setproperty         QName(PackageNamespace(""), "x")
+
+   getlex              QName(PackageInternalNs("_-3I"), "p")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "y")
+   setproperty         QName(PackageNamespace(""), "y")
+
+   getlex              QName(PackageInternalNs("_-3I"), "rect")
+   getlex              QName(PackageInternalNs("_-3I"), "p")
+   callproperty        QName(PackageNamespace(""), "containsPoint"), 1
+   returnvalue
+  end ; code
+ end ; body
+end ; method
