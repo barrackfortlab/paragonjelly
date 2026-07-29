@@ -1,0 +1,36 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#13"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findpropstrict      QName(PackageInternalNs("_-3I"), "upgradeCount")
+   dup
+   setlocal2
+
+   getproperty         QName(PackageInternalNs("_-3I"), "upgradeCount")
+   increment_i
+   setlocal3
+
+   getlocal2
+   getlocal3
+   setproperty         QName(PackageInternalNs("_-3I"), "upgradeCount")
+
+   kill                3
+   kill                2
+   getlex              QName(PackageInternalNs("_-3I"), "upgradeCount")
+   pushbyte            5
+   ifne                L16
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "ELM")
+   callpropvoid        QName(PackageNamespace(""), "removeAll"), 0
+
+L16:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

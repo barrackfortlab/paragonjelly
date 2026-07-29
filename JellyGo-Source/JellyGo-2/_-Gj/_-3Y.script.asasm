@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-Gj:_-3Y/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-3Y", [PackageNamespace("_-Gj")])
+    pushnull
+    newclass            "_-Gj:_-3Y"
+    initproperty        QName(PackageNamespace("_-Gj"), "_-3Y")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Gj"), "_-3Y")
+  #include "_-3Y.class.asasm"
+ end ; trait
+end ; script

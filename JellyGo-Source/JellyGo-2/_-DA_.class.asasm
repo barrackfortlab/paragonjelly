@@ -1,0 +1,64 @@
+class
+ refid "_-DA"
+ instance QName(PackageNamespace(""), "_-DA")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-DA")
+  iinit
+   refid "_-DA/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xAD
+     ; 0xD1
+     ; 0x57
+     ; 0x1F
+     ; 0x77
+     ; 0xA7
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "infect_btn") type QName(PackageNamespace(""), "_-2R") end
+  trait slot QName(PackageNamespace(""), "capture_btn") type QName(PackageNamespace(""), "_-Sf") end
+  trait slot QName(PackageNamespace(""), "freeze_btn") type QName(PackageNamespace(""), "_-7c") end
+ end ; instance
+ cinit
+  refid "_-DA/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

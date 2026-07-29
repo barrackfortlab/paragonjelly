@@ -1,0 +1,243 @@
+class
+ refid "_-3:_-P2"
+ instance QName(PackageNamespace("_-3"), "_-P2")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Mq")
+  iinit
+   refid "_-3:_-P2/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace("_-OC"), "_-6w")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional False()
+   optional False()
+   body
+    maxstack 6
+    localcount 7
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L14
+
+     ; 0x94
+     ; 0x03
+     ; 0xC2
+     ; 0x03
+     ; 0x08
+     ; 0x04
+     ; 0x08
+     ; 0x05
+     ; 0xC5
+     ; 0x93
+L14:
+     setlocal            5
+
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal            5
+     dup
+     iffalse             L24
+
+     pop
+     getlocal3
+     convert_b
+L24:
+     iftrue              L35
+
+     getlocal0
+     getlocal1
+     getlocal3
+     getlocal            4
+     constructsuper      3
+
+     getlocal            6
+     iffalse             L35
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "particle")
+
+L35:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "particle") type QName(PackageNamespace("_-OC"), "_-6w") end
+  trait slot QName(PackageNamespace(""), "_-D7") end
+  trait method QName(PackageNamespace(""), "clone") flag OVERRIDE
+   method
+    refid "_-3:_-P2/instance/clone"
+    returns QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 7
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0xC2
+      ; 0x02
+      ; 0xA8
+      ; 0x94
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0xD2
+      ; 0xC7
+L13:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-3"), "_-P2")
+      getlex              QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "particle")
+      getlex              QName(PackageNamespace(""), "bubbles")
+      getlex              QName(PackageNamespace(""), "cancelable")
+      constructprop       QName(PackageNamespace("_-3"), "_-P2"), 4
+      coerce              QName(PackageNamespace("_-3"), "_-P2")
+      setlocal1
+
+      getlocal2
+      iftrue              L32
+
+      getlocal1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-D7")
+      setproperty         QName(PackageNamespace(""), "_-D7")
+
+L32:
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-3:_-P2/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xD6
+    ; 0x2A
+    ; 0xC4
+    ; 0x1F
+    ; 0x93
+    ; 0x21
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iffalse             L19
+
+    pop
+    getlocal2
+    convert_b
+L19:
+    iftrue              L58
+
+    findproperty        QName(PackageNamespace(""), "_-3J")
+    pushstring          "particleCreated"
+    jump                L29
+
+    ; 0x96
+    ; 0x2B
+    ; 0xB3
+    ; 0xC4
+    ; 0xAC
+    ; 0xA6
+L29:
+    setproperty         QName(PackageNamespace(""), "_-3J")
+
+    findproperty        QName(PackageNamespace(""), "_-EJ")
+    pushstring          "particleDead"
+    setproperty         QName(PackageNamespace(""), "_-EJ")
+
+    getlocal2
+    jump                L41
+
+    ; 0xAA
+    ; 0x78
+    ; 0x95
+    ; 0x75
+    ; 0xD1
+    ; 0x90
+L41:
+    iftrue              L64
+
+    findproperty        QName(PackageNamespace(""), "_-7v")
+    pushstring          "particleAdded"
+    setproperty         QName(PackageNamespace(""), "_-7v")
+
+    getlocal1
+    dup
+    iftrue              L51
+
+    pop
+    getlocal2
+    convert_b
+L51:
+    iffalse             L58
+
+    findproperty        QName(PackageNamespace(""), "_-X")
+    pushstring          "particleRemoved"
+    setproperty         QName(PackageNamespace(""), "_-X")
+
+    findproperty        QName(PackageNamespace(""), "_-Jg")
+    pushstring          "particlesCollision"
+    setproperty         QName(PackageNamespace(""), "_-Jg")
+
+L58:
+    findproperty        QName(PackageNamespace(""), "_-Ns")
+    pushstring          "zoneCollision"
+    setproperty         QName(PackageNamespace(""), "_-Ns")
+
+    findproperty        QName(PackageNamespace(""), "_-Gs")
+    pushstring          "boundingBoxCollision"
+    setproperty         QName(PackageNamespace(""), "_-Gs")
+
+L64:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "_-3J") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("particleCreated") end
+ trait slot QName(PackageNamespace(""), "_-EJ") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("particleDead") end
+ trait slot QName(PackageNamespace(""), "_-7v") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("particleAdded") end
+ trait slot QName(PackageNamespace(""), "_-X") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("particleRemoved") end
+ trait slot QName(PackageNamespace(""), "_-Jg") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("particlesCollision") end
+ trait slot QName(PackageNamespace(""), "_-Ns") slotid 6 type QName(PackageNamespace(""), "String") value Utf8("zoneCollision") end
+ trait slot QName(PackageNamespace(""), "_-Gs") slotid 7 type QName(PackageNamespace(""), "String") value Utf8("boundingBoxCollision") end
+end ; class

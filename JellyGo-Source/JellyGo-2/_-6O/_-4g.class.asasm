@@ -1,0 +1,101 @@
+class
+ refid "_-6O:_-4g"
+ instance QName(PackageNamespace("_-6O"), "_-4g")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-0")
+  iinit
+   refid "_-6O:_-4g/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xB3
+     ; 0x57
+     ; 0x77
+     ; 0xC0
+     ; 0x20
+     ; 0x29
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L20
+
+     pop
+     getlocal2
+     convert_b
+L20:
+     iffalse             L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-6O:_-4g/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x93
+    ; 0xAC
+    ; 0xAB
+    ; 0xA1
+    ; 0xAB
+    ; 0xA3
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iftrue              L23
+
+    findproperty        QName(PackageNamespace(""), "_-IH")
+    pushshort           29153
+    initproperty        QName(PackageNamespace(""), "_-IH")
+
+    getlocal1
+    iffalse             L23
+
+    findproperty        QName(PackageNamespace(""), "_-N7")
+    pushint             6710886
+    initproperty        QName(PackageNamespace(""), "_-N7")
+
+L23:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-IH") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(29153) end
+ trait const QName(PackageNamespace(""), "_-N7") slotid 2 type QName(PackageNamespace(""), "uint") value Integer(6710886) end
+end ; class

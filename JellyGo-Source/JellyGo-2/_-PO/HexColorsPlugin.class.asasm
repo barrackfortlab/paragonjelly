@@ -1,0 +1,821 @@
+class
+ refid "_-PO:HexColorsPlugin"
+ instance QName(PackageNamespace("_-PO"), "HexColorsPlugin")
+  extends QName(PackageNamespace("_-PO"), "_-Lg")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-6B")
+  iinit
+   refid "_-PO:HexColorsPlugin/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x73
+     ; 0x93
+     ; 0x27
+     ; 0xAF
+     ; 0x95
+     ; 0x93
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iffalse             L58
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iffalse             L30
+
+     jump                L27
+
+     ; 0xA7
+     ; 0x76
+     ; 0x77
+     ; 0xA2
+     ; 0xD0
+     ; 0x95
+L27:
+     pop
+     getlocal0
+     convert_b
+L30:
+     iftrue              L61
+
+     jump                L38
+
+     ; 0x21
+     ; 0xC0
+     ; 0xC0
+     ; 0xD7
+     ; 0xA0
+     ; 0x87
+L38:
+     getlocal0
+     pushstring          "hexColors"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal2
+     dup
+     iffalse             L47
+
+     pop
+     getlocal0
+     convert_b
+L47:
+     iftrue              L58
+
+     getlocal0
+     newarray            0
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+     getlocal2
+     dup
+     iffalse             L57
+
+     pop
+     getlocal1
+     convert_b
+L57:
+     iftrue              L61
+
+L58:
+     getlocal0
+     newarray            0
+     initproperty        QName(ProtectedNamespace("_-6B"), "_-4w")
+
+L61:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-6B"), "_-4w") type QName(PackageNamespace(""), "Array") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "_-PO:HexColorsPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("_-3z"), "_-5A")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 9
+     localcount 9
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            7
+
+      jump                L11
+
+      ; 0x08
+      ; 0x05
+      ; 0x90
+      ; 0xD2
+      ; 0x93
+      ; 0x2B
+      ; 0x78
+L11:
+      setlocal            8
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal            4
+
+      pushbyte            0
+      setlocal            5
+
+      getlocal2
+      coerce_a
+      setlocal            6
+
+      jump                L33
+
+      ; 0x57
+      ; 0xC3
+      ; 0x03
+      ; 0x62
+      ; 0x06
+      ; 0xD6
+      ; 0x92
+      ; 0x03
+      ; 0x08
+      ; 0x06
+L33:
+      jump                L66
+
+L34:
+      label
+      getlocal            6
+      getlocal            5
+      nextname
+      jump                L48
+
+      ; 0x92
+      ; 0x05
+      ; 0x63
+      ; 0x04
+      ; 0x27
+      ; 0x26
+      ; 0x28
+      ; 0xC3
+      ; 0x03
+L48:
+      coerce_s
+      setlocal            4
+
+      getlocal            7
+      iffalse             L66
+
+      getlocal0
+      getlocal1
+      getlocal            4
+      findpropstrict      QName(PackageNamespace(""), "uint")
+      getlocal1
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      callproperty        QName(PackageNamespace(""), "uint"), 1
+      findpropstrict      QName(PackageNamespace(""), "uint")
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      callproperty        QName(PackageNamespace(""), "uint"), 1
+      callpropvoid        QName(PackageNamespace(""), "_-GP"), 4
+
+L66:
+      hasnext2            6, 5
+      iftrue              L34
+
+      kill                6
+      kill                5
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-GP")
+   method
+    refid "_-PO:HexColorsPlugin/instance/_-GP"
+    param QName(PackageNamespace(""), "Object")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "uint")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 13
+     localcount 10
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            8
+
+      jump                L12
+
+      ; 0xD7
+      ; 0xC3
+      ; 0x07
+      ; 0xD7
+      ; 0xD2
+      ; 0x08
+      ; 0x03
+      ; 0x1F
+L12:
+      setlocal            9
+
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal            5
+
+      pushnan
+      setlocal            6
+
+      pushnan
+      setlocal            7
+
+      getlocal            9
+      dup
+      iffalse             L27
+
+      pop
+      getlocal1
+      convert_b
+L27:
+      iftrue              L165
+
+      getlocal3
+      getlocal            8
+      iffalse             L36
+
+      getlocal            4
+      ifeq                L165
+
+      getlocal3
+      getlocal            8
+      iffalse             L59
+
+L36:
+      pushbyte            16
+      getlocal            9
+      dup
+      iffalse             L43
+
+      pop
+      getlocal2
+      convert_b
+L43:
+      iftrue              L67
+
+      rshift
+      getlocal            8
+      iffalse             L85
+
+      convert_d
+      getlocal            8
+      iffalse             L109
+
+      setlocal            5
+
+      getlocal3
+      getlocal            8
+      dup
+      iftrue              L58
+
+      pop
+      getlocal0
+      convert_b
+L58:
+      iffalse             L106
+
+L59:
+      pushbyte            8
+      getlocal            9
+      dup
+      iffalse             L66
+
+      pop
+      getlocal1
+      convert_b
+L66:
+      iftrue              L107
+
+L67:
+      rshift
+      getlocal            9
+      dup
+      jump                L80
+
+      ; 0x23
+      ; 0xAA
+      ; 0x63
+      ; 0x07
+      ; 0x62
+      ; 0x04
+      ; 0x92
+      ; 0x08
+      ; 0xD2
+L80:
+      iffalse             L84
+
+      pop
+      getlocal1
+      convert_b
+L84:
+      iftrue              L108
+
+L85:
+      pushshort           255
+      bitand
+      getlocal            9
+      dup
+      iffalse             L93
+
+      pop
+      getlocal2
+      convert_b
+L93:
+      iftrue              L108
+
+      convert_d
+      getlocal            9
+      dup
+      iffalse             L101
+
+      pop
+      getlocal1
+      convert_b
+L101:
+      iftrue              L109
+
+      setlocal            6
+
+      getlocal            8
+      iffalse             L117
+
+      getlocal3
+L106:
+      pushshort           255
+L107:
+      bitand
+L108:
+      convert_d
+L109:
+      setlocal            7
+
+      getlocal            8
+      dup
+      iftrue              L116
+
+      pop
+      getlocal3
+      convert_b
+L116:
+      iffalse             L165
+
+L117:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getproperty         QName(PackageNamespace(""), "length")
+      getlocal1
+      getlocal2
+      getlocal            5
+      getlocal            4
+      pushbyte            16
+      rshift
+      getlocal            5
+      subtract
+      getlocal            6
+      getlocal            4
+      jump                L142
+
+      ; 0xC3
+      ; 0x04
+      ; 0x77
+      ; 0xC0
+      ; 0x2A
+      ; 0xC2
+      ; 0x06
+      ; 0x92
+      ; 0x07
+L142:
+      pushbyte            8
+      rshift
+      pushshort           255
+      bitand
+      getlocal            6
+      subtract
+      getlocal            7
+      getlocal            4
+      pushshort           255
+      bitand
+      getlocal            7
+      subtract
+      newarray            8
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+
+      getlocal            8
+      iffalse             L165
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getproperty         QName(PackageNamespace(""), "length")
+      getlocal2
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+
+L165:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "killProps") flag OVERRIDE
+   method
+    refid "_-PO:HexColorsPlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x94
+      ; 0x02
+      ; 0x87
+      ; 0x2B
+      ; 0x1F
+      ; 0x23
+      ; 0xC2
+      ; 0x03
+L12:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getproperty         QName(PackageNamespace(""), "length")
+      decrement
+      convert_i
+      setlocal2
+
+      jump                L90
+
+L23:
+      label
+      getlocal1
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlex              QName(PackageNamespace(""), "undefined")
+      ifeq                L62
+
+      getlocal3
+      dup
+      iffalse             L49
+
+      pop
+      jump                L47
+
+      ; 0x75
+      ; 0xC4
+      ; 0x94
+      ; 0x03
+      ; 0xC3
+      ; 0x03
+      ; 0x90
+      ; 0xA8
+L47:
+      getlocal3
+      convert_b
+L49:
+      iftrue              L98
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getlocal2
+      pushbyte            1
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "splice"), 2
+
+      getlocal3
+      dup
+      iffalse             L61
+
+      pop
+      getlocal3
+      convert_b
+L61:
+      iftrue              L90
+
+L62:
+      getlocal2
+      getlocal            4
+      iffalse             L91
+
+      decrement_i
+      jump                L75
+
+      ; 0x94
+      ; 0x03
+      ; 0xA8
+      ; 0xA1
+      ; 0xD7
+      ; 0x94
+      ; 0x03
+      ; 0x1E
+L75:
+      getlocal            4
+      dup
+      iftrue              L81
+
+      pop
+      getlocal0
+      convert_b
+L81:
+      iffalse             L91
+
+      setlocal2
+
+      getlocal3
+      dup
+      iffalse             L89
+
+      pop
+      getlocal0
+      convert_b
+L89:
+      iftrue              L98
+
+L90:
+      getlocal2
+L91:
+      pushbyte            -1
+      ifgt                L23
+
+      getlocal3
+      iftrue              L98
+
+      getlocal0
+      getlocal1
+      callsupervoid       QName(PackageNamespace(""), "killProps"), 1
+L98:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "_-PO:HexColorsPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 9
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xD3
+      ; 0xA3
+      ; 0x70
+      ; 0x94
+      ; 0x02
+      ; 0xD6
+      ; 0x2B
+L11:
+      setlocal            4
+
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      jump                L82
+
+L24:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-6B"), "_-4w")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      getlocal            4
+      iftrue              L82
+
+      getlocal3
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlocal3
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlocal3
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlocal1
+      getlocal3
+      pushbyte            3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      multiply
+      add
+      pushbyte            16
+      jump                L58
+
+      ; 0xD2
+      ; 0x2A
+      ; 0xAE
+      ; 0xA2
+      ; 0xC3
+      ; 0x02
+      ; 0xC2
+      ; 0x03
+L58:
+      lshift
+      getlocal3
+      pushbyte            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlocal1
+      getlocal3
+      pushbyte            5
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      multiply
+      add
+      pushbyte            8
+      lshift
+      bitor
+      getlocal3
+      pushbyte            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      getlocal1
+      getlocal3
+      pushbyte            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+      multiply
+      add
+      bitor
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#1"), PackageNamespace(""), ProtectedNamespace("_-6B"), PrivateNamespace("*", "_-PO:HexColorsPlugin/instance#0"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), StaticProtectedNs("_-6B"), StaticProtectedNs("_-4r")])
+
+L82:
+      getlocal2
+      getlocal            5
+      dup
+      iftrue              L99
+
+      pop
+      getlocal1
+      convert_b
+      jump                L99
+
+      ; 0xC3
+      ; 0x02
+      ; 0xC6
+      ; 0x82
+      ; 0x08
+      ; 0x02
+      ; 0xD6
+      ; 0x08
+      ; 0x03
+L99:
+      iffalse             L120
+
+      decrement_i
+      getlocal            4
+      dup
+      iffalse             L107
+
+      pop
+      getlocal1
+      convert_b
+L107:
+      iftrue              L120
+
+      dup
+      getlocal            4
+      dup
+      iffalse             L115
+
+      pop
+      getlocal1
+      convert_b
+L115:
+      iftrue              L119
+
+      convert_i
+      getlocal            4
+      iftrue              L121
+
+L119:
+      setlocal2
+
+L120:
+      pushbyte            -1
+L121:
+      ifgt                L24
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-PO:HexColorsPlugin/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x97
+    ; 0x95
+    ; 0x97
+    ; 0x74
+    ; 0x26
+    ; 0xB0
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    dup
+    iftrue              L19
+
+    pop
+    getlocal1
+    convert_b
+L19:
+    iffalse             L23
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+L23:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

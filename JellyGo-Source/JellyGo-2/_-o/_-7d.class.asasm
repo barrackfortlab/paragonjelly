@@ -1,0 +1,638 @@
+class
+ refid "_-o:_-7d"
+ instance QName(PackageNamespace("_-o"), "_-7d")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-7T")
+  iinit
+   refid "_-o:_-7d/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x1E
+     ; 0x70
+     ; 0x2A
+     ; 0x87
+     ; 0x21
+     ; 0x28
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iffalse             L20
+
+     pop
+     getlocal1
+     convert_b
+L20:
+     iftrue              L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-o:_-7d/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0xAF
+    ; 0x21
+    ; 0x1E
+    ; 0xA9
+    ; 0x95
+    ; 0x30
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iftrue              L20
+
+    pop
+    getlocal0
+    convert_b
+L20:
+    iffalse             L24
+
+    findproperty        QName(PackageNamespace(""), "_-HL")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "_-HL")
+
+L24:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-HL") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(1) end
+ trait method QName(PackageNamespace(""), "easeIn") flag FINAL dispid 3
+  method
+   refid "_-o:_-7d/class/easeIn"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 5
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xC4
+     ; 0x2A
+     ; 0x62
+     ; 0x05
+     ; 0xA5
+     ; 0xA3
+     ; 0xD6
+L11:
+     setlocal            6
+
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            6
+     iftrue              L94
+
+     getlocal1
+     getlocal            7
+     dup
+     iftrue              L25
+
+     pop
+     getlocal0
+     convert_b
+L25:
+     iffalse             L84
+
+     getlocal            4
+     getlocal            7
+     iffalse             L33
+
+     divide
+     getlocal            6
+     iftrue              L78
+
+     dup
+L33:
+     setlocal            5
+
+     getlocal            6
+     jump                L43
+
+     ; 0x77
+     ; 0x27
+     ; 0x97
+     ; 0x1E
+     ; 0x94
+     ; 0x03
+     ; 0xA7
+L43:
+     dup
+     iffalse             L48
+
+     pop
+     getlocal1
+     convert_b
+L48:
+     iftrue              L57
+
+     convert_d
+     getlocal            7
+     dup
+     iftrue              L56
+
+     pop
+     getlocal3
+     convert_b
+L56:
+     iffalse             L59
+
+L57:
+     setlocal1
+
+     getlocal            5
+L59:
+     kill                5
+     jump                L71
+
+     ; 0xD0
+     ; 0x08
+     ; 0x05
+     ; 0x94
+     ; 0x02
+     ; 0xC4
+     ; 0x63
+     ; 0x04
+     ; 0x94
+     ; 0x04
+L71:
+     getlocal            6
+     dup
+     iffalse             L77
+
+     pop
+     getlocal2
+     convert_b
+L77:
+     iftrue              L84
+
+L78:
+     multiply
+     getlocal            6
+     iftrue              L92
+
+     getlocal1
+     getlocal            6
+     iftrue              L93
+
+L84:
+     multiply
+     getlocal            6
+     dup
+     iffalse             L91
+
+     pop
+     getlocal0
+     convert_b
+L91:
+     iftrue              L94
+
+L92:
+     getlocal2
+L93:
+     add
+L94:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeOut") flag FINAL dispid 4
+  method
+   refid "_-o:_-7d/class/easeOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 5
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0x2B
+     ; 0x92
+     ; 0x02
+     ; 0x63
+     ; 0x04
+     ; 0xA3
+     ; 0xAE
+     ; 0xA0
+L12:
+     setlocal            6
+
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            6
+     iftrue              L27
+
+     negate
+     getlocal            7
+     dup
+     iftrue              L26
+
+     pop
+     getlocal1
+     convert_b
+L26:
+     iffalse             L101
+
+L27:
+     getlocal1
+     getlocal            7
+     iffalse             L98
+
+     getlocal            4
+     getlocal            7
+     iffalse             L51
+
+     divide
+     getlocal            6
+     dup
+     iffalse             L49
+
+     pop
+     getlocal1
+     jump                L48
+
+     ; 0x94
+     ; 0x02
+     ; 0xA2
+     ; 0x92
+     ; 0x06
+     ; 0x21
+     ; 0x1C
+     ; 0xA7
+L48:
+     convert_b
+L49:
+     iftrue              L98
+
+     dup
+L51:
+     setlocal            5
+
+     getlocal            6
+     dup
+     iffalse             L58
+
+     pop
+     getlocal2
+     convert_b
+L58:
+     iftrue              L67
+
+     convert_d
+     getlocal            6
+     dup
+     iffalse             L66
+
+     pop
+     getlocal0
+     convert_b
+L66:
+     iftrue              L80
+
+L67:
+     setlocal1
+
+     getlocal            5
+     jump                L80
+
+     ; 0x74
+     ; 0x70
+     ; 0x94
+     ; 0x03
+     ; 0x08
+     ; 0x03
+     ; 0x94
+     ; 0x02
+     ; 0x92
+     ; 0x03
+L80:
+     kill                5
+     getlocal            6
+     iftrue              L102
+
+     multiply
+     getlocal            7
+     iffalse             L101
+
+     getlocal1
+     getlocal            6
+     dup
+     iffalse             L93
+
+     pop
+     getlocal1
+     convert_b
+L93:
+     iftrue              L98
+
+     pushbyte            2
+     subtract
+     getlocal            6
+     iftrue              L102
+
+L98:
+     multiply
+     getlocal            6
+     iftrue              L103
+
+L101:
+     getlocal2
+L102:
+     add
+L103:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeInOut") flag FINAL dispid 5
+  method
+   refid "_-o:_-7d/class/easeInOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 6
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal            6
+
+     jump                L11
+
+     ; 0x26
+     ; 0x94
+     ; 0x04
+     ; 0xC4
+     ; 0xD2
+     ; 0x2A
+     ; 0xD0
+L11:
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal            6
+     dup
+     iftrue              L20
+
+     pop
+     getlocal0
+     convert_b
+L20:
+     iffalse             L96
+
+     getlocal1
+     getlocal            7
+     iftrue              L105
+
+     getlocal            4
+     pushdouble          0.5
+     getlocal            6
+     dup
+     iftrue              L32
+
+     pop
+     getlocal1
+     convert_b
+L32:
+     iffalse             L134
+
+     multiply
+     getlocal            6
+     dup
+     iftrue              L40
+
+     pop
+     getlocal1
+     convert_b
+L40:
+     iffalse             L43
+
+     divide
+     dup
+L43:
+     setlocal            5
+
+     getlocal            7
+     dup
+     iffalse             L50
+
+     pop
+     getlocal2
+     convert_b
+L50:
+     iftrue              L70
+
+     convert_d
+     getlocal            7
+     dup
+     iffalse             L58
+
+     pop
+     getlocal1
+     convert_b
+L58:
+     iftrue              L70
+
+     setlocal1
+
+     getlocal            5
+     jump                L70
+
+     ; 0xD6
+     ; 0x92
+     ; 0x05
+     ; 0x70
+     ; 0x1D
+     ; 0xD3
+     ; 0xC3
+     ; 0x02
+L70:
+     kill                5
+     pushbyte            1
+     ifnlt               L96
+
+     getlocal            6
+     iffalse             L96
+
+     getlocal3
+     pushdouble          0.5
+     multiply
+     getlocal1
+     getlocal            6
+     iffalse             L142
+
+     multiply
+     getlocal1
+     getlocal            6
+     dup
+     iftrue              L89
+
+     pop
+     getlocal1
+     convert_b
+L89:
+     iffalse             L128
+
+     multiply
+     getlocal            6
+     iffalse             L105
+
+     getlocal2
+     add
+     returnvalue
+
+L96:
+     getlocal3
+     getlocal            6
+     dup
+     iftrue              L103
+
+     pop
+     getlocal1
+     convert_b
+L103:
+     iffalse             L147
+
+     negate
+L105:
+     pushdouble          0.5
+     getlocal            6
+     iffalse             L135
+
+     multiply
+     getlocal1
+     getlocal            6
+     dup
+     iftrue              L126
+
+     pop
+     jump                L124
+
+     ; 0x92
+     ; 0x05
+     ; 0xB3
+     ; 0xA2
+     ; 0x62
+     ; 0x06
+     ; 0xC3
+     ; 0x05
+     ; 0xD7
+L124:
+     getlocal3
+     convert_b
+L126:
+     iffalse             L128
+
+     decrement
+L128:
+     dup
+     getlocal            7
+     iftrue              L138
+
+     convert_d
+     getlocal            7
+     iftrue              L138
+
+L134:
+     setlocal1
+
+L135:
+     getlocal1
+     getlocal            6
+     iffalse             L140
+
+L138:
+     pushbyte            2
+     subtract
+L140:
+     multiply
+     decrement
+L142:
+     multiply
+     getlocal            6
+     iffalse             L147
+
+     getlocal2
+     add
+L147:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

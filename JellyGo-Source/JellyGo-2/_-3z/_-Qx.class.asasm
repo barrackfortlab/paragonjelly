@@ -1,0 +1,6353 @@
+class
+ refid "_-3z:_-Qx"
+ instance QName(PackageNamespace("_-3z"), "_-Qx")
+  extends QName(PackageNamespace("_-3z"), "_-Ai")
+  implements Multiname("IEventDispatcher", [PackageNamespace("flash.events")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-C")
+  iinit
+   refid "_-3z:_-Qx/instance/init"
+   param QName(PackageNamespace(""), "Object")
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 6
+    localcount 4
+    initscopedepth 7
+    maxscopedepth 8
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L13
+
+     ; 0xD3
+     ; 0xC2
+     ; 0x02
+     ; 0x1C
+     ; 0xC3
+     ; 0x02
+     ; 0xC6
+     ; 0x08
+     ; 0x02
+L13:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iftrue              L28
+
+     getlocal0
+     getlocal1
+     constructsuper      1
+
+     getlocal3
+     dup
+     iffalse             L27
+
+     pop
+     getlocal1
+     convert_b
+L27:
+     iftrue              L87
+
+L28:
+     getlocal0
+     getlocal2
+     dup
+     iftrue              L35
+
+     pop
+     getlocal3
+     convert_b
+L35:
+     iffalse             L40
+
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("repeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     iffalse             L54
+
+L40:
+     findpropstrict      QName(PackageNamespace(""), "Number")
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("repeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     callproperty        QName(PackageNamespace(""), "Number"), 1
+     convert_i
+     getlocal2
+     dup
+     iftrue              L52
+
+     pop
+     getlocal2
+     convert_b
+L52:
+     iffalse             L55
+
+     jump                L55
+
+L54:
+     pushbyte            0
+L55:
+     initproperty        QName(ProtectedNamespace("_-C"), "_-9X")
+
+     getlocal3
+     iftrue              L113
+
+     getlocal0
+     getlocal3
+     iftrue              L65
+
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("repeatDelay", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     iffalse             L79
+
+L65:
+     findpropstrict      QName(PackageNamespace(""), "Number")
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("repeatDelay", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     callproperty        QName(PackageNamespace(""), "Number"), 1
+     convert_d
+     getlocal3
+     dup
+     iffalse             L77
+
+     pop
+     getlocal0
+     convert_b
+L77:
+     iftrue              L81
+
+     jump                L81
+
+L79:
+     pushbyte            0
+     convert_d
+L81:
+     initproperty        QName(ProtectedNamespace("_-C"), "_-Mm")
+
+     getlocal2
+     iffalse             L205
+
+     getlocal0
+     pushbyte            0
+     initproperty        QName(ProtectedNamespace("_-C"), "_-9z")
+
+L87:
+     getlocal0
+     findpropstrict      QName(PackageNamespace(""), "Boolean")
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("yoyo", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushtrue
+     equals
+     jump                L101
+
+     ; 0x93
+     ; 0xA2
+     ; 0x20
+     ; 0x96
+     ; 0xD1
+     ; 0xD2
+L101:
+     callproperty        QName(PackageNamespace(""), "Boolean"), 1
+     initproperty        QName(PackageNamespace(""), "yoyo")
+
+     getlocal2
+     dup
+     iftrue              L109
+
+     pop
+     getlocal1
+     convert_b
+L109:
+     iffalse             L198
+
+     getlocal0
+     pushtrue
+     initproperty        QName(PackageNamespace(""), "_-RA")
+
+L113:
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("onCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushnull
+     equals
+     not
+     getlocal2
+     iffalse             L154
+
+     dup
+     getlocal3
+     iftrue              L163
+
+     iftrue              L139
+
+     pop
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("onUpdateListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushnull
+     equals
+     not
+     getlocal3
+     dup
+     iffalse             L138
+
+     pop
+     getlocal0
+     convert_b
+L138:
+     iftrue              L204
+
+L139:
+     dup
+     getlocal2
+     dup
+     iftrue              L146
+
+     pop
+     getlocal1
+     convert_b
+L146:
+     iffalse             L163
+
+     iftrue              L155
+
+     pop
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("onStartListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushnull
+     equals
+L154:
+     not
+L155:
+     dup
+     getlocal2
+     dup
+     iftrue              L162
+
+     pop
+     getlocal1
+     convert_b
+L162:
+     iffalse             L189
+
+L163:
+     iftrue              L188
+
+     pop
+     getlocal3
+     iftrue              L205
+
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("onRepeatListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushnull
+     equals
+     getlocal2
+     dup
+     iftrue              L186
+
+     pop
+     jump                L184
+
+     ; 0x28
+     ; 0x76
+     ; 0xA1
+     ; 0x94
+     ; 0x02
+     ; 0xD6
+     ; 0xB1
+L184:
+     getlocal2
+     convert_b
+L186:
+     iffalse             L204
+
+     not
+L188:
+     dup
+L189:
+     iftrue              L204
+
+     getlocal3
+     dup
+     iffalse             L196
+
+     pop
+     getlocal0
+     convert_b
+L196:
+     iftrue              L204
+
+     pop
+L198:
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("onReverseCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     pushnull
+     equals
+     not
+L204:
+     iffalse             L207
+
+L205:
+     getlocal0
+     callpropvoid        QName(ProtectedNamespace("_-C"), "_-OY"), 0
+
+L207:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-C"), "_-9X") type QName(PackageNamespace(""), "int") end
+  trait slot QName(ProtectedNamespace("_-C"), "_-Mm") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("_-C"), "_-9z") type QName(PackageNamespace(""), "int") end
+  trait slot QName(ProtectedNamespace("_-C"), "_-5J") type QName(PackageNamespace("flash.events"), "EventDispatcher") end
+  trait slot QName(ProtectedNamespace("_-C"), "include") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(PackageNamespace(""), "yoyo") type QName(PackageNamespace(""), "Boolean") end
+  trait method QName(PackageNamespace(""), "_-36")
+   method
+    refid "_-3z:_-Qx/instance/_-36"
+    param QName(PackageNamespace(""), "Function")
+    param null
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace("_-3z"), "_-5A")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 13
+     localcount 7
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L11
+
+      ; 0xD1
+      ; 0x27
+      ; 0x30
+      ; 0xC2
+      ; 0x03
+      ; 0xD7
+      ; 0xD6
+L11:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-3z"), "_-5A")
+      getlocal1
+      pushbyte            0
+      pushstring          "onComplete"
+      jump                L27
+
+      ; 0x82
+      ; 0xD3
+      ; 0x1C
+      ; 0xC3
+      ; 0x03
+      ; 0x62
+      ; 0x05
+      ; 0xD6
+L27:
+      getlocal1
+      pushstring          "onCompleteParams"
+      getlocal3
+      pushstring          "overwrite"
+      pushbyte            0
+      pushstring          "immediateRender"
+      pushfalse
+      newobject           4
+      constructprop       QName(PackageNamespace("_-3z"), "_-5A"), 3
+      coerce              QName(PackageNamespace("_-3z"), "_-5A")
+      setlocal            4
+
+      getlocal            5
+      dup
+      iftrue              L44
+
+      pop
+      getlocal0
+      convert_b
+L44:
+      iffalse             L49
+
+      findpropstrict      QName(PackageNamespace(""), "insert")
+      getlocal            4
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "insert"), 2
+
+L49:
+      getlocal            4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-Dl")
+   method
+    refid "_-3z:_-Qx/instance/_-Dl"
+    param QName(PackageNamespace(""), "Function")
+    param null
+    returns QName(PackageNamespace(""), "Boolean")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 5
+     localcount 8
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            6
+
+      jump                L11
+
+      ; 0xAB
+      ; 0xA8
+      ; 0xA1
+      ; 0xC5
+      ; 0xA7
+      ; 0xC2
+      ; 0x06
+L11:
+      setlocal            7
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      pushfalse
+      setlocal            4
+
+      pushbyte            0
+      setlocal            5
+
+      getlocal            6
+      iffalse             L71
+
+      getlocal2
+      pushnull
+      ifne                L47
+
+      getlocal            6
+      iffalse             L58
+
+      findpropstrict      QName(PackageNamespace(""), "killTweensOf")
+      getlocal1
+      pushfalse
+      callproperty        QName(PackageNamespace(""), "killTweensOf"), 2
+      returnvalue
+
+      ; 0x62
+      ; 0x06
+      ; 0x2A
+      ; 0x11
+      ; 0x03
+      ; 0x00
+      ; 0x00
+      ; 0x29
+      ; 0xD1
+      ; 0x76
+      ; 0x12
+      ; 0x36
+      ; 0x00
+      ; 0x00
+L47:
+      getlocal2
+      typeof
+      pushstring          "string"
+      ifne                L88
+
+      getlocal            6
+      dup
+      iftrue              L57
+
+      pop
+      getlocal2
+      convert_b
+L57:
+      iffalse             L71
+
+L58:
+      getlocal2
+      getlex              QName(ProtectedNamespace("_-MF"), "_-Ak")
+      in
+      getlocal            7
+      iftrue              L72
+
+      iftrue              L73
+
+      getlocal            7
+      dup
+      iffalse             L70
+
+      pop
+      getlocal3
+      convert_b
+L70:
+      iftrue              L73
+
+L71:
+      pushfalse
+L72:
+      returnvalue
+
+L73:
+      getlex              QName(ProtectedNamespace("_-MF"), "_-Ak")
+      jump                L84
+
+      ; 0xB1
+      ; 0x08
+      ; 0x05
+      ; 0x2B
+      ; 0x62
+      ; 0x06
+      ; 0xC2
+      ; 0x05
+      ; 0xB3
+L84:
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      coerce_a
+      setlocal2
+
+L88:
+      findpropstrict      QName(PackageNamespace(""), "getTweensOf")
+      getlocal1
+      pushfalse
+      callproperty        QName(PackageNamespace(""), "getTweensOf"), 2
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal3
+
+      getlocal            6
+      iffalse             L100
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal            5
+
+L100:
+      jump                L130
+
+L101:
+      label
+      getlocal3
+      getlocal            5
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getproperty         Multiname("cachedStartTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlocal2
+      ifne                L130
+
+      getlocal            6
+      iffalse             L119
+
+      findpropstrict      QName(PackageNamespace(""), "remove")
+      getlocal3
+      getlocal            5
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace("_-6V"), "package")
+      astypelate
+      callpropvoid        QName(PackageNamespace(""), "remove"), 1
+
+      getlocal            6
+      iffalse             L166
+
+L119:
+      pushtrue
+      getlocal            7
+      dup
+      iffalse             L126
+
+      pop
+      getlocal0
+      convert_b
+L126:
+      iftrue              L167
+
+      setlocal            4
+
+      getlocal            6
+      iffalse             L166
+
+L130:
+      getlocal            5
+      getlocal            7
+      iftrue              L152
+
+      jump                L144
+
+      ; 0x2A
+      ; 0x62
+      ; 0x04
+      ; 0xD7
+      ; 0x92
+      ; 0x06
+      ; 0xC2
+      ; 0x06
+      ; 0x08
+      ; 0x06
+L144:
+      decrement_i
+      getlocal            7
+      dup
+      iffalse             L151
+
+      pop
+      getlocal1
+      convert_b
+L151:
+      iftrue              L164
+
+L152:
+      dup
+      getlocal            6
+      iffalse             L165
+
+      convert_i
+      getlocal            6
+      dup
+      iftrue              L162
+
+      pop
+      getlocal1
+      convert_b
+L162:
+      iffalse             L165
+
+      setlocal            5
+
+L164:
+      pushbyte            -1
+L165:
+      ifgt                L101
+
+L166:
+      getlocal            4
+L167:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-BO")
+   method
+    refid "_-3z:_-Qx/instance/_-BO"
+    param null
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace("_-3z"), "_-5A")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 10
+     localcount 10
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            8
+
+      jump                L11
+
+      ; 0x20
+      ; 0x2B
+      ; 0xA6
+      ; 0x73
+      ; 0xD2
+      ; 0xC3
+      ; 0x07
+L11:
+      setlocal            9
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal            4
+
+      pushnull
+      coerce              QName(PackageNamespace("_-3z"), "_-5A")
+      setlocal            5
+
+      pushstring          "ease"
+      getlex              QName(PrivateNamespace("*", "_-3z:_-Qx#0"), "easeNone")
+      pushstring          "overwrite"
+      pushbyte            2
+      pushstring          "useFrames"
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "useFrames")
+      pushstring          "immediateRender"
+      pushfalse
+      newobject           4
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal3
+
+      pushbyte            0
+      setlocal            6
+
+      getlocal2
+      coerce_a
+      setlocal            7
+
+      jump                L57
+
+L38:
+      label
+      getlocal            7
+      getlocal            6
+      nextname
+      coerce_s
+      setlocal            4
+
+      getlocal            8
+      dup
+      iftrue              L50
+
+      pop
+      getlocal1
+      convert_b
+L50:
+      iffalse             L57
+
+      getlocal3
+      getlocal            4
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+L57:
+      hasnext2            7, 6
+      iftrue              L38
+
+      kill                7
+      kill                6
+      jump                L69
+
+      ; 0xA7
+      ; 0xA5
+      ; 0xD1
+      ; 0xA7
+      ; 0x57
+      ; 0x62
+      ; 0x06
+L69:
+      getlocal            8
+      iffalse             L94
+
+      getlocal3
+      getlex              QName(PrivateNamespace("*", "_-3z:_-Qx#0"), "_-K1")
+      setproperty         Multiname("onInit", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+      getlocal            8
+      iffalse             L89
+
+      getlocal3
+      pushnull
+      getlocal0
+      getlex              QName(PackageNamespace(""), "NaN")
+      newarray            3
+      setproperty         Multiname("onInitParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+      getlocal            9
+      dup
+      iffalse             L88
+
+      pop
+      getlocal1
+      convert_b
+L88:
+      iftrue              L94
+
+L89:
+      getlocal3
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-5n")
+      getlocal1
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-5n"), 1
+      setproperty         Multiname("currentTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+L94:
+      findpropstrict      QName(PackageNamespace("_-3z"), "_-5A")
+      getlocal0
+      getlocal            8
+      iffalse             L132
+
+      getlex              QName(PackageNamespace(""), "Math")
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal3
+      getproperty         Multiname("currentTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      subtract
+      callproperty        QName(PackageNamespace(""), "abs"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      divide
+      getlocal            9
+      iftrue              L136
+
+      jump                L124
+
+      ; 0x92
+      ; 0x03
+      ; 0xC2
+      ; 0x08
+      ; 0x62
+      ; 0x06
+      ; 0x62
+      ; 0x05
+      ; 0xC3
+      ; 0x06
+      ; 0x96
+L124:
+      convert_d
+      getlocal            8
+      iffalse             L131
+
+      dup
+      iftrue              L136
+
+      getlocal            8
+      iffalse             L136
+
+L131:
+      pop
+L132:
+      pushdouble          0.001
+      getlocal            9
+      iftrue              L136
+
+      convert_d
+L136:
+      getlocal3
+      constructprop       QName(PackageNamespace("_-3z"), "_-5A"), 3
+      coerce              QName(PackageNamespace("_-3z"), "_-5A")
+      dup
+      setlocal            5
+
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onInitParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushbyte            0
+      getlocal            5
+      setproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+      getlocal            5
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-Qq")
+   method
+    refid "_-3z:_-Qx/instance/_-Qq"
+    param null
+    param null
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace("_-3z"), "_-5A")
+    flag HAS_OPTIONAL
+    optional Null()
+    body
+     maxstack 7
+     localcount 7
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L14
+
+      ; 0xC3
+      ; 0x05
+      ; 0xC3
+      ; 0x05
+      ; 0xAA
+      ; 0xC3
+      ; 0x03
+      ; 0xC2
+      ; 0x05
+      ; 0xC0
+L14:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal2
+      getlocal3
+      callproperty        QName(PackageNamespace(""), "_-BO"), 2
+      coerce              QName(PackageNamespace("_-3z"), "_-5A")
+      dup
+      setlocal            4
+
+      getproperty         QName(PackageNamespace(""), "vars")
+      jump                L37
+
+      ; 0x63
+      ; 0x05
+      ; 0x08
+      ; 0x02
+      ; 0xC2
+      ; 0x03
+      ; 0x94
+      ; 0x04
+      ; 0x08
+      ; 0x05
+      ; 0x29
+L37:
+      getproperty         Multiname("onInitParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushbyte            2
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-5n")
+      getlocal1
+      jump                L51
+
+      ; 0xA6
+      ; 0x30
+      ; 0xC3
+      ; 0x03
+      ; 0xD7
+      ; 0xC2
+      ; 0x04
+      ; 0x62
+      ; 0x05
+L51:
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-5n"), 1
+      setproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+      getlocal            6
+      iftrue              L73
+
+      getlocal            4
+      getlex              QName(PackageNamespace(""), "Math")
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("currentTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onInitParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      subtract
+      callproperty        QName(PackageNamespace(""), "abs"), 1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      divide
+      setproperty         QName(PackageNamespace(""), "duration")
+
+L73:
+      getlocal            4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "renderTime") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/renderTime"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional False()
+    body
+     maxstack 6
+     localcount 25
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            23
+
+      jump                L13
+
+      ; 0xC2
+      ; 0x12
+      ; 0x2A
+      ; 0x1F
+      ; 0xD6
+      ; 0x62
+      ; 0x11
+      ; 0x08
+      ; 0x14
+L13:
+      setlocal            24
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            9
+
+      pushfalse
+      setlocal            10
+
+      pushfalse
+      setlocal            11
+
+      pushfalse
+      setlocal            12
+
+      pushnull
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            13
+
+      pushnan
+      setlocal            14
+
+      pushnan
+      setlocal            16
+
+      pushbyte            0
+      setlocal            17
+
+      pushfalse
+      setlocal            18
+
+      pushfalse
+      setlocal            19
+
+      pushfalse
+      setlocal            20
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "gc")
+      iffalse             L48
+
+      getlocal0
+      pushtrue
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "setEnabled"), 2
+
+      jump                L77
+
+L48:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "active")
+      not
+      getlocal            24
+      dup
+      iffalse             L57
+
+      pop
+      getlocal2
+      convert_b
+L57:
+      iftrue              L66
+
+      dup
+      iffalse             L66
+
+      getlocal            23
+      iffalse             L66
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      not
+L66:
+      iffalse             L77
+
+      getlocal0
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "active")
+
+      getlocal            23
+      dup
+      iftrue              L76
+
+      pop
+      getlocal1
+      convert_b
+L76:
+      iffalse             L80
+
+L77:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-RA")
+      iffalse             L88
+
+L80:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      getlocal            23
+      iffalse             L87
+
+      convert_d
+      getlocal            23
+      iffalse             L94
+
+L87:
+      jump                L93
+
+L88:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-S0")
+      convert_d
+      getlocal            23
+      iffalse             L94
+
+L93:
+      convert_d
+L94:
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      convert_d
+      setlocal            5
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      convert_d
+      setlocal            6
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      convert_d
+      setlocal            7
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      convert_d
+      setlocal            8
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      convert_b
+      setlocal            15
+
+      getlocal1
+      getlocal            23
+      iffalse             L988
+
+      getlocal            4
+      getlocal            23
+      dup
+      iftrue              L125
+
+      pop
+      getlocal2
+      convert_b
+L125:
+      iffalse             L136
+
+      ifnge               L366
+
+      getlocal            6
+      getlocal            23
+      dup
+      iftrue              L134
+
+      pop
+      getlocal3
+      convert_b
+L134:
+      iffalse             L956
+
+      getlocal            4
+L136:
+      equals
+      getlocal            24
+      iftrue              L144
+
+      not
+      dup
+      iftrue              L149
+
+      getlocal            23
+      iffalse             L460
+
+L144:
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      pushbyte            0
+      equals
+L149:
+      dup
+      getlocal            23
+      iffalse             L348
+
+      iffalse             L179
+
+      getlocal            24
+      dup
+      iffalse             L159
+
+      pop
+      getlocal2
+      convert_b
+L159:
+      iftrue              L827
+
+      pop
+      getlocal            24
+      dup
+      iffalse             L167
+
+      pop
+      getlocal2
+      convert_b
+L167:
+      iftrue              L1086
+
+      getlex              QName(ProtectedNamespace("_-8n"), "_-5O")
+      getlocal1
+      equals
+      not
+      getlocal            24
+      dup
+      iffalse             L178
+
+      pop
+      getlocal2
+      convert_b
+L178:
+      iftrue              L672
+
+L179:
+      iffalse             L365
+
+      getlocal0
+      getlocal            4
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-2F")
+      not
+      getlocal            23
+      dup
+      iftrue              L192
+
+      pop
+      getlocal2
+      convert_b
+L192:
+      iffalse             L701
+
+      dup
+      getlocal            23
+      dup
+      iftrue              L200
+
+      pop
+      getlocal2
+      convert_b
+L200:
+      iffalse             L308
+
+      iffalse             L220
+
+      getlocal            24
+      dup
+      iffalse             L208
+
+      pop
+      getlocal1
+      convert_b
+L208:
+      iftrue              L820
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      getlocal            24
+      dup
+      iffalse             L218
+
+      pop
+      getlocal2
+      convert_b
+L218:
+      iftrue              L915
+
+      convert_b
+L220:
+      dup
+      getlocal            24
+      iftrue              L733
+
+      iffalse             L248
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      getlocal            23
+      dup
+      iftrue              L233
+
+      pop
+      getlocal1
+      convert_b
+L233:
+      iffalse             L556
+
+      pushbyte            2
+      getlocal            23
+      dup
+      iftrue              L241
+
+      pop
+      getlocal1
+      convert_b
+L241:
+      iffalse             L749
+
+      modulo
+      pushbyte            0
+      equals
+      getlocal            23
+      iffalse             L415
+
+      not
+L248:
+      iffalse             L257
+
+      getlocal0
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-3V")
+      pushbyte            0
+      getlocal2
+      callpropvoid        QName(ProtectedNamespace("_-MF"), "_-3V"), 2
+
+      jump                L270
+
+L257:
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            23
+      iffalse             L798
+
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-HV")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      getlocal2
+      callpropvoid        QName(ProtectedNamespace("_-MF"), "_-HV"), 2
+
+      getlocal            23
+      iffalse             L989
+
+L270:
+      getlocal0
+      callproperty        QName(PackageNamespace(""), "_-7R"), 0
+      not
+      getlocal            23
+      dup
+      iftrue              L279
+
+      pop
+      getlocal3
+      convert_b
+L279:
+      iffalse             L859
+
+      dup
+      iffalse             L290
+
+      getlocal            24
+      iftrue              L881
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-2F")
+      not
+      getlocal            24
+      iftrue              L421
+
+L290:
+      convert_b
+      setlocal            10
+
+      pushtrue
+      setlocal            11
+
+      getlocal            23
+      iffalse             L583
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      pushbyte            0
+      equals
+      getlocal            23
+      dup
+      iftrue              L306
+
+      pop
+      getlocal3
+      convert_b
+L306:
+      iffalse             L460
+
+      dup
+L308:
+      iffalse             L316
+
+      getlocal            23
+      iffalse             L320
+
+      pop
+      getlocal            10
+      getlocal            23
+      iffalse             L736
+
+      convert_b
+L316:
+      dup
+      getlocal            23
+      iffalse             L445
+
+      iffalse             L360
+
+L320:
+      pop
+      getlocal            23
+      dup
+      iftrue              L327
+
+      pop
+      getlocal3
+      convert_b
+L327:
+      iffalse             L789
+
+      getlocal1
+      getlocal            24
+      iftrue              L693
+
+      pushbyte            0
+      equals
+      getlocal            24
+      dup
+      iffalse             L339
+
+      pop
+      getlocal0
+      convert_b
+L339:
+      iftrue              L837
+
+      dup
+      getlocal            23
+      dup
+      iftrue              L347
+
+      pop
+      getlocal3
+      convert_b
+L347:
+      iffalse             L603
+
+L348:
+      iftrue              L360
+
+      pop
+      getlex              QName(ProtectedNamespace("_-8n"), "_-5O")
+      pushbyte            0
+      lessthan
+      getlocal            23
+      dup
+      iftrue              L359
+
+      pop
+      getlocal1
+      convert_b
+L359:
+      iffalse             L684
+
+L360:
+      iffalse             L365
+
+      pushtrue
+      setlocal3
+
+      getlocal            23
+      iffalse             L828
+
+L365:
+      jump                L544
+
+L366:
+      getlocal1
+      pushbyte            0
+      ifnle               L528
+
+      getlocal            23
+      dup
+      iftrue              L375
+
+      pop
+      getlocal2
+      convert_b
+L375:
+      iffalse             L798
+
+      getlocal1
+      pushbyte            0
+      ifnlt               L432
+
+      getlocal            24
+      dup
+      iffalse             L385
+
+      pop
+      getlocal3
+      convert_b
+L385:
+      iftrue              L914
+
+      getlocal0
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "active")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      pushbyte            0
+      equals
+      getlocal            24
+      dup
+      iffalse             L399
+
+      pop
+      getlocal2
+      convert_b
+L399:
+      iftrue              L421
+
+      dup
+      getlocal            24
+      dup
+      iffalse             L407
+
+      pop
+      getlocal2
+      convert_b
+L407:
+      iftrue              L810
+
+      iffalse             L415
+
+      getlocal            24
+      iftrue              L837
+
+      pop
+      getlex              QName(ProtectedNamespace("_-8n"), "_-5O")
+      pushbyte            0
+      greaterthan
+L415:
+      iffalse             L431
+
+      getlocal            23
+      iffalse             L720
+
+      pushtrue
+      getlocal            24
+      iftrue              L1059
+
+L421:
+      setlocal3
+
+      pushtrue
+      setlocal            10
+
+      getlocal            24
+      dup
+      iffalse             L430
+
+      pop
+      getlocal2
+      convert_b
+L430:
+      iftrue              L853
+
+L431:
+      jump                L457
+
+L432:
+      getlocal1
+      pushbyte            0
+      getlocal            24
+      iftrue              L459
+
+      equals
+      dup
+      getlocal            23
+      dup
+      iftrue              L444
+
+      pop
+      getlocal2
+      convert_b
+L444:
+      iffalse             L733
+
+L445:
+      iffalse             L454
+
+      pop
+      getlocal            23
+      iffalse             L944
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-Rr")
+      not
+      getlocal            23
+      iffalse             L827
+
+L454:
+      iffalse             L457
+
+      pushtrue
+      setlocal3
+
+L457:
+      getlocal            6
+      pushbyte            0
+L459:
+      equals
+L460:
+      not
+      dup
+      getlocal            24
+      dup
+      iffalse             L468
+
+      pop
+      getlocal3
+      convert_b
+L468:
+      iftrue              L733
+
+      iffalse             L489
+
+      pop
+      getlex              QName(ProtectedNamespace("_-8n"), "_-5O")
+      getlocal1
+      equals
+      getlocal            23
+      dup
+      iftrue              L480
+
+      pop
+      getlocal0
+      convert_b
+L480:
+      iffalse             L909
+
+      not
+      getlocal            23
+      dup
+      iftrue              L488
+
+      pop
+      getlocal2
+      convert_b
+L488:
+      iffalse             L672
+
+L489:
+      iffalse             L527
+
+      getlocal0
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal0
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            24
+      iftrue              L901
+
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-3V")
+      pushbyte            0
+      getlocal2
+      callpropvoid        QName(ProtectedNamespace("_-MF"), "_-3V"), 2
+
+      getlocal            24
+      iftrue              L775
+
+      pushtrue
+      getlocal            23
+      iffalse             L927
+
+      setlocal            11
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-2F")
+      iffalse             L527
+
+      getlocal            24
+      dup
+      iffalse             L517
+
+      pop
+      getlocal2
+      convert_b
+L517:
+      iftrue              L663
+
+      pushtrue
+      getlocal            24
+      dup
+      iffalse             L525
+
+      pop
+      getlocal2
+      convert_b
+L525:
+      iftrue              L827
+
+      setlocal            10
+
+L527:
+      jump                L544
+
+L528:
+      getlocal0
+      getlocal0
+      getlocal1
+      dup
+      setlocal            21
+
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            21
+      kill                21
+      setproperty         QName(PackageNamespace(""), "cachedTotalTime")
+
+      getlocal            23
+      dup
+      iftrue              L543
+
+      pop
+      getlocal0
+      convert_b
+L543:
+      iffalse             L625
+
+L544:
+      findproperty        QName(ProtectedNamespace("_-8n"), "_-5O")
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-8n"), "_-5O")
+
+      getlocal            23
+      dup
+      iftrue              L553
+
+      pop
+      getlocal1
+      convert_b
+L553:
+      iffalse             L828
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+L556:
+      pushbyte            0
+      getlocal            24
+      dup
+      iffalse             L563
+
+      pop
+      getlocal2
+      convert_b
+L563:
+      iftrue              L692
+
+      ifeq                L991
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-Mm")
+      add
+      convert_d
+      setlocal            16
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      convert_i
+      setlocal            17
+
+      getlocal            24
+      dup
+      iffalse             L582
+
+      pop
+      getlocal2
+      convert_b
+L582:
+      iftrue              L775
+
+L583:
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal            16
+      divide
+      pushbyte            0
+      rshift
+      dup
+      setlocal            21
+
+      initproperty        QName(ProtectedNamespace("_-C"), "_-9z")
+
+      getlocal            21
+      kill                21
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal            16
+      divide
+      equals
+      dup
+      getlocal            24
+      iftrue              L810
+
+L603:
+      iffalse             L624
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      pushbyte            0
+      getlocal            23
+      dup
+      iftrue              L614
+
+      pop
+      getlocal2
+      convert_b
+L614:
+      iffalse             L749
+
+      equals
+      getlocal            24
+      dup
+      iffalse             L622
+
+      pop
+      getlocal3
+      convert_b
+L622:
+      iftrue              L820
+
+      not
+L624:
+      iffalse             L645
+
+L625:
+      getlocal0
+      dup
+      setlocal            21
+
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      getlocal            23
+      dup
+      iftrue              L635
+
+      pop
+      getlocal2
+      convert_b
+L635:
+      iffalse             L637
+
+      decrement_i
+L637:
+      setlocal            22
+
+      getlocal            23
+      iffalse             L643
+
+      getlocal            21
+      getlocal            22
+      setproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+
+L643:
+      kill                22
+      kill                21
+L645:
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal            17
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      equals
+      not
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      convert_b
+      setlocal            12
+
+      getlocal            10
+      getlocal            23
+      dup
+      iftrue              L661
+
+      pop
+      getlocal2
+      convert_b
+L661:
+      iffalse             L900
+
+      iffalse             L708
+
+L663:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      getlocal            23
+      dup
+      iftrue              L671
+
+      pop
+      getlocal1
+      convert_b
+L671:
+      iffalse             L936
+
+L672:
+      convert_b
+      getlocal            24
+      dup
+      iffalse             L679
+
+      pop
+      getlocal0
+      convert_b
+L679:
+      iftrue              L1070
+
+      dup
+      iffalse             L701
+
+      getlocal            24
+      iftrue              L1044
+
+L684:
+      pop
+      getlocal            24
+      iftrue              L989
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      pushbyte            2
+      getlocal            23
+      iffalse             L913
+
+L692:
+      modulo
+L693:
+      convert_b
+      getlocal            24
+      dup
+      iffalse             L700
+
+      pop
+      getlocal2
+      convert_b
+L700:
+      iftrue              L835
+
+L701:
+      iffalse             L707
+
+      getlocal0
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal            23
+      iffalse             L853
+
+L707:
+      jump                L798
+
+L708:
+      getlocal1
+      pushbyte            0
+      getlocal            24
+      iftrue              L1034
+
+      ifngt               L793
+
+      getlocal            23
+      dup
+      iftrue              L719
+
+      pop
+      getlocal1
+      convert_b
+L719:
+      iffalse             L1045
+
+L720:
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      getlocal            16
+      multiply
+      subtract
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      convert_b
+      dup
+L733:
+      iffalse             L760
+
+      getlocal            24
+      iftrue              L927
+
+L736:
+      pop
+      getlocal            23
+      dup
+      iftrue              L743
+
+      pop
+      getlocal0
+      convert_b
+L743:
+      iffalse             L901
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      pushbyte            2
+      getlocal            24
+      iftrue              L913
+
+L749:
+      modulo
+      getlocal            24
+      iftrue              L956
+
+      convert_b
+      getlocal            23
+      dup
+      iftrue              L759
+
+      pop
+      getlocal1
+      convert_b
+L759:
+      iffalse             L859
+
+L760:
+      iffalse             L776
+
+      getlocal            23
+      dup
+      iftrue              L767
+
+      pop
+      getlocal3
+      convert_b
+L767:
+      iffalse             L785
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      subtract
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+L775:
+      jump                L785
+
+L776:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      ifnge               L785
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+L785:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      pushbyte            0
+      ifnlt               L792
+
+L789:
+      getlocal0
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "cachedTime")
+
+L792:
+      jump                L798
+
+L793:
+      getlocal0
+      pushbyte            0
+      initproperty        QName(ProtectedNamespace("_-C"), "_-9z")
+
+      getlocal            23
+      iffalse             L1032
+
+L798:
+      getlocal            12
+      getlocal            23
+      dup
+      iftrue              L805
+
+      pop
+      getlocal0
+      convert_b
+L805:
+      iffalse             L915
+
+      convert_b
+      dup
+      getlocal            24
+      iftrue              L826
+
+L810:
+      iffalse             L823
+
+      getlocal            24
+      dup
+      iffalse             L817
+
+      pop
+      getlocal2
+      convert_b
+L817:
+      iftrue              L1035
+
+      pop
+      getlocal            10
+L820:
+      not
+      getlocal            24
+      iftrue              L881
+
+L823:
+      dup
+      getlocal            24
+      iftrue              L1060
+
+L826:
+      iffalse             L859
+
+L827:
+      pop
+L828:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal            6
+      equals
+      not
+      getlocal            23
+      iffalse             L1002
+
+L835:
+      dup
+      iftrue              L859
+
+L837:
+      pop
+      getlocal            23
+      dup
+      iftrue              L852
+
+      jump                L849
+
+      ; 0xD7
+      ; 0xA2
+      ; 0x64
+      ; 0x92
+      ; 0x0A
+      ; 0xD7
+      ; 0x26
+L849:
+      pop
+      getlocal3
+      convert_b
+L852:
+      iffalse             L1078
+
+L853:
+      getlocal3
+      getlocal            24
+      iftrue              L1035
+
+      convert_b
+      getlocal            24
+      iftrue              L1012
+
+L859:
+      iffalse             L991
+
+      getlocal            24
+      iftrue              L989
+
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      not
+      coerce_a
+      dup
+      iftrue              L877
+
+      pop
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      pushbyte            2
+      modulo
+      pushbyte            0
+      equals
+      coerce_a
+L877:
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      convert_b
+      getlocal            24
+      iftrue              L1097
+
+L881:
+      setlocal            18
+
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      not
+      coerce_a
+      dup
+      iftrue              L896
+
+      pop
+      getlocal            17
+      pushbyte            2
+      modulo
+      pushbyte            0
+      equals
+      coerce_a
+L896:
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      convert_b
+      getlocal            23
+      iffalse             L927
+
+L900:
+      setlocal            19
+
+L901:
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal            18
+      getlocal            19
+      equals
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      convert_b
+      getlocal            23
+      iffalse             L915
+
+L909:
+      setlocal            20
+
+      getlocal            17
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+L913:
+      ifngt               L926
+
+L914:
+      getlocal            19
+L915:
+      not
+      getlocal            24
+      dup
+      iffalse             L922
+
+      pop
+      getlocal3
+      convert_b
+L922:
+      iftrue              L1051
+
+      setlocal            19
+
+      getlocal            24
+      iftrue              L1027
+
+L926:
+      getlocal            19
+L927:
+      iffalse             L958
+
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-HV")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      getlocal2
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-HV"), 2
+      convert_d
+      setlocal            5
+
+      getlocal            20
+L936:
+      iffalse             L957
+
+      getlocal            23
+      dup
+      iftrue              L943
+
+      pop
+      getlocal3
+      convert_b
+L943:
+      iffalse             L1074
+
+L944:
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-3V")
+      pushbyte            0
+      pushtrue
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-3V"), 2
+      convert_d
+      getlocal            24
+      dup
+      iffalse             L955
+
+      pop
+      getlocal1
+      convert_b
+L955:
+      iftrue              L1033
+
+L956:
+      setlocal            5
+
+L957:
+      jump                L989
+
+L958:
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-3V")
+      pushbyte            0
+      getlocal2
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-3V"), 2
+      convert_d
+      getlocal            24
+      dup
+      iffalse             L969
+
+      pop
+      getlocal3
+      convert_b
+L969:
+      iftrue              L988
+
+      setlocal            5
+
+      getlocal            24
+      dup
+      iffalse             L977
+
+      pop
+      getlocal3
+      convert_b
+L977:
+      iftrue              L1078
+
+      getlocal            20
+      getlocal            23
+      iffalse             L1059
+
+      iffalse             L989
+
+      findpropstrict      QName(ProtectedNamespace("_-MF"), "_-HV")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      pushtrue
+      callproperty        QName(ProtectedNamespace("_-MF"), "_-HV"), 2
+      convert_d
+L988:
+      setlocal            5
+
+L989:
+      pushfalse
+      setlocal            11
+
+L991:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            5
+      equals
+      getlocal            23
+      dup
+      iftrue              L1001
+
+      pop
+      getlocal0
+      convert_b
+L1001:
+      iffalse             L1097
+
+L1002:
+      dup
+      iffalse             L1013
+
+      getlocal            24
+      iftrue              L1035
+
+      pop
+      getlocal            24
+      iftrue              L1022
+
+      getlocal3
+      getlocal            24
+      iftrue              L1059
+
+L1012:
+      not
+L1013:
+      iffalse             L1022
+
+      getlocal            24
+      dup
+      iffalse             L1020
+
+      pop
+      getlocal2
+      convert_b
+L1020:
+      iftrue              L1100
+
+      returnvoid
+
+L1022:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-Rr")
+      iftrue              L1032
+
+      getlocal            23
+      iffalse             L1105
+
+L1027:
+      getlocal0
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "_-Rr")
+
+      getlocal            23
+      iffalse             L1100
+
+L1032:
+      getlocal            6
+L1033:
+      pushbyte            0
+L1034:
+      equals
+L1035:
+      dup
+      getlocal            23
+      dup
+      iftrue              L1042
+
+      pop
+      getlocal1
+      convert_b
+L1042:
+      iffalse             L1060
+
+      iffalse             L1059
+
+L1044:
+      pop
+L1045:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      pushbyte            0
+      equals
+      getlocal            23
+      iffalse             L1070
+
+L1051:
+      not
+      getlocal            24
+      dup
+      iffalse             L1058
+
+      pop
+      getlocal3
+      convert_b
+L1058:
+      iftrue              L1097
+
+L1059:
+      dup
+L1060:
+      iffalse             L1073
+
+      pop
+      getlocal            24
+      dup
+      iffalse             L1068
+
+      pop
+      getlocal3
+      convert_b
+L1068:
+      iftrue              L1105
+
+      getlocal2
+L1070:
+      not
+      getlocal            23
+      iffalse             L1097
+
+L1073:
+      iffalse             L1096
+
+L1074:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStart", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      iffalse             L1086
+
+L1078:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStart", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStartParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callpropvoid        Multiname("apply", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")]), 2
+
+L1086:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      iffalse             L1096
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-G8")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L1096:
+      getlocal            11
+L1097:
+      iffalse             L1101
+
+      getlocal            24
+      iftrue              L1105
+
+L1100:
+      jump                L1491
+
+L1101:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            5
+      ifngt               L1284
+
+L1105:
+      getlex              QName(ProtectedNamespace("_-Pa"), "_-N4")
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            9
+
+      jump                L1281
+
+L1109:
+      label
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-CI")
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            13
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      convert_b
+      dup
+      getlocal            24
+      dup
+      iffalse             L1124
+
+      pop
+      getlocal2
+      convert_b
+L1124:
+      iftrue              L1160
+
+      iffalse             L1136
+
+      pop
+      getlocal            15
+      not
+      getlocal            23
+      dup
+      iftrue              L1135
+
+      pop
+      getlocal0
+      convert_b
+L1135:
+      iffalse             L1178
+
+L1136:
+      iffalse             L1142
+
+      jump                L1283
+
+      ; 0x10
+      ; 0x1D
+      ; 0x01
+      ; 0x00
+L1142:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "active")
+      getlocal            24
+      dup
+      iffalse             L1150
+
+      pop
+      getlocal1
+      convert_b
+L1150:
+      iftrue              L1178
+
+      convert_b
+      dup
+      getlocal            23
+      dup
+      iftrue              L1159
+
+      pop
+      getlocal2
+      convert_b
+L1159:
+      iffalse             L1192
+
+L1160:
+      iftrue              L1197
+
+      getlocal            23
+      iffalse             L1197
+
+      pop
+      getlocal            23
+      iffalse             L1224
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      not
+      dup
+      getlocal            24
+      dup
+      iffalse             L1176
+
+      pop
+      getlocal0
+      convert_b
+L1176:
+      iftrue              L1192
+
+      iffalse             L1191
+
+L1178:
+      pop
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      getlocal            24
+      dup
+      iffalse             L1187
+
+      pop
+      getlocal2
+      convert_b
+L1187:
+      iftrue              L1254
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      lessequals
+L1191:
+      dup
+L1192:
+      iffalse             L1197
+
+      pop
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "gc")
+      not
+L1197:
+      iffalse             L1278
+
+      getlocal            24
+      iftrue              L1224
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-2F")
+      iftrue              L1225
+
+      getlocal            23
+      dup
+      iftrue              L1209
+
+      pop
+      getlocal2
+      convert_b
+L1209:
+      iffalse             L1278
+
+      getlocal            9
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            24
+      iftrue              L1221
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+L1221:
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+L1224:
+      jump                L1278
+
+L1225:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-RA")
+      iffalse             L1241
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      getlocal            24
+      iftrue              L1253
+
+      convert_d
+      getlocal            23
+      dup
+      iftrue              L1239
+
+      pop
+      getlocal1
+      convert_b
+L1239:
+      iffalse             L1253
+
+      jump                L1253
+
+L1241:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-S0")
+      getlocal            24
+      dup
+      iffalse             L1249
+
+      pop
+      getlocal1
+      convert_b
+L1249:
+      iftrue              L1253
+
+      convert_d
+      getlocal            24
+      iftrue              L1254
+
+L1253:
+      convert_d
+L1254:
+      setlocal            14
+
+      getlocal            9
+      getlocal            14
+      getlocal            23
+      iffalse             L1275
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            24
+      dup
+      iffalse             L1270
+
+      pop
+      getlocal0
+      convert_b
+L1270:
+      iftrue              L1274
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+L1274:
+      subtract
+L1275:
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+L1278:
+      getlocal            13
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            9
+
+L1281:
+      getlocal            9
+      iftrue              L1109
+
+L1283:
+      jump                L1491
+
+L1284:
+      getlex              QName(ProtectedNamespace("_-Pa"), "_-8Y")
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            9
+
+      getlocal            23
+      dup
+      iftrue              L1293
+
+      pop
+      getlocal2
+      convert_b
+L1293:
+      iffalse             L1491
+
+      jump                L1489
+
+L1295:
+      label
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-43")
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            13
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      convert_b
+      dup
+      getlocal            23
+      dup
+      iftrue              L1310
+
+      pop
+      getlocal1
+      convert_b
+L1310:
+      iffalse             L1346
+
+      iffalse             L1324
+
+      pop
+      getlocal            15
+      getlocal            23
+      dup
+      iftrue              L1320
+
+      pop
+      getlocal1
+      convert_b
+L1320:
+      iffalse             L1377
+
+      not
+      getlocal            24
+      iftrue              L1332
+
+L1324:
+      iffalse             L1330
+
+      jump                L1491
+
+      ; 0x10
+      ; 0x46
+      ; 0x01
+      ; 0x00
+L1330:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "active")
+L1332:
+      convert_b
+      dup
+      getlocal            24
+      iftrue              L1369
+
+      iftrue              L1395
+
+      pop
+      getlocal            24
+      iftrue              L1486
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      not
+      dup
+      getlocal            24
+      iftrue              L1369
+
+L1346:
+      iffalse             L1368
+
+      pop
+      getlocal            24
+      dup
+      iffalse             L1354
+
+      pop
+      getlocal1
+      convert_b
+L1354:
+      iftrue              L1403
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      getlocal            24
+      iftrue              L1446
+
+      getlocal            5
+      lessequals
+      getlocal            24
+      dup
+      iffalse             L1367
+
+      pop
+      getlocal0
+      convert_b
+L1367:
+      iftrue              L1428
+
+L1368:
+      dup
+L1369:
+      iffalse             L1395
+
+      getlocal            24
+      dup
+      iffalse             L1376
+
+      pop
+      getlocal3
+      convert_b
+L1376:
+      iftrue              L1428
+
+L1377:
+      pop
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "gc")
+      getlocal            24
+      dup
+      iffalse             L1386
+
+      pop
+      getlocal1
+      convert_b
+L1386:
+      iftrue              L1428
+
+      not
+      getlocal            23
+      dup
+      iftrue              L1394
+
+      pop
+      getlocal2
+      convert_b
+L1394:
+      iffalse             L1405
+
+L1395:
+      iffalse             L1486
+
+      getlocal            24
+      dup
+      iffalse             L1402
+
+      pop
+      getlocal1
+      convert_b
+L1402:
+      iftrue              L1463
+
+L1403:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-2F")
+L1405:
+      iftrue              L1426
+
+      getlocal            9
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            24
+      dup
+      iffalse             L1418
+
+      pop
+      getlocal1
+      convert_b
+L1418:
+      iftrue              L1422
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+L1422:
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+      jump                L1486
+
+L1426:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-RA")
+L1428:
+      iffalse             L1442
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      getlocal            23
+      dup
+      iftrue              L1437
+
+      pop
+      getlocal0
+      convert_b
+L1437:
+      iffalse             L1446
+
+      convert_d
+      getlocal            24
+      iftrue              L1454
+
+      jump                L1454
+
+L1442:
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "_-S0")
+      getlocal            23
+      iffalse             L1454
+
+L1446:
+      convert_d
+      getlocal            23
+      dup
+      iftrue              L1453
+
+      pop
+      getlocal3
+      convert_b
+L1453:
+      iffalse             L1455
+
+L1454:
+      convert_d
+L1455:
+      setlocal            14
+
+      getlocal            24
+      dup
+      iffalse             L1462
+
+      pop
+      getlocal2
+      convert_b
+L1462:
+      iftrue              L1486
+
+L1463:
+      getlocal            9
+      getlocal            14
+      getlocal            23
+      dup
+      iftrue              L1471
+
+      pop
+      getlocal3
+      convert_b
+L1471:
+      iffalse             L1483
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      subtract
+      getlocal            24
+      iftrue              L1482
+
+      getlocal            9
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      multiply
+L1482:
+      subtract
+L1483:
+      getlocal2
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "renderTime"), 3
+
+L1486:
+      getlocal            13
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            9
+
+L1489:
+      getlocal            9
+      iftrue              L1295
+
+L1491:
+      getlex              QName(ProtectedNamespace("_-8n"), "_-KR")
+      convert_b
+      dup
+      iffalse             L1512
+
+      getlocal            23
+      dup
+      iftrue              L1501
+
+      pop
+      getlocal3
+      convert_b
+L1501:
+      iffalse             L1611
+
+      pop
+      getlocal2
+      not
+      getlocal            24
+      dup
+      iffalse             L1511
+
+      pop
+      getlocal3
+      convert_b
+L1511:
+      iftrue              L1653
+
+L1512:
+      iffalse             L1523
+
+      getlocal            24
+      iftrue              L1569
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdate", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdateParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callpropvoid        Multiname("apply", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")]), 2
+
+L1523:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "include")
+      convert_b
+      getlocal            23
+      iffalse             L1641
+
+      dup
+      iffalse             L1542
+
+      pop
+      getlocal            23
+      dup
+      iftrue              L1537
+
+      pop
+      getlocal3
+      convert_b
+L1537:
+      iffalse             L1670
+
+      getlocal2
+      getlocal            23
+      iffalse             L1653
+
+      not
+L1542:
+      iffalse             L1552
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+      getlocal            23
+      iffalse             L1607
+
+L1552:
+      getlocal            12
+      getlocal            23
+      iffalse             L1620
+
+      convert_b
+      getlocal            24
+      dup
+      iffalse             L1562
+
+      pop
+      getlocal3
+      convert_b
+L1562:
+      iftrue              L1650
+
+      dup
+      iffalse             L1568
+
+      pop
+      getlocal2
+      not
+L1568:
+      iffalse             L1607
+
+L1569:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      iffalse             L1588
+
+      getlocal            23
+      dup
+      iftrue              L1579
+
+      pop
+      getlocal2
+      convert_b
+L1579:
+      iffalse             L1598
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeatParams", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callpropvoid        Multiname("apply", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")]), 2
+
+L1588:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      iffalse             L1607
+
+      getlocal            23
+      dup
+      iftrue              L1597
+
+      pop
+      getlocal0
+      convert_b
+L1597:
+      iffalse             L1711
+
+L1598:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-Le")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+      getlocal            24
+      iftrue              L1711
+
+L1607:
+      getlocal            10
+      getlocal            24
+      iftrue              L1650
+
+      convert_b
+L1611:
+      dup
+      iffalse             L1653
+
+      getlocal            24
+      dup
+      iffalse             L1619
+
+      pop
+      getlocal0
+      convert_b
+L1619:
+      iftrue              L1697
+
+L1620:
+      pop
+      getlocal            7
+      getlocal            24
+      dup
+      iffalse             L1628
+
+      pop
+      getlocal3
+      convert_b
+L1628:
+      iftrue              L1645
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      equals
+      getlocal            24
+      dup
+      iffalse             L1638
+
+      pop
+      getlocal3
+      convert_b
+L1638:
+      iftrue              L1641
+
+      dup
+      iftrue              L1653
+
+L1641:
+      pop
+      getlocal            8
+      getlocal            24
+      iftrue              L1671
+
+L1645:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      equals
+      getlocal            24
+      iftrue              L1704
+
+L1650:
+      not
+      getlocal            24
+      iftrue              L1688
+
+L1653:
+      dup
+      iffalse             L1704
+
+      getlocal            23
+      dup
+      iftrue              L1661
+
+      pop
+      getlocal2
+      convert_b
+L1661:
+      iffalse             L1697
+
+      pop
+      getlocal            23
+      dup
+      iftrue              L1669
+
+      pop
+      getlocal2
+      convert_b
+L1669:
+      iffalse             L1700
+
+L1670:
+      getlocal            4
+L1671:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      greaterequals
+      getlocal            23
+      iffalse             L1704
+
+      jump                L1688
+
+      ; 0x08
+      ; 0x15
+      ; 0x92
+      ; 0x0A
+      ; 0x63
+      ; 0x17
+      ; 0x63
+      ; 0x15
+      ; 0x2B
+      ; 0xC3
+      ; 0x13
+L1688:
+      dup
+      iftrue              L1704
+
+      getlocal            24
+      dup
+      iffalse             L1696
+
+      pop
+      getlocal3
+      convert_b
+L1696:
+      iftrue              L1704
+
+L1697:
+      pop
+      getlocal            24
+      iftrue              L1707
+
+L1700:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      pushbyte            0
+      equals
+L1704:
+      iffalse             L1711
+
+      getlocal            24
+      iftrue              L1711
+
+L1707:
+      getlocal0
+      pushtrue
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "complete"), 2
+
+L1711:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "complete") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/complete"
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional False()
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xC2
+      ; 0x03
+      ; 0x73
+      ; 0xA2
+      ; 0xD2
+      ; 0xA5
+      ; 0xA1
+L11:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iftrue              L21
+
+      pop
+      getlocal0
+      convert_b
+L21:
+      iffalse             L116
+
+      getlocal0
+      getlocal1
+      getlocal2
+      callsupervoid       QName(PackageNamespace(""), "complete"), 2
+      getlocal3
+      iftrue              L38
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      convert_b
+      getlocal            4
+      iffalse             L63
+
+      dup
+      getlocal3
+      iftrue              L62
+
+      iffalse             L40
+
+      pop
+L38:
+      getlocal2
+      not
+L40:
+      iffalse             L116
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-2F")
+      convert_b
+      dup
+      getlocal            4
+      jump                L56
+
+      ; 0xC3
+      ; 0x02
+      ; 0xC3
+      ; 0x03
+      ; 0xAA
+      ; 0x30
+      ; 0xC0
+      ; 0xC2
+      ; 0x02
+L56:
+      dup
+      iftrue              L61
+
+      pop
+      getlocal3
+      convert_b
+L61:
+      iffalse             L69
+
+L62:
+      iffalse             L68
+
+L63:
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      pushbyte            0
+      equals
+L68:
+      dup
+L69:
+      iffalse             L93
+
+      getlocal3
+      dup
+      iffalse             L76
+
+      pop
+      getlocal3
+      convert_b
+L76:
+      iftrue              L84
+
+      pop
+      getlocal            4
+      iffalse             L94
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      pushbyte            0
+      equals
+L84:
+      not
+      jump                L93
+
+      ; 0x77
+      ; 0x82
+      ; 0x94
+      ; 0x03
+      ; 0xD6
+      ; 0x23
+      ; 0xC6
+L93:
+      iffalse             L109
+
+L94:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-Hx")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+      getlocal3
+      dup
+      iffalse             L107
+
+      pop
+      getlocal3
+      convert_b
+L107:
+      iftrue              L116
+
+      jump                L116
+
+L109:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L116:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-DX")
+   method
+    refid "_-3z:_-Qx/instance/_-DX"
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "Array")
+    flag HAS_OPTIONAL
+    optional True()
+    optional True()
+    optional False()
+    body
+     maxstack 6
+     localcount 13
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            11
+
+      jump                L14
+
+      ; 0x92
+      ; 0x09
+      ; 0x63
+      ; 0x09
+      ; 0xC2
+      ; 0x07
+      ; 0x78
+      ; 0xA7
+      ; 0xC2
+      ; 0x08
+L14:
+      setlocal            12
+
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal            6
+
+      pushnull
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      setlocal            7
+
+      newarray            0
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            4
+
+      findpropstrict      QName(PackageNamespace(""), "_-A2")
+      getlocal1
+      getlocal2
+      getlocal3
+      callproperty        QName(PackageNamespace(""), "_-A2"), 3
+      coerce              QName(PackageNamespace(""), "Array")
+      dup
+      setlocal            5
+
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal            8
+
+      pushbyte            0
+      setlocal            9
+
+      getlocal            12
+      iftrue              L42
+
+      pushbyte            0
+      setlocal            6
+
+L42:
+      jump                L192
+
+L43:
+      label
+      getlocal            5
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      coerce              QName(PackageNamespace("_-6V"), "package")
+      dup
+      setlocal            7
+
+      getproperty         QName(PackageNamespace(""), "_-0E")
+      getlocal            12
+      dup
+      iffalse             L57
+
+      pop
+      getlocal3
+      convert_b
+L57:
+      iftrue              L149
+
+      not
+      dup
+      getlocal            12
+      dup
+      iffalse             L66
+
+      pop
+      getlocal2
+      convert_b
+L66:
+      iftrue              L105
+
+      iffalse             L102
+
+      getlocal            12
+      iftrue              L128
+
+      pop
+      getlocal            11
+      dup
+      iftrue              L77
+
+      pop
+      getlocal0
+      convert_b
+L77:
+      iffalse             L180
+
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "timeline")
+      getlocal            12
+      dup
+      iffalse             L86
+
+      pop
+      getlocal3
+      convert_b
+L86:
+      iftrue              L118
+
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      jump                L97
+
+      ; 0x23
+      ; 0x64
+      ; 0x27
+      ; 0x87
+      ; 0x94
+      ; 0x09
+      ; 0xC3
+      ; 0x09
+L97:
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      greaterequals
+      getlocal            12
+      iftrue              L150
+
+L102:
+      dup
+      getlocal            11
+      iffalse             L129
+
+L105:
+      iffalse             L128
+
+      getlocal            11
+      iffalse             L149
+
+      pop
+      getlocal            11
+      dup
+      iftrue              L115
+
+      pop
+      getlocal2
+      convert_b
+L115:
+      iffalse             L153
+
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "timeline")
+L118:
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "cachedStartTime")
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "_-S0")
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+      divide
+      add
+      lessthan
+L128:
+      dup
+L129:
+      iffalse             L150
+
+      getlocal            12
+      dup
+      iffalse             L136
+
+      pop
+      getlocal3
+      convert_b
+L136:
+      iftrue              L150
+
+      pop
+      getlocal            11
+      dup
+      iftrue              L144
+
+      pop
+      getlocal3
+      convert_b
+L144:
+      iffalse             L192
+
+      getlex              QName(PackageNamespace("_-3z"), "_-2z")
+      getlocal            7
+      getproperty         QName(PackageNamespace(""), "timeline")
+      callproperty        QName(PackageNamespace(""), " null"), 1
+L149:
+      not
+L150:
+      iffalse             L180
+
+      getlocal            11
+      iffalse             L180
+
+L153:
+      getlocal            4
+      getlocal            9
+      dup
+      increment_i
+      setlocal            9
+
+      dup
+      setlocal            10
+
+      getlocal            5
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+      kill                10
+      jump                L173
+
+      ; 0xC3
+      ; 0x04
+      ; 0x1C
+      ; 0xD2
+      ; 0x20
+      ; 0xC0
+      ; 0x76
+L173:
+      getlocal            12
+      dup
+      iffalse             L179
+
+      pop
+      getlocal2
+      convert_b
+L179:
+      iftrue              L192
+
+L180:
+      getlocal            6
+      getlocal            12
+      dup
+      iffalse             L187
+
+      pop
+      getlocal1
+      convert_b
+L187:
+      iftrue              L191
+
+      pushbyte            1
+      add
+      convert_i
+L191:
+      setlocal            6
+
+L192:
+      getlocal            6
+      getlocal            8
+      iflt                L43
+
+      getlocal            4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "invalidate") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/invalidate"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 3
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xAE
+      ; 0x57
+      ; 0x75
+      ; 0x20
+      ; 0xAC
+      ; 0xB1
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      iffalse             L20
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("repeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      iffalse             L29
+
+L20:
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("repeat", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      convert_i
+      getlocal2
+      iftrue              L30
+
+      jump                L30
+
+L29:
+      pushbyte            0
+L30:
+      initproperty        QName(ProtectedNamespace("_-C"), "_-9X")
+
+      getlocal0
+      getlocal2
+      iftrue              L38
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("repeatDelay", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      iffalse             L52
+
+L38:
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("repeatDelay", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      convert_d
+      getlocal1
+      dup
+      iftrue              L50
+
+      pop
+      getlocal1
+      convert_b
+L50:
+      iffalse             L54
+
+      jump                L54
+
+L52:
+      pushbyte            0
+      convert_d
+L54:
+      initproperty        QName(ProtectedNamespace("_-C"), "_-Mm")
+
+      getlocal2
+      iftrue              L132
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("yoyo", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushtrue
+      equals
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      setproperty         QName(PackageNamespace(""), "yoyo")
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      equals
+      not
+      dup
+      getlocal1
+      jump                L81
+
+      ; 0x77
+      ; 0x95
+      ; 0xA0
+      ; 0x70
+      ; 0xAC
+      ; 0x73
+L81:
+      iffalse             L93
+
+      iftrue              L90
+
+      pop
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdateListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      equals
+      not
+L90:
+      dup
+      getlocal2
+      iftrue              L130
+
+L93:
+      iftrue              L122
+
+      getlocal1
+      dup
+      iftrue              L100
+
+      pop
+      getlocal2
+      convert_b
+L100:
+      iffalse             L137
+
+      pop
+      getlocal1
+      dup
+      iftrue              L108
+
+      pop
+      getlocal1
+      convert_b
+L108:
+      iffalse             L159
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStartListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      equals
+      getlocal2
+      dup
+      iffalse             L120
+
+      pop
+      getlocal0
+      convert_b
+L120:
+      iftrue              L149
+
+      not
+L122:
+      dup
+      getlocal2
+      dup
+      iffalse             L129
+
+      pop
+      getlocal0
+      convert_b
+L129:
+      iftrue              L146
+
+L130:
+      iftrue              L145
+
+      pop
+L132:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeatListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      equals
+L137:
+      not
+      jump                L145
+
+      ; 0xD2
+      ; 0xAD
+      ; 0x82
+      ; 0xA1
+      ; 0xC0
+      ; 0x73
+L145:
+      dup
+L146:
+      iftrue              L158
+
+      getlocal2
+      iftrue              L158
+
+L149:
+      pop
+      getlocal2
+      iftrue              L159
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onReverseCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushnull
+      equals
+      not
+L158:
+      iffalse             L163
+
+L159:
+      getlocal0
+      callpropvoid        QName(ProtectedNamespace("_-C"), "_-OY"), 0
+
+      getlocal1
+      iffalse             L166
+
+L163:
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-Bi")
+      pushtrue
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-Bi"), 1
+
+L166:
+      getlocal0
+      callsupervoid       QName(PackageNamespace(""), "invalidate"), 0
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-7l")
+   method
+    refid "_-3z:_-Qx/instance/_-7l"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "String")
+    flag HAS_OPTIONAL
+    optional Double(nan)
+    body
+     maxstack 4
+     localcount 7
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L14
+
+      ; 0x1E
+      ; 0x08
+      ; 0x05
+      ; 0xC2
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0x90
+      ; 0x62
+      ; 0x05
+L14:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      getlocal            6
+      dup
+      iffalse             L23
+
+      pop
+      getlocal2
+      convert_b
+L23:
+      iftrue              L52
+
+      getlocal1
+      getlocal            6
+      iftrue              L60
+
+      not
+      getlocal            6
+      dup
+      iffalse             L34
+
+      pop
+      getlocal2
+      convert_b
+L34:
+      iftrue              L74
+
+      dup
+      iffalse             L74
+
+      getlocal            5
+      dup
+      iftrue              L43
+
+      pop
+      getlocal2
+      convert_b
+L43:
+      iffalse             L73
+
+      pop
+      getlocal            6
+      dup
+      iffalse             L51
+
+      pop
+      getlocal2
+      convert_b
+L51:
+      iftrue              L81
+
+L52:
+      getlocal1
+      getlocal            6
+      dup
+      iffalse             L59
+
+      pop
+      getlocal2
+      convert_b
+L59:
+      iftrue              L80
+
+L60:
+      pushbyte            0
+      equals
+      jump                L71
+
+      ; 0x2B
+      ; 0xC5
+      ; 0x94
+      ; 0x05
+      ; 0xC6
+      ; 0xC2
+      ; 0x04
+      ; 0xAA
+L71:
+      getlocal            5
+      iffalse             L74
+
+L73:
+      not
+L74:
+      iffalse             L81
+
+      getlocal            5
+      iffalse             L81
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      convert_d
+L80:
+      setlocal1
+
+L81:
+      getlocal0
+      callproperty        QName(ProtectedNamespace("_-C"), "_-Dp"), 0
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal3
+
+      pushbyte            0
+      setlocal            4
+
+      jump                L148
+
+L92:
+      label
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getproperty         Multiname("time", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlocal1
+      ifngt               L130
+
+      getlocal            6
+      dup
+      iffalse             L105
+
+      pop
+      getlocal0
+      convert_b
+L105:
+      iftrue              L148
+
+      getlocal2
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getproperty         Multiname("name", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      returnvalue
+
+      ; 0x62
+      ; 0x06
+      ; 0x10
+      ; 0x09
+      ; 0x00
+      ; 0x00
+      ; 0x1C
+      ; 0x07
+      ; 0x92
+      ; 0x04
+      ; 0xD6
+      ; 0xC2
+      ; 0x03
+      ; 0xC2
+      ; 0x05
+      ; 0x11
+      ; 0x28
+      ; 0x00
+      ; 0x00
+L130:
+      getlocal            4
+      getlocal            5
+      dup
+      iftrue              L137
+
+      pop
+      getlocal3
+      convert_b
+L137:
+      iffalse             L149
+
+      pushbyte            1
+      getlocal            6
+      iftrue              L150
+
+      add
+      convert_i
+      getlocal            5
+      iffalse             L149
+
+      setlocal            4
+
+      getlocal            6
+      iftrue              L151
+
+L148:
+      getlocal            4
+L149:
+      getlocal3
+L150:
+      iflt                L92
+
+L151:
+      pushnull
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-J8")
+   method
+    refid "_-3z:_-Qx/instance/_-J8"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "String")
+    flag HAS_OPTIONAL
+    optional Double(nan)
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L10
+
+      ; 0x78
+      ; 0xAA
+      ; 0xD3
+      ; 0x90
+      ; 0xA5
+      ; 0xD7
+L10:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      dup
+      iffalse             L19
+
+      pop
+      getlocal2
+      convert_b
+L19:
+      iftrue              L62
+
+      getlocal1
+      getlocal            5
+      iftrue              L65
+
+      not
+      getlocal            4
+      iffalse             L46
+
+      dup
+      iffalse             L46
+
+      getlocal            4
+      iffalse             L45
+
+      pop
+      getlocal            4
+      iffalse             L62
+
+      getlocal1
+      getlocal            5
+      dup
+      iffalse             L40
+
+      pop
+      getlocal3
+      convert_b
+L40:
+      iftrue              L65
+
+      pushbyte            0
+      equals
+      getlocal            5
+      iftrue              L46
+
+L45:
+      not
+L46:
+      iffalse             L66
+
+      getlocal            5
+      dup
+      iffalse             L61
+
+      pop
+      jump                L59
+
+      ; 0x70
+      ; 0x64
+      ; 0x93
+      ; 0xB0
+      ; 0x1E
+      ; 0xC3
+      ; 0x03
+L59:
+      getlocal0
+      convert_b
+L61:
+      iftrue              L66
+
+L62:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      convert_d
+L65:
+      setlocal1
+
+L66:
+      getlocal0
+      callproperty        QName(ProtectedNamespace("_-C"), "_-Dp"), 0
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal2
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal3
+
+      jump                L95
+
+L75:
+      label
+      getlocal2
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getproperty         Multiname("time", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlocal1
+      ifnlt               L95
+
+      getlocal            5
+      iftrue              L95
+
+      getlocal2
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getproperty         Multiname("name", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      returnvalue
+
+      ; 0x62
+      ; 0x05
+      ; 0x11
+      ; 0x40
+      ; 0x00
+      ; 0x00
+L95:
+      getlocal3
+      getlocal            5
+      dup
+      jump                L108
+
+      ; 0xC3
+      ; 0x02
+      ; 0xC2
+      ; 0x04
+      ; 0xAA
+      ; 0xA4
+      ; 0xC2
+      ; 0x04
+      ; 0xD3
+L108:
+      iffalse             L112
+
+      pop
+      getlocal1
+      convert_b
+L112:
+      iftrue              L128
+
+      decrement_i
+      getlocal            5
+      iftrue              L128
+
+      dup
+      getlocal            4
+      dup
+      iftrue              L123
+
+      pop
+      getlocal2
+      convert_b
+L123:
+      iffalse             L127
+
+      convert_i
+      getlocal            4
+      iffalse             L129
+
+L127:
+      setlocal3
+
+L128:
+      pushbyte            -1
+L129:
+      ifgt                L75
+
+      pushnull
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-C"), "_-Dp")
+   method
+    refid "_-3z:_-Qx/instance/_-C:_-Dp"
+    returns QName(PackageNamespace(""), "Array")
+    body
+     maxstack 8
+     localcount 7
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xAA
+      ; 0x76
+      ; 0x64
+      ; 0xC0
+      ; 0x70
+      ; 0xA9
+L10:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal2
+
+      newarray            0
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal1
+
+      pushbyte            0
+      setlocal3
+
+      getlex              QName(ProtectedNamespace("_-MF"), "_-Ak")
+      coerce_a
+      setlocal            4
+
+      jump                L69
+
+L26:
+      label
+      getlocal            4
+      jump                L36
+
+      ; 0x96
+      ; 0xA5
+      ; 0xA7
+      ; 0xC2
+      ; 0x04
+      ; 0x93
+      ; 0xD7
+L36:
+      getlocal3
+      nextname
+      coerce_s
+      setlocal2
+
+      getlocal            5
+      dup
+      iffalse             L46
+
+      pop
+      getlocal2
+      convert_b
+L46:
+      iftrue              L69
+
+      jump                L58
+
+      ; 0x94
+      ; 0x05
+      ; 0x73
+      ; 0x08
+      ; 0x05
+      ; 0xC3
+      ; 0x03
+      ; 0x08
+      ; 0x03
+      ; 0x26
+L58:
+      getlocal1
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "length")
+      pushstring          "time"
+      getlex              QName(ProtectedNamespace("_-MF"), "_-Ak")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushstring          "name"
+      getlocal2
+      newobject           2
+      setproperty         MultinameL([PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+
+L69:
+      hasnext2            4, 3
+      iftrue              L26
+
+      kill                4
+      kill                3
+      getlocal            5
+      iftrue              L80
+
+      getlocal1
+      pushstring          "time"
+      getlex              QName(PackageNamespace(""), "Array")
+      getproperty         QName(PackageNamespace(""), "NUMERIC")
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "sortOn"), 2
+
+L80:
+      getlocal1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-C"), "_-OY")
+   method
+    refid "_-3z:_-Qx/instance/_-C:_-OY"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 3
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x30
+      ; 0xC0
+      ; 0xAE
+      ; 0x90
+      ; 0xA8
+      ; 0xC6
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifne                L24
+
+      getlocal2
+      iftrue              L162
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "EventDispatcher")
+      getlocal0
+      constructprop       QName(PackageNamespace("flash.events"), "EventDispatcher"), 1
+      initproperty        QName(ProtectedNamespace("_-C"), "_-5J")
+
+L24:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStartListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+      getlocal1
+      iffalse             L119
+
+      iffalse             L50
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-G8")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onStartListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      getlocal1
+      dup
+      iftrue              L49
+
+      pop
+      getlocal2
+      convert_b
+L49:
+      iffalse             L58
+
+L50:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdateListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+      getlocal2
+      iftrue              L91
+
+      iffalse             L79
+
+L58:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onUpdateListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      getlocal0
+      pushtrue
+      jump                L78
+
+      ; 0xD0
+      ; 0x96
+      ; 0x2A
+      ; 0x1C
+      ; 0x78
+      ; 0xD2
+L78:
+      initproperty        QName(ProtectedNamespace("_-C"), "include")
+
+L79:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+      getlocal2
+      dup
+      iffalse             L90
+
+      pop
+      getlocal1
+      convert_b
+L90:
+      iftrue              L143
+
+L91:
+      iffalse             L112
+
+      getlocal2
+      dup
+      iffalse             L98
+
+      pop
+      getlocal2
+      convert_b
+L98:
+      iftrue              L112
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      getlocal2
+      iftrue              L151
+
+L112:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeatListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+      getlocal1
+      iffalse             L143
+
+L119:
+      iffalse             L131
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-Le")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onRepeatListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L131:
+      getlocal0
+      jump                L139
+
+      ; 0xA5
+      ; 0x78
+      ; 0xA4
+      ; 0x85
+      ; 0xA7
+      ; 0x07
+L139:
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onReverseCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+L143:
+      iffalse             L162
+
+      getlocal1
+      dup
+      iftrue              L150
+
+      pop
+      getlocal2
+      convert_b
+L150:
+      iffalse             L162
+
+L151:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "_-Hx")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("onReverseCompleteListener", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L162:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "addEventListener")
+   method
+    refid "_-3z:_-Qx/instance/addEventListener"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    param QName(PackageNamespace(""), "Boolean")
+    param QName(PackageNamespace(""), "int")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    optional Integer(0)
+    optional False()
+    body
+     maxstack 8
+     localcount 8
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            6
+
+      jump                L15
+
+      ; 0x1D
+      ; 0xC2
+      ; 0x04
+      ; 0x63
+      ; 0x04
+      ; 0xC2
+      ; 0x05
+      ; 0x63
+      ; 0x04
+      ; 0x92
+      ; 0x06
+L15:
+      setlocal            7
+
+      getlocal0
+      pushscope
+
+      getlocal            6
+      dup
+      iftrue              L24
+
+      pop
+      getlocal2
+      convert_b
+L24:
+      iffalse             L72
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifne                L53
+
+      getlocal            7
+      dup
+      iffalse             L35
+
+      pop
+      getlocal0
+      convert_b
+L35:
+      iftrue              L53
+
+      jump                L44
+
+      ; 0x64
+      ; 0x62
+      ; 0x06
+      ; 0x85
+      ; 0x97
+      ; 0x76
+      ; 0xD2
+L44:
+      getlocal0
+      callpropvoid        QName(ProtectedNamespace("_-C"), "_-OY"), 0
+
+      getlocal            6
+      dup
+      iftrue              L52
+
+      pop
+      getlocal0
+      convert_b
+L52:
+      iffalse             L72
+
+L53:
+      getlocal1
+      getlex              QName(PackageNamespace("_-23"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "UPDATE")
+      ifne                L82
+
+      getlocal            7
+      dup
+      jump                L67
+
+      ; 0x29
+      ; 0xAC
+      ; 0xC2
+      ; 0x04
+      ; 0xD7
+      ; 0xD6
+      ; 0x97
+L67:
+      iffalse             L71
+
+      pop
+      getlocal2
+      convert_b
+L71:
+      iftrue              L90
+
+L72:
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("_-C"), "include")
+
+      getlocal            7
+      dup
+      iffalse             L81
+
+      pop
+      getlocal3
+      convert_b
+L81:
+      iftrue              L90
+
+L82:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlocal1
+      getlocal2
+      getlocal3
+      getlocal            4
+      getlocal            5
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L90:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeEventListener")
+   method
+    refid "_-3z:_-Qx/instance/removeEventListener"
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    flag HAS_OPTIONAL
+    optional False()
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L14
+
+      ; 0x94
+      ; 0x03
+      ; 0xC2
+      ; 0x02
+      ; 0xD7
+      ; 0x08
+      ; 0x04
+      ; 0xC2
+      ; 0x04
+      ; 0x07
+L14:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      iftrue              L25
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifeq                L31
+
+      getlocal            4
+      iffalse             L31
+
+L25:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlocal1
+      getlocal2
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 3
+
+L31:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "hasEventListener")
+   method
+    refid "_-3z:_-Qx/instance/hasEventListener"
+    param QName(PackageNamespace(""), "String")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0xC5
+      ; 0x90
+      ; 0x08
+      ; 0x02
+      ; 0xD6
+      ; 0x28
+      ; 0x08
+      ; 0x02
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iftrue              L30
+
+      jump                L27
+
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0xD2
+      ; 0x29
+      ; 0xAE
+      ; 0x1D
+L27:
+      pop
+      getlocal0
+      convert_b
+L30:
+      iffalse             L35
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifne                L44
+
+L35:
+      pushfalse
+      getlocal3
+      dup
+      iffalse             L42
+
+      pop
+      getlocal0
+      convert_b
+L42:
+      iftrue              L49
+
+      jump                L49
+
+L44:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "hasEventListener"), 1
+      convert_b
+L49:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "willTrigger")
+   method
+    refid "_-3z:_-Qx/instance/willTrigger"
+    param QName(PackageNamespace(""), "String")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x1D
+      ; 0xD6
+      ; 0xC2
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0xC7
+      ; 0x92
+      ; 0x02
+L13:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      dup
+      jump                L26
+
+      ; 0x97
+      ; 0xD2
+      ; 0x78
+      ; 0xAF
+      ; 0xC4
+      ; 0x77
+L26:
+      iftrue              L30
+
+      pop
+      getlocal0
+      convert_b
+L30:
+      iffalse             L35
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifne                L44
+
+L35:
+      pushfalse
+      getlocal3
+      dup
+      iftrue              L42
+
+      pop
+      getlocal3
+      convert_b
+L42:
+      iffalse             L49
+
+      jump                L49
+
+L44:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "willTrigger"), 1
+      convert_b
+L49:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "dispatchEvent")
+   method
+    refid "_-3z:_-Qx/instance/dispatchEvent"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0x77
+      ; 0x30
+      ; 0xC3
+      ; 0x02
+      ; 0x95
+      ; 0x70
+      ; 0x77
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iftrue              L30
+
+      jump                L27
+
+      ; 0x08
+      ; 0x02
+      ; 0x30
+      ; 0x94
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0xC1
+      ; 0x23
+L27:
+      pop
+      getlocal2
+      convert_b
+L30:
+      iffalse             L35
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      pushnull
+      ifne                L44
+
+L35:
+      pushfalse
+      getlocal3
+      dup
+      iffalse             L42
+
+      pop
+      getlocal3
+      convert_b
+L42:
+      iftrue              L49
+
+      jump                L49
+
+L44:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-5J")
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "dispatchEvent"), 1
+      convert_b
+L49:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "currentProgress") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/currentProgress/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0x08
+      ; 0x02
+      ; 0x1D
+      ; 0x27
+      ; 0x64
+      ; 0x87
+      ; 0x07
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iftrue              L22
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "duration")
+      getlocal1
+      multiply
+      setproperty         QName(PackageNamespace(""), "currentTime")
+
+L22:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "_-Rg")
+   method
+    refid "_-3z:_-Qx/instance/_-Rg/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 4
+     localcount 1
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      jump                L10
+
+      ; 0x64
+      ; 0x64
+      ; 0xA6
+      ; 0x77
+      ; 0xA1
+      ; 0x76
+L10:
+      getproperty         QName(PackageNamespace(""), "cachedTotalTime")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      divide
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "_-Rg")
+   method
+    refid "_-3z:_-Qx/instance/_-Rg/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xA7
+      ; 0x97
+      ; 0xD2
+      ; 0xC2
+      ; 0x02
+      ; 0xA8
+      ; 0x26
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iffalse             L26
+
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-OL")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "totalDuration")
+      getlocal3
+      iffalse             L24
+
+      getlocal1
+      multiply
+L24:
+      pushfalse
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-OL"), 2
+
+L26:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "totalDuration") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/totalDuration/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xD6
+      ; 0xA1
+      ; 0x1C
+      ; 0xC4
+      ; 0xD3
+      ; 0x07
+L10:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      pushnan
+      setlocal1
+
+      getlocal3
+      dup
+      iftrue              L22
+
+      pop
+      getlocal3
+      convert_b
+L22:
+      iffalse             L125
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-RA")
+      iffalse             L125
+
+      getlocal2
+      dup
+      iffalse             L32
+
+      pop
+      getlocal0
+      convert_b
+L32:
+      iftrue              L125
+
+      getlocal0
+      getsuper            QName(PackageNamespace(""), "totalDuration")
+      getlocal2
+      dup
+      iffalse             L41
+
+      pop
+      getlocal1
+      convert_b
+L41:
+      iftrue              L43
+
+      convert_d
+L43:
+      setlocal1
+
+      getlocal3
+      iffalse             L125
+
+      getlocal0
+      getlocal2
+      iftrue              L63
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      jump                L61
+
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x20
+      ; 0x94
+      ; 0x02
+      ; 0xB3
+      ; 0x85
+L61:
+      pushbyte            -1
+      ifne                L80
+
+L63:
+      pushdouble          999999999999
+      getlocal2
+      dup
+      iffalse             L70
+
+      pop
+      getlocal3
+      convert_b
+L70:
+      iftrue              L124
+
+      convert_d
+      getlocal2
+      dup
+      iffalse             L78
+
+      pop
+      getlocal0
+      convert_b
+L78:
+      iftrue              L94
+
+      jump                L124
+
+L80:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      pushbyte            1
+      add
+      multiply
+      getlocal2
+      dup
+      iffalse             L93
+
+      pop
+      getlocal1
+      convert_b
+L93:
+      iftrue              L123
+
+L94:
+      getlocal0
+      jump                L104
+
+      ; 0x94
+      ; 0x02
+      ; 0x1C
+      ; 0x75
+      ; 0xB0
+      ; 0x94
+      ; 0x02
+      ; 0xA8
+L104:
+      getproperty         QName(ProtectedNamespace("_-C"), "_-Mm")
+      getlocal2
+      dup
+      iffalse             L111
+
+      pop
+      getlocal3
+      convert_b
+L111:
+      iftrue              L115
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      multiply
+L115:
+      add
+      getlocal2
+      dup
+      iffalse             L122
+
+      pop
+      getlocal2
+      convert_b
+L122:
+      iftrue              L124
+
+L123:
+      convert_d
+L124:
+      setproperty         QName(PackageNamespace(""), "_-S0")
+
+L125:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-S0")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "currentTime") flag OVERRIDE
+   method
+    refid "_-3z:_-Qx/instance/currentTime/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0x26
+      ; 0x94
+      ; 0x02
+      ; 0x74
+      ; 0x1D
+      ; 0xD6
+      ; 0x82
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iftrue              L20
+
+      pop
+      getlocal2
+      convert_b
+L20:
+      iffalse             L85
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      getlocal2
+      iffalse             L80
+
+      pushbyte            0
+      getlocal3
+      dup
+      iffalse             L32
+
+      pop
+      getlocal3
+      convert_b
+L32:
+      iftrue              L81
+
+      ifne                L39
+
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-OL")
+      getlocal1
+      pushfalse
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-OL"), 2
+
+      jump                L135
+
+L39:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "yoyo")
+      getlocal3
+      iftrue              L84
+
+      convert_b
+      getlocal3
+      dup
+      iffalse             L50
+
+      pop
+      getlocal2
+      convert_b
+L50:
+      iftrue              L84
+
+      dup
+      iffalse             L84
+
+      getlocal2
+      jump                L64
+
+      ; 0x27
+      ; 0x57
+      ; 0x94
+      ; 0x02
+      ; 0xA2
+      ; 0x92
+      ; 0x02
+      ; 0x08
+      ; 0x02
+L64:
+      dup
+      iftrue              L69
+
+      pop
+      getlocal1
+      convert_b
+L69:
+      iffalse             L84
+
+      pop
+      getlocal2
+      dup
+      iftrue              L77
+
+      pop
+      getlocal1
+      convert_b
+L77:
+      iffalse             L85
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+L80:
+      pushbyte            2
+L81:
+      modulo
+      pushbyte            1
+      equals
+L84:
+      iffalse             L120
+
+L85:
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-OL")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "duration")
+      getlocal1
+      subtract
+      getlocal3
+      dup
+      iffalse             L96
+
+      pop
+      getlocal0
+      convert_b
+L96:
+      iftrue              L117
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "_-7M")
+      jump                L112
+
+      ; 0x94
+      ; 0x02
+      ; 0x64
+      ; 0x74
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x02
+L112:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-Mm")
+      add
+      multiply
+      add
+L117:
+      pushfalse
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-OL"), 2
+
+      jump                L135
+
+L120:
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-OL")
+      getlocal1
+      getlocal2
+      iffalse             L133
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9z")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "duration")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-Mm")
+      add
+      multiply
+      add
+L133:
+      pushfalse
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-OL"), 2
+
+L135:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "repeat")
+   method
+    refid "_-3z:_-Qx/instance/repeat/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-9X")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "repeat")
+   method
+    refid "_-3z:_-Qx/instance/repeat/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0x1E
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0xAC
+      ; 0x92
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L14:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      jump                L27
+
+      ; 0x77
+      ; 0xD6
+      ; 0xC2
+      ; 0x02
+      ; 0x28
+      ; 0x27
+      ; 0xC2
+      ; 0x02
+L27:
+      getlocal3
+      dup
+      iftrue              L33
+
+      pop
+      getlocal2
+      convert_b
+L33:
+      iffalse             L44
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-C"), "_-9X")
+
+      getlocal3
+      dup
+      iftrue              L43
+
+      pop
+      getlocal3
+      convert_b
+L43:
+      iffalse             L47
+
+L44:
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-Bi")
+      pushtrue
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-Bi"), 1
+
+L47:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "repeatDelay")
+   method
+    refid "_-3z:_-Qx/instance/repeatDelay/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-C"), "_-Mm")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "repeatDelay")
+   method
+    refid "_-3z:_-Qx/instance/repeatDelay/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L14
+
+      ; 0x20
+      ; 0xC3
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0xAD
+      ; 0x08
+      ; 0x02
+L14:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L27
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-C"), "_-Mm")
+
+      getlocal2
+      iffalse             L27
+
+      findpropstrict      QName(ProtectedNamespace("_-8n"), "_-Bi")
+      pushtrue
+      callpropvoid        QName(ProtectedNamespace("_-8n"), "_-Bi"), 1
+
+L27:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "currentLabel")
+   method
+    refid "_-3z:_-Qx/instance/currentLabel/getter"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 5
+     localcount 1
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      jump                L10
+
+      ; 0x96
+      ; 0xC1
+      ; 0xAB
+      ; 0xD0
+      ; 0x70
+      ; 0x07
+L10:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cachedTime")
+      pushdouble          1.00000000000000002e-08
+      add
+      callproperty        QName(PackageNamespace(""), "_-J8"), 1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-3z:_-Qx/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 6
+   maxscopedepth 7
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0xC7
+    ; 0xC5
+    ; 0x75
+    ; 0x82
+    ; 0x64
+    ; 0x73
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    iftrue              L19
+
+    findproperty        QName(PackageNamespace(""), "version")
+    pushdouble          1.698
+    initproperty        QName(PackageNamespace(""), "version")
+
+L19:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "version") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.698) end
+ trait method QName(PrivateNamespace("*", "_-3z:_-Qx#0"), "_-K1") flag FINAL dispid 3
+  method
+   refid "_-3z:_-Qx/class/_-3z:_-Qx/_-K1"
+   param QName(PackageNamespace("_-3z"), "_-5A")
+   param QName(PackageNamespace("_-3z"), "_-Qx")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 6
+    localcount 6
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L13
+
+     ; 0xC3
+     ; 0x02
+     ; 0x08
+     ; 0x04
+     ; 0xD2
+     ; 0xC4
+     ; 0xC6
+     ; 0x92
+     ; 0x04
+L13:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal            5
+     dup
+     iffalse             L22
+
+     pop
+     getlocal0
+     convert_b
+L22:
+     iftrue              L28
+
+     getlocal2
+     pushtrue
+     setproperty         QName(PackageNamespace(""), "paused")
+
+     getlocal            5
+     iftrue              L43
+
+L28:
+     findpropstrict      QName(PackageNamespace(""), "isNaN")
+     getlocal3
+     callproperty        QName(PackageNamespace(""), "isNaN"), 1
+     iftrue              L48
+
+     jump                L41
+
+     ; 0xA9
+     ; 0xC7
+     ; 0x08
+     ; 0x02
+     ; 0xC4
+     ; 0xC3
+     ; 0x03
+     ; 0xD6
+L41:
+     getlocal            4
+     iffalse             L48
+
+L43:
+     getlocal2
+     getlocal3
+     setproperty         QName(PackageNamespace(""), "currentTime")
+
+     getlocal            4
+     iffalse             L72
+
+L48:
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("currentTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "currentTime")
+     jump                L64
+
+     ; 0x08
+     ; 0x03
+     ; 0xC2
+     ; 0x02
+     ; 0x63
+     ; 0x04
+     ; 0xC7
+     ; 0x62
+     ; 0x04
+     ; 0x73
+L64:
+     ifeq                L87
+
+     getlocal            5
+     dup
+     iffalse             L71
+
+     pop
+     getlocal0
+     convert_b
+L71:
+     iftrue              L87
+
+L72:
+     getlocal1
+     getlex              QName(PackageNamespace(""), "Math")
+     findpropstrict      QName(PackageNamespace(""), "Number")
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "vars")
+     getproperty         Multiname("currentTime", [PrivateNamespace("*", "_-3z:_-Qx#0"), PackageNamespace(""), PrivateNamespace("*", "_-3z:_-Qx#1"), PackageNamespace("_-3z"), PackageInternalNs("_-3z"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-6V"), PackageNamespace("flash.events"), ProtectedNamespace("_-C"), StaticProtectedNs("_-C"), StaticProtectedNs("_-MF"), StaticProtectedNs("_-Pa"), StaticProtectedNs("_-8n")])
+     callproperty        QName(PackageNamespace(""), "Number"), 1
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "currentTime")
+     subtract
+     callproperty        QName(PackageNamespace(""), "abs"), 1
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "cachedTimeScale")
+     divide
+     setproperty         QName(PackageNamespace(""), "duration")
+
+L87:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace("*", "_-3z:_-Qx#0"), "easeNone") flag FINAL dispid 4
+  method
+   refid "_-3z:_-Qx/class/_-3z:_-Qx/easeNone"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 7
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L12
+
+     ; 0x75
+     ; 0x63
+     ; 0x05
+     ; 0xC3
+     ; 0x02
+     ; 0xAB
+     ; 0xD6
+     ; 0xAF
+L12:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getlocal            6
+     iftrue              L20
+
+     getlocal            4
+     divide
+L20:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

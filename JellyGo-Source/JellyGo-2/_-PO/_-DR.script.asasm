@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-PO:_-DR/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+    newclass            "_-PO:_-DR"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-PO"), "_-DR")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-PO"), "_-DR") slotid 1
+  #include "_-DR.class.asasm"
+ end ; trait
+end ; script

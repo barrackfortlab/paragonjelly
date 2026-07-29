@@ -1,0 +1,61 @@
+class
+ refid "_-E9:_-OO"
+ instance QName(PackageNamespace("_-E9"), "_-OO")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-E9:_-OO/instance/init"
+  end ; method
+  trait method QName(Namespace("_-I1"), "_-9E")
+   method
+    refid "_-E9:_-OO/instance/_-I1:_-9E"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "uint")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-I1"), "_-5Q")
+   method
+    refid "_-E9:_-OO/instance/_-I1:_-5Q"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "uint")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-I1"), "stop")
+   method
+    refid "_-E9:_-OO/instance/_-I1:stop"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-I1"), "resume")
+   method
+    refid "_-E9:_-OO/instance/_-I1:resume"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-I1"), "complete")
+   method
+    refid "_-E9:_-OO/instance/_-I1:complete/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+   end ; method
+  end ; trait
+  trait getter QName(Namespace("_-I1"), "running")
+   method
+    refid "_-E9:_-OO/instance/_-I1:running/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-E9:_-OO/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

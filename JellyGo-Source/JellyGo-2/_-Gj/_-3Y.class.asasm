@@ -1,0 +1,29 @@
+class
+ refid "_-Gj:_-3Y"
+ instance QName(PackageNamespace("_-Gj"), "_-3Y")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-Gj:_-3Y/instance/init"
+  end ; method
+  trait method QName(Namespace("_-IB"), "update")
+   method
+    refid "_-Gj:_-3Y/instance/_-IB:update"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Gj:_-3Y/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,132 @@
+class
+ refid "_-Ft:EventListenerManager/Listener"
+ instance QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("EventListenerManager.as$29:Listener")
+  iinit
+   refid "_-Ft:EventListenerManager/Listener/instance/init"
+   param QName(PackageNamespace("flash.events"), "IEventDispatcher")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Function")
+   body
+    maxstack 2
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "target")
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "type")
+
+     getlocal0
+     getlocal3
+     initproperty        QName(PackageNamespace(""), "listener")
+
+     getlocal0
+     pushtrue
+     initproperty        QName(PackageNamespace(""), "enabled")
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "target") type QName(PackageNamespace("flash.events"), "IEventDispatcher") end
+  trait slot QName(PackageNamespace(""), "type") type QName(PackageNamespace(""), "String") end
+  trait slot QName(PackageNamespace(""), "listener") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PrivateNamespace("*", "_-Ft:EventListenerManager/Listener/instance/enabled"), "_enabled") type QName(PackageNamespace(""), "Boolean") end
+  trait getter QName(PackageNamespace(""), "enabled")
+   method
+    refid "_-Ft:EventListenerManager/Listener/instance/enabled/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/Listener/instance/enabled"), "_enabled")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "enabled")
+   method
+    refid "_-Ft:EventListenerManager/Listener/instance/enabled/setter"
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-Ft:EventListenerManager/Listener/instance/enabled"), "_enabled")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/Listener/instance/enabled"), "_enabled")
+      iffalse             L16
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "listener")
+      callpropvoid        QName(Namespace("flash.events:IEventDispatcher"), "addEventListener"), 2
+
+      jump                L23
+
+L16:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "listener")
+      callpropvoid        QName(Namespace("flash.events:IEventDispatcher"), "removeEventListener"), 2
+
+L23:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:EventListenerManager/Listener/class/init"
+  body
+   maxstack 1
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

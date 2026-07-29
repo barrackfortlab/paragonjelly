@@ -1,0 +1,855 @@
+class
+ refid "var:_-Py"
+ instance QName(PackageNamespace("var"), "_-Py")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-I")
+  iinit
+   refid "var:_-Py/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   body
+    maxstack 8
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L12
+
+     ; 0xD6
+     ; 0xC4
+     ; 0x92
+     ; 0x02
+     ; 0x94
+     ; 0x02
+     ; 0x07
+     ; 0xD6
+L12:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+
+L22:
+     getlocal0
+     getlocal1
+     getproperty         Multiname("page_indicator_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getproperty         Multiname("totalFrames", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-RD")
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("_-Ft"), "_-BL")
+     getlocal1
+     getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getproperty         Multiname("width", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getlocal1
+     getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getproperty         Multiname("height", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     constructprop       QName(PackageNamespace("_-Ft"), "_-BL"), 2
+     initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+
+     getlex              QName(PackageNamespace("_-PO"), "_-Lg")
+     getlex              QName(PackageNamespace("_-PO"), "_-0Y")
+     newarray            1
+     callpropvoid        QName(PackageNamespace(""), "_-HB"), 1
+
+     getlocal3
+     dup
+     jump                L52
+
+     ; 0x92
+     ; 0x02
+     ; 0xAB
+     ; 0x1F
+     ; 0xD6
+     ; 0x30
+     ; 0x08
+     ; 0x02
+L52:
+     iffalse             L56
+
+     pop
+     getlocal3
+     convert_b
+L56:
+     iftrue              L109
+
+     getlocal1
+     getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     findpropstrict      QName(PackageNamespace("flash.geom"), "Rectangle")
+     pushbyte            0
+     dup
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+     getproperty         QName(PackageNamespace(""), "width")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+     getproperty         QName(PackageNamespace(""), "height")
+     constructprop       QName(PackageNamespace("flash.geom"), "Rectangle"), 4
+     setproperty         Multiname("scrollRect", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+
+     getlocal0
+     pushbyte            1
+     callpropvoid        QName(PackageNamespace(""), "_-3j"), 1
+
+     getlocal1
+     getproperty         Multiname("scroll_right_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "CLICK")
+     jump                L86
+
+     ; 0xC2
+     ; 0x02
+     ; 0xD2
+     ; 0xC2
+     ; 0x02
+     ; 0x29
+     ; 0xA7
+     ; 0xA7
+L86:
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-9Q")
+     pushfalse
+     pushbyte            0
+     pushtrue
+     callpropvoid        Multiname("addEventListener", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 5
+
+     getlocal3
+     dup
+     iffalse             L98
+
+     pop
+     getlocal2
+     convert_b
+L98:
+     iftrue              L109
+
+     getlocal1
+     getproperty         Multiname("scroll_left_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+     getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+     getproperty         QName(PackageNamespace(""), "CLICK")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-9Q")
+     pushfalse
+     pushbyte            0
+     pushtrue
+     callpropvoid        Multiname("addEventListener", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 5
+
+L109:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o") type QName(PackageNamespace("_-Ft"), "_-BL") end
+  trait slot QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-RD") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt") type QName(PackageNamespace(""), "uint") value Integer(1) end
+  trait method QName(PackageNamespace(""), "_-3j")
+   method
+    refid "var:_-Py/instance/_-3j"
+    param QName(PackageNamespace(""), "uint")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal3
+
+      jump                L11
+
+      ; 0x1F
+      ; 0x92
+      ; 0x02
+      ; 0xC4
+      ; 0xC7
+      ; 0x1E
+      ; 0xB1
+L11:
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iffalse             L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iftrue              L41
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+
+      getlocal3
+      dup
+      iftrue              L40
+
+      pop
+      jump                L38
+
+      ; 0x08
+      ; 0x03
+      ; 0xAA
+      ; 0x94
+      ; 0x03
+      ; 0x92
+      ; 0x02
+      ; 0xC5
+      ; 0xD0
+L38:
+      getlocal1
+      convert_b
+L40:
+      iffalse             L44
+
+L41:
+      getlocal0
+      getlocal1
+      callpropvoid        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-J6"), 1
+
+L44:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getproperty         Multiname("scrollRect", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      jump                L58
+
+      ; 0x21
+      ; 0xD3
+      ; 0x93
+      ; 0x92
+      ; 0x02
+      ; 0x30
+      ; 0x08
+      ; 0x02
+L58:
+      setlocal2
+
+      getlocal3
+      iffalse             L76
+
+      getlocal2
+      getlocal1
+      decrement
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+      getproperty         QName(PackageNamespace(""), "width")
+      multiply
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal3
+      dup
+      iftrue              L75
+
+      pop
+      getlocal0
+      convert_b
+L75:
+      iffalse             L81
+
+L76:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlocal2
+      setproperty         Multiname("scrollRect", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+
+L81:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "page")
+   method
+    refid "var:_-Py/instance/page/getter"
+    returns QName(PackageNamespace(""), "uint")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-9Q")
+   method
+    refid "var:_-Py/instance/var:_-Py/instance/_-9Q"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x77
+      ; 0xD6
+      ; 0x97
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+L13:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iftrue              L71
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "currentTarget")
+      getproperty         Multiname("enabled", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      iffalse             L71
+
+      getlocal2
+      jump                L36
+
+      ; 0xC2
+      ; 0x02
+      ; 0x78
+      ; 0xC2
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L36:
+      dup
+      iffalse             L49
+
+      pop
+      getlocal2
+      jump                L48
+
+      ; 0xAB
+      ; 0xA3
+      ; 0xD2
+      ; 0x87
+      ; 0x92
+      ; 0x02
+      ; 0xA2
+L48:
+      convert_b
+L49:
+      iftrue              L71
+
+      getlocal0
+      getlocal3
+      iffalse             L60
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "currentTarget")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("scroll_right_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      equals
+      iffalse             L69
+
+L60:
+      pushbyte            1
+      getlocal3
+      dup
+      iftrue              L67
+
+      pop
+      getlocal3
+      convert_b
+L67:
+      iffalse             L70
+
+      jump                L70
+
+L69:
+      pushbyte            -1
+L70:
+      callpropvoid        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-33"), 1
+
+L71:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-33")
+   method
+    refid "var:_-Py/instance/var:_-Py/instance/_-33"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 9
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L13
+
+      ; 0x08
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0xD6
+      ; 0xC3
+      ; 0x02
+      ; 0x82
+      ; 0xA3
+L13:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+      getlocal1
+      add
+      initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+
+      getlocal2
+      iffalse             L48
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+      getlocal2
+      dup
+      iftrue              L32
+
+      pop
+      getlocal2
+      convert_b
+L32:
+      iffalse             L51
+
+      pushbyte            1
+      ifnlt               L49
+
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-RD")
+      initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+
+      jump                L48
+
+      ; 0x08
+      ; 0x02
+      ; 0x85
+      ; 0xC4
+      ; 0xAD
+      ; 0x23
+      ; 0xC2
+      ; 0x02
+L48:
+      jump                L66
+
+L49:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+L51:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-RD")
+      ifngt               L66
+
+      getlocal3
+      dup
+      iffalse             L60
+
+      pop
+      getlocal0
+      convert_b
+L60:
+      iftrue              L98
+
+      getlocal0
+      pushbyte            1
+      initproperty        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+
+      getlocal3
+      iftrue              L94
+
+L66:
+      getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+      jump                L75
+
+      ; 0x75
+      ; 0x92
+      ; 0x02
+      ; 0x23
+      ; 0xD7
+      ; 0xD2
+      ; 0xD6
+L75:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      pushdouble          0.3
+      pushstring          "scrollRect"
+      pushstring          "x"
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+      decrement
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+      getproperty         QName(PackageNamespace(""), "width")
+      multiply
+      newobject           1
+      pushstring          "ease"
+      getlex              QName(PackageNamespace("_-o"), "_-6e")
+      getproperty         QName(PackageNamespace(""), "easeInOut")
+      newobject           2
+      callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+L94:
+      getlocal0
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-Mt")
+      callpropvoid        QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-J6"), 1
+
+L98:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-J6")
+   method
+    refid "var:_-Py/instance/var:_-Py/instance/_-J6"
+    param QName(PackageNamespace(""), "uint")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L13
+
+      ; 0x21
+      ; 0x1E
+      ; 0xC3
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x1C
+L13:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iftrue              L52
+
+      getlocal0
+      jump                L29
+
+      ; 0x29
+      ; 0xD6
+      ; 0x94
+      ; 0x02
+      ; 0xB3
+      ; 0x92
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+L29:
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("scroll_left_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlocal1
+      pushbyte            1
+      greaterthan
+      setproperty         Multiname("enabled", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+
+      getlocal2
+      iffalse             L52
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("scroll_right_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlocal1
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-RD")
+      lessthan
+      setproperty         Multiname("enabled", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+
+      getlocal2
+      iffalse             L52
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("page_indicator_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlocal1
+      callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 1
+
+L52:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "destroy")
+   method
+    refid "var:_-Py/instance/destroy"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x70
+      ; 0x76
+      ; 0xD1
+      ; 0x93
+      ; 0xA6
+      ; 0x93
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      dup
+      iftrue              L26
+
+      jump                L23
+
+      ; 0xAC
+      ; 0xA7
+      ; 0xAE
+      ; 0x87
+      ; 0x75
+      ; 0x75
+L23:
+      pop
+      getlocal1
+      convert_b
+L26:
+      iffalse             L45
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("scroll_right_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-9Q")
+      callpropvoid        Multiname("removeEventListener", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 2
+
+      getlocal2
+      iftrue              L45
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("scroll_left_btn", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-9Q")
+      callpropvoid        Multiname("removeEventListener", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 2
+
+L45:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-L7")
+   method
+    refid "var:_-Py/instance/_-L7"
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 5
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0xA4
+      ; 0xA2
+      ; 0xA9
+      ; 0xC2
+      ; 0x02
+      ; 0x27
+      ; 0x94
+      ; 0x02
+L12:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iftrue              L22
+
+      pop
+      getlocal2
+      convert_b
+L22:
+      iffalse             L74
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "container")
+      getproperty         Multiname("content_mc", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")])
+      getlocal2
+      callpropvoid        Multiname("addChild", [PrivateNamespace("*", "var:_-Py/instance#0"), PrivateNamespace("*", "var:_-Py/instance#1"), PackageNamespace(""), PackageNamespace("var"), PackageInternalNs("var"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-I"), StaticProtectedNs("_-I")]), 1
+
+      getlocal3
+      jump                L39
+
+      ; 0x73
+      ; 0xA3
+      ; 0x74
+      ; 0x92
+      ; 0x02
+      ; 0x94
+      ; 0x03
+      ; 0x08
+      ; 0x02
+L39:
+      dup
+      iffalse             L44
+
+      pop
+      getlocal0
+      convert_b
+L44:
+      iftrue              L74
+
+      getlocal2
+      getlocal1
+      decrement
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+      jump                L58
+
+      ; 0x94
+      ; 0x03
+      ; 0xD3
+      ; 0x75
+      ; 0x20
+      ; 0x1F
+      ; 0xA6
+L58:
+      getproperty         QName(PackageNamespace(""), "width")
+      multiply
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+      getproperty         QName(PackageNamespace(""), "width")
+      pushdouble          0.5
+      multiply
+      add
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal            4
+      dup
+      iftrue              L73
+
+      pop
+      getlocal1
+      convert_b
+L73:
+      iffalse             L81
+
+L74:
+      getlocal2
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "var:_-Py/instance#0"), "_-4o")
+      getproperty         QName(PackageNamespace(""), "height")
+      pushdouble          0.5
+      multiply
+      setproperty         QName(PackageNamespace(""), "y")
+
+L81:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "var:_-Py/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

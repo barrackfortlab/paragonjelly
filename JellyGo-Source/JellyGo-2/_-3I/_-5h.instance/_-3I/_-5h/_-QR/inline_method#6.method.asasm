@@ -1,0 +1,87 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#6"
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ body
+  maxstack 3
+  localcount 2
+  initscopedepth 6
+  maxscopedepth 7
+  code
+   newactivation
+   dup
+   setlocal1
+
+   pushscope
+
+   getscopeobject      0
+   pushnull
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             1
+
+   getscopeobject      0
+   pushnull
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             2
+
+   getscopeobject      0
+   pushnull
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             3
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "add_jellies"
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#3"
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#4"
+   callpropvoid        QName(PackageNamespace(""), "_-Aw"), 2
+
+   getscopeobject      0
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#0"
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             1
+
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "onLabCharging")
+   getscopeobject      0
+   getslot             1
+   callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+   getscopeobject      0
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#1"
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             2
+
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "onLabLoaded")
+   getscopeobject      0
+   getslot             2
+   callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+   getscopeobject      0
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#2"
+   coerce              QName(PackageNamespace(""), "Function")
+   setslot             3
+
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "onLabUnloaded")
+   getscopeobject      0
+   getslot             3
+   callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+   getlex              QName(PackageInternalNs("_-3I"), "game")
+   getproperty         QName(PackageNamespace(""), "weaponUsed")
+   newfunction         "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#5"
+   callpropvoid        QName(PackageNamespace(""), "add"), 1
+
+   returnvoid
+  end ; code
+  trait slot QName(PackageInternalNs("_-3I"), "whileCharging") slotid 1 type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PackageInternalNs("_-3I"), "onLoaded") slotid 2 type QName(PackageNamespace(""), "Function") end
+  trait slot QName(PackageInternalNs("_-3I"), "onUnloaded") slotid 3 type QName(PackageNamespace(""), "Function") end
+ end ; body
+end ; method

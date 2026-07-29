@@ -1,0 +1,219 @@
+class
+ refid "_-6O:_-8P"
+ instance QName(PackageNamespace("_-6O"), "_-8P")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Jf")
+  iinit
+   refid "_-6O:_-8P/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x73
+     ; 0x1F
+     ; 0xD7
+     ; 0xA4
+     ; 0x82
+     ; 0x78
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L20
+
+     pop
+     getlocal2
+     convert_b
+L20:
+     iffalse             L23
+
+     getlocal0
+     constructsuper      0
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-6O:_-8P/class/init"
+  body
+   maxstack 7
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xA0
+    ; 0x85
+    ; 0xD6
+    ; 0x70
+    ; 0x23
+    ; 0x2A
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "_-68")
+    pushstring          "house"
+    initproperty        QName(PackageNamespace(""), "_-68")
+
+    getlocal1
+    dup
+    iftrue              L22
+
+    pop
+    getlocal1
+    convert_b
+L22:
+    iffalse             L63
+
+    findproperty        QName(PackageNamespace(""), "_-IS")
+    jump                L31
+
+    ; 0x23
+    ; 0x74
+    ; 0x97
+    ; 0x85
+    ; 0x93
+    ; 0x82
+L31:
+    pushstring          "barracks"
+    initproperty        QName(PackageNamespace(""), "_-IS")
+
+    findproperty        QName(PackageNamespace(""), "_-Oy")
+    pushstring          "fort"
+    initproperty        QName(PackageNamespace(""), "_-Oy")
+
+    findproperty        QName(PackageNamespace(""), "_-KZ")
+    pushstring          "lab"
+    initproperty        QName(PackageNamespace(""), "_-KZ")
+
+    jump                L46
+
+    ; 0xC5
+    ; 0x30
+    ; 0xC4
+    ; 0x74
+    ; 0xD0
+    ; 0xD6
+L46:
+    findproperty        QName(PackageNamespace(""), "_-Dn")
+    pushstring          "boss"
+    initproperty        QName(PackageNamespace(""), "_-Dn")
+
+    findproperty        QName(PackageNamespace(""), "_-H3")
+    getlex              QName(PackageNamespace(""), "_-68")
+    getlex              QName(PackageNamespace(""), "_-IS")
+    getlex              QName(PackageNamespace(""), "_-Oy")
+    getlex              QName(PackageNamespace(""), "_-KZ")
+    newarray            4
+    initproperty        QName(PackageNamespace(""), "_-H3")
+
+    getlocal1
+    dup
+    iftrue              L62
+
+    pop
+    getlocal1
+    convert_b
+L62:
+    iffalse             L69
+
+L63:
+    findproperty        QName(PackageNamespace(""), "_-s")
+    getlex              QName(PackageNamespace(""), "_-IS")
+    getlex              QName(PackageNamespace(""), "_-Oy")
+    getlex              QName(PackageNamespace(""), "_-KZ")
+    newarray            3
+    initproperty        QName(PackageNamespace(""), "_-s")
+
+L69:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-68") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("house") end
+ trait const QName(PackageNamespace(""), "_-IS") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("barracks") end
+ trait const QName(PackageNamespace(""), "_-Oy") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("fort") end
+ trait const QName(PackageNamespace(""), "_-KZ") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("lab") end
+ trait const QName(PackageNamespace(""), "_-Dn") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("boss") end
+ trait const QName(PackageNamespace(""), "_-H3") slotid 6 type QName(PackageNamespace(""), "Array") end
+ trait const QName(PackageNamespace(""), "_-s") slotid 7 type QName(PackageNamespace(""), "Array") end
+ trait method QName(PackageNamespace(""), "_-QO") flag FINAL dispid 3
+  method
+   refid "_-6O:_-8P/class/_-QO"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L11
+
+     ; 0xD2
+     ; 0xAB
+     ; 0x21
+     ; 0x92
+     ; 0x02
+     ; 0x07
+     ; 0x26
+L11:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace(""), "_-H3")
+     getlocal1
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+     pushbyte            -1
+     equals
+     getlocal3
+     dup
+     iftrue              L26
+
+     pop
+     getlocal1
+     convert_b
+L26:
+     iffalse             L28
+
+     not
+L28:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

@@ -1,0 +1,142 @@
+class
+ refid "_-3:_-EZ"
+ instance QName(PackageNamespace("_-3"), "_-EZ")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Ba")
+  iinit
+   refid "_-3:_-EZ/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional Double(nan)
+   optional False()
+   optional False()
+   body
+    maxstack 6
+    localcount 7
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xD3
+     ; 0x97
+     ; 0x90
+     ; 0x94
+     ; 0x04
+     ; 0xAC
+     ; 0x92
+     ; 0x05
+L12:
+     setlocal            5
+
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     getlocal            6
+     iffalse             L25
+
+     getlocal0
+     getlocal1
+     getlocal3
+     getlocal            4
+     constructsuper      3
+
+     getlocal            6
+     iffalse             L28
+
+L25:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "time")
+
+L28:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "time") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageNamespace(""), "clone") flag OVERRIDE
+   method
+    refid "_-3:_-EZ/instance/clone"
+    returns QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 7
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-3"), "_-EZ")
+      jump                L10
+
+      ; 0xC0
+      ; 0x2A
+      ; 0x95
+      ; 0x77
+      ; 0xA9
+      ; 0xAF
+L10:
+      getlex              QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "time")
+      getlex              QName(PackageNamespace(""), "bubbles")
+      getlex              QName(PackageNamespace(""), "cancelable")
+      constructprop       QName(PackageNamespace("_-3"), "_-EZ"), 4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-3:_-EZ/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xA6
+    ; 0xC7
+    ; 0xA0
+    ; 0xB3
+    ; 0x87
+    ; 0xB0
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iftrue              L18
+
+    findproperty        QName(PackageNamespace(""), "UPDATE")
+    pushstring          "update"
+    setproperty         QName(PackageNamespace(""), "UPDATE")
+
+L18:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PackageNamespace(""), "UPDATE") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("update") end
+end ; class

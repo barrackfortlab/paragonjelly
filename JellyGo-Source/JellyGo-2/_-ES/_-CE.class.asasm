@@ -1,0 +1,49 @@
+class
+ refid "_-ES:_-CE"
+ instance QName(PackageNamespace("_-ES"), "_-CE")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-ES:_-CE/instance/init"
+  end ; method
+  trait getter QName(Namespace("_-NF"), "priority")
+   method
+    refid "_-ES:_-CE/instance/_-NF:priority/getter"
+    returns QName(PackageNamespace(""), "int")
+   end ; method
+  end ; trait
+  trait setter QName(Namespace("_-NF"), "priority")
+   method
+    refid "_-ES:_-CE/instance/_-NF:priority/setter"
+    param QName(PackageNamespace(""), "int")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-NF"), "addedToEmitter")
+   method
+    refid "_-ES:_-CE/instance/_-NF:addedToEmitter"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-NF"), "removedFromEmitter")
+   method
+    refid "_-ES:_-CE/instance/_-NF:removedFromEmitter"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-ES:_-CE/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

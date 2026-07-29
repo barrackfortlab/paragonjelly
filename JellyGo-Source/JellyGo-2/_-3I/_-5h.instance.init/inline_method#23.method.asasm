@@ -1,0 +1,22 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#23"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "houses")
+   pushbyte            2
+   callproperty        QName(PackageNamespace(""), "getByIndex"), 1
+   findpropstrict      QName(PackageNamespace("flash.events"), "MouseEvent")
+   getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+   getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+   constructprop       QName(PackageNamespace("flash.events"), "MouseEvent"), 1
+   callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

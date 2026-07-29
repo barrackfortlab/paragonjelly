@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-ES:_-CE/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-CE", [PackageNamespace("_-ES")])
+    pushnull
+    newclass            "_-ES:_-CE"
+    initproperty        QName(PackageNamespace("_-ES"), "_-CE")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-ES"), "_-CE")
+  #include "_-CE.class.asasm"
+ end ; trait
+end ; script

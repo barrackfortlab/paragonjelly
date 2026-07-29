@@ -1,0 +1,42 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#4"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 7
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "create_"
+   getlex              QName(PackageInternalNs("_-3I"), "weapon")
+   add
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   findpropstrict      QName(PackageNamespace("flash.events"), "MouseEvent")
+   getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+   getproperty         QName(PackageNamespace(""), "ROLL_OVER")
+   constructprop       QName(PackageNamespace("flash.events"), "MouseEvent"), 1
+   callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+   getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "player")
+   getproperty         QName(PackageNamespace(""), "_-H6")
+   getlex              QName(PackageInternalNs("_-3I"), "weapon")
+   pushstring          "_btn"
+   add
+   getproperty         MultinameL([PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushdouble          0.4
+   pushstring          "glowFilter"
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "GLOW")
+   pushstring          "repeat"
+   pushbyte            3
+   newobject           2
+   callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

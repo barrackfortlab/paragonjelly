@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-Al:_-SR/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-SR", [PackageNamespace("_-Al")])
+    pushnull
+    newclass            "_-Al:_-SR"
+    initproperty        QName(PackageNamespace("_-Al"), "_-SR")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Al"), "_-SR")
+  #include "_-SR.class.asasm"
+ end ; trait
+end ; script

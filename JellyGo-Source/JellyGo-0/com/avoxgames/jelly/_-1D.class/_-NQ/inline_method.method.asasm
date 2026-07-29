@@ -1,0 +1,26 @@
+method
+ refid "com.avoxgames.jelly:_-1D/class/_-NQ/inline_method"
+ param QName(PackageNamespace("flash.events"), "MouseEvent")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 4
+  localcount 3
+  initscopedepth 10
+  maxscopedepth 10
+  code
+   pushstring          "http://www.games1.com/?utm_medium=brandedgames_external&utm_campaign=JellyGo!&utm_source=host&utm_content="
+   coerce_a
+   setlocal2
+
+   findpropstrict      QName(PackageNamespace("flash.net"), "navigateToURL")
+   findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+   getlocal2
+   getlex              QName(PackageInternalNs("com.avoxgames.jelly"), "from")
+   add
+   constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 1
+   callpropvoid        QName(PackageNamespace("flash.net"), "navigateToURL"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

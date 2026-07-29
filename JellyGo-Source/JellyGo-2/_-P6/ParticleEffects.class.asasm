@@ -1,0 +1,686 @@
+class
+ refid "_-P6:ParticleEffects"
+ instance QName(PackageNamespace("_-P6"), "ParticleEffects")
+  extends QName(PackageNamespace("flash.display"), "Sprite")
+  implements Multiname("_-5H", [PackageNamespace("_-Gj")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-4e")
+  iinit
+   refid "_-P6:ParticleEffects/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 9
+    maxscopedepth 10
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xAC
+     ; 0x90
+     ; 0x77
+     ; 0x64
+     ; 0x91
+     ; 0x64
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     dup
+     iftrue              L19
+
+     pop
+     getlocal0
+     convert_b
+L19:
+     iffalse             L49
+
+     getlocal0
+     jump                L28
+
+     ; 0xC1
+     ; 0xAC
+     ; 0xAD
+     ; 0x87
+     ; 0x1D
+     ; 0x57
+L28:
+     constructsuper      0
+
+     getlocal2
+     iftrue              L49
+
+     getlocal0
+     jump                L39
+
+     ; 0x57
+     ; 0x64
+     ; 0xAF
+     ; 0xC0
+     ; 0xC6
+     ; 0x20
+L39:
+     findpropstrict      QName(PackageNamespace("_-Gf"), "_-OD")
+     constructprop       QName(PackageNamespace("_-Gf"), "_-OD"), 0
+     initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+
+     getlocal2
+     dup
+     iffalse             L48
+
+     pop
+     getlocal0
+     convert_b
+L48:
+     iftrue              L60
+
+L49:
+     findpropstrict      QName(PackageNamespace(""), "addChild")
+     getlocal0
+     getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+     callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+     getlocal2
+     dup
+     iffalse             L59
+
+     pop
+     getlocal1
+     convert_b
+L59:
+     iftrue              L62
+
+L60:
+     getlocal0
+     callpropvoid        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-6i"), 0
+
+L62:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27") type QName(PackageNamespace("_-Gf"), "_-OD") end
+  trait slot QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst") type QName(PackageNamespace("_-B1"), "_-Kv") end
+  trait slot QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2") type QName(PackageNamespace("_-5X"), "_-65") end
+  trait slot QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-Az") type QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer") end
+  trait method QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-6i")
+   method
+    refid "_-P6:ParticleEffects/instance/_-P6:ParticleEffects/instance/_-6i"
+    returns QName(PackageNamespace("_-B1"), "_-Kv")
+    body
+     maxstack 8
+     localcount 3
+     initscopedepth 9
+     maxscopedepth 10
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x30
+      ; 0x30
+      ; 0x07
+      ; 0xA8
+      ; 0xD0
+      ; 0x64
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("_-B1"), "_-Kv")
+      constructprop       QName(PackageNamespace("_-B1"), "_-Kv"), 0
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("_-5X"), "_-65")
+      findpropstrict      QName(PackageNamespace("flash.geom"), "Point")
+      constructprop       QName(PackageNamespace("flash.geom"), "Point"), 0
+      constructprop       QName(PackageNamespace("_-5X"), "_-65"), 1
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+
+      getlocal0
+      findpropstrict      QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer")
+      pushbyte            0
+      constructprop       QName(PrivateNamespace("*", "_-P6:ParticleEffects"), "ParticleColorInitializer"), 1
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-Az")
+
+      getlocal1
+      dup
+      iftrue              L34
+
+      pop
+      getlocal0
+      convert_b
+L34:
+      iffalse             L137
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      findpropstrict      QName(PackageNamespace("_-E9"), "_-FB")
+      pushbyte            0
+      constructprop       QName(PackageNamespace("_-E9"), "_-FB"), 1
+      setproperty         QName(PackageNamespace(""), "counter")
+
+      getlocal2
+      dup
+      iffalse             L47
+
+      pop
+      getlocal0
+      convert_b
+L47:
+      iftrue              L101
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal1
+      dup
+      iftrue              L56
+
+      pop
+      getlocal2
+      convert_b
+L56:
+      iffalse             L146
+
+      findpropstrict      QName(PackageNamespace("_-F2"), "_-Ik")
+      pushdouble          0.8
+      pushbyte            1
+      constructprop       QName(PackageNamespace("_-F2"), "_-Ik"), 2
+      callpropvoid        QName(PackageNamespace(""), "addInitializer"), 1
+
+      getlocal1
+      iffalse             L117
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      jump                L73
+
+      ; 0xD6
+      ; 0xAB
+      ; 0xA9
+      ; 0x75
+      ; 0x07
+      ; 0xAE
+L73:
+      getlocal2
+      dup
+      iffalse             L79
+
+      pop
+      getlocal2
+      convert_b
+L79:
+      iftrue              L146
+
+      findpropstrict      QName(PackageNamespace("_-DD"), "_-QC")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+      constructprop       QName(PackageNamespace("_-DD"), "_-QC"), 1
+      callpropvoid        QName(PackageNamespace(""), "addInitializer"), 1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      findpropstrict      QName(PackageNamespace("_-F2"), "_-QH")
+      getlex              QName(PackageNamespace(""), "break")
+      pushnull
+      pushtrue
+      pushbyte            10
+      constructprop       QName(PackageNamespace("_-F2"), "_-QH"), 4
+      callpropvoid        QName(PackageNamespace(""), "addInitializer"), 1
+
+      getlocal1
+      dup
+      iftrue              L100
+
+      pop
+      getlocal0
+      convert_b
+L100:
+      iffalse             L108
+
+L101:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal2
+      iftrue              L133
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-Az")
+      callpropvoid        QName(PackageNamespace(""), "addInitializer"), 1
+
+L108:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal1
+      iffalse             L153
+
+      findpropstrict      QName(PackageNamespace("_-Qm"), "_-B6")
+      constructprop       QName(PackageNamespace("_-Qm"), "_-B6"), 0
+      callpropvoid        QName(PackageNamespace(""), "addAction"), 1
+
+      getlocal1
+      iffalse             L131
+
+L117:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      findpropstrict      QName(PackageNamespace("_-QZ"), "_-KI")
+      getlex              QName(PackageNamespace("_-JE"), "_-Cy")
+      getproperty         QName(PackageNamespace(""), "easeIn")
+      constructprop       QName(PackageNamespace("_-QZ"), "_-KI"), 1
+      jump                L130
+
+      ; 0xA5
+      ; 0xC0
+      ; 0xA3
+      ; 0x57
+      ; 0xA7
+      ; 0x64
+L130:
+      callpropvoid        QName(PackageNamespace(""), "addAction"), 1
+
+L131:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+L133:
+      findpropstrict      QName(PackageNamespace("_-Qm"), "_-A1")
+      pushbyte            60
+      constructprop       QName(PackageNamespace("_-Qm"), "_-A1"), 1
+      callpropvoid        QName(PackageNamespace(""), "addAction"), 1
+
+L137:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      findpropstrict      QName(PackageNamespace("_-Qm"), "_-Mw")
+      pushbyte            0
+      pushbyte            100
+      constructprop       QName(PackageNamespace("_-Qm"), "_-Mw"), 2
+      callpropvoid        QName(PackageNamespace(""), "addAction"), 1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+L146:
+      findpropstrict      QName(PackageNamespace("_-QZ"), "Fade")
+      pushbyte            1
+      pushbyte            0
+      constructprop       QName(PackageNamespace("_-QZ"), "Fade"), 2
+      callpropvoid        QName(PackageNamespace(""), "addAction"), 1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+L153:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-2m")
+   method
+    refid "_-P6:ParticleEffects/instance/_-2m"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "uint")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 9
+     initscopedepth 9
+     maxscopedepth 10
+     code
+      pushfalse
+      pushtrue
+      setlocal            7
+
+      jump                L14
+
+      ; 0x92
+      ; 0x06
+      ; 0x21
+      ; 0x75
+      ; 0x92
+      ; 0x06
+      ; 0x08
+      ; 0x07
+      ; 0x08
+      ; 0x07
+L14:
+      setlocal            8
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal            8
+      iftrue              L120
+
+      getproperty         QName(PackageNamespace(""), "counter")
+      getlex              QName(PackageNamespace("_-E9"), "_-FB")
+      astypelate
+      getlocal            4
+      setproperty         QName(PackageNamespace(""), "_-KX")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-Az")
+      getlocal3
+      setproperty         QName(PackageNamespace(""), "color")
+
+      getlocal            8
+      dup
+      iffalse             L36
+
+      pop
+      getlocal1
+      convert_b
+L36:
+      iftrue              L105
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+      getlocal            8
+      dup
+      iffalse             L45
+
+      pop
+      getlocal1
+      convert_b
+L45:
+      iftrue              L107
+
+      pushbyte            70
+      getlocal            7
+      iffalse             L61
+
+      getlocal            6
+      getlocal            7
+      iffalse             L62
+
+      multiply
+      getlocal            8
+      iftrue              L97
+
+      setproperty         QName(PackageNamespace(""), "_-AI")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+      getlocal            8
+      iftrue              L70
+
+      pushbyte            90
+L61:
+      getlocal            6
+L62:
+      multiply
+      getlocal            8
+      iftrue              L97
+
+      setproperty         QName(PackageNamespace(""), "_-So")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+      getlocal            8
+      iftrue              L107
+
+L70:
+      getlocal            5
+      getlocal            8
+      iftrue              L110
+
+      getlex              QName(PackageNamespace(""), "Math")
+      jump                L84
+
+      ; 0x93
+      ; 0x94
+      ; 0x06
+      ; 0x08
+      ; 0x05
+      ; 0xD3
+      ; 0x82
+      ; 0x92
+      ; 0x04
+L84:
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            5
+      divide
+      getlocal            8
+      dup
+      iffalse             L93
+
+      pop
+      getlocal3
+      convert_b
+L93:
+      iftrue              L114
+
+      subtract
+      getlocal            8
+      iftrue              L110
+
+L97:
+      setproperty         QName(PackageNamespace(""), "_-a")
+
+      getlocal            8
+      dup
+      iffalse             L104
+
+      pop
+      getlocal1
+      convert_b
+L104:
+      iftrue              L166
+
+L105:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+L107:
+      getlocal            5
+      getlocal            7
+      iffalse             L115
+
+L110:
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            5
+      divide
+L114:
+      add
+L115:
+      setproperty         QName(PackageNamespace(""), "_-Qk")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal            7
+      iffalse             L148
+
+L120:
+      getlocal1
+      getlocal            8
+      dup
+      iffalse             L127
+
+      pop
+      getlocal0
+      convert_b
+L127:
+      iftrue              L149
+
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      getlocal            8
+      dup
+      iffalse             L137
+
+      pop
+      getlocal1
+      convert_b
+L137:
+      iftrue              L152
+
+      jump                L148
+
+      ; 0xAF
+      ; 0xC3
+      ; 0x03
+      ; 0x08
+      ; 0x03
+      ; 0x63
+      ; 0x05
+      ; 0x1D
+      ; 0xA7
+L148:
+      getlocal2
+L149:
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+L152:
+      callpropvoid        QName(PackageNamespace(""), "start"), 0
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+      getlocal            8
+      dup
+      iffalse             L161
+
+      pop
+      getlocal3
+      convert_b
+L161:
+      iftrue              L168
+
+      getproperty         QName(PackageNamespace(""), "_-JJ")
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            0
+      ifne                L171
+
+L166:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+L168:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      callpropvoid        QName(PackageNamespace(""), "_-4O"), 1
+
+L171:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "destroy")
+   method
+    refid "_-P6:ParticleEffects/instance/destroy"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 9
+     maxscopedepth 10
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x20
+      ; 0xAC
+      ; 0xD7
+      ; 0x07
+      ; 0xAD
+      ; 0xA9
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal1
+      jump                L25
+
+      ; 0x20
+      ; 0xA7
+      ; 0xC0
+      ; 0xAB
+      ; 0x30
+      ; 0xA8
+L25:
+      iftrue              L37
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+      callpropvoid        QName(PackageNamespace(""), "_-5I"), 1
+
+      getlocal1
+      iftrue              L37
+
+      findpropstrict      QName(PackageNamespace(""), "removeChild")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+      callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+L37:
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "burst")
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-G2")
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-Az")
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-P6:ParticleEffects/instance"), "_-27")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-P6:ParticleEffects/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 8
+   maxscopedepth 9
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

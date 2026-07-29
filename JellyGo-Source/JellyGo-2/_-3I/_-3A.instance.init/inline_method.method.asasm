@@ -1,0 +1,20 @@
+method
+ refid "_-3I:_-3A/instance/init/inline_method"
+ param QName(PackageNamespace(""), "uint")
+ returns QName(PackageNamespace(""), "Boolean")
+ flag NEED_REST
+ body
+  maxstack 2
+  localcount 3
+  initscopedepth 12
+  maxscopedepth 12
+  code
+   getlocal1
+   getlex              QName(PackageNamespace("_-6O"), "_-4g")
+   getproperty         QName(PackageNamespace(""), "_-N7")
+   equals
+   not
+   returnvalue
+  end ; code
+ end ; body
+end ; method

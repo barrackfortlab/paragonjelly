@@ -1,0 +1,228 @@
+class
+ refid "_-23:TweenEvent"
+ instance QName(PackageNamespace("_-23"), "TweenEvent")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Sz")
+  iinit
+   refid "_-23:TweenEvent/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional False()
+   optional False()
+   body
+    maxstack 6
+    localcount 6
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L10
+
+     ; 0xD2
+     ; 0x97
+     ; 0x1D
+     ; 0xD2
+     ; 0xA5
+     ; 0x57
+L10:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal            5
+     iftrue              L20
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     constructsuper      3
+
+L20:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageNamespace(""), "clone") flag OVERRIDE
+   method
+    refid "_-23:TweenEvent/instance/clone"
+    returns QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 6
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-23"), "TweenEvent")
+      jump                L10
+
+      ; 0xB3
+      ; 0x26
+      ; 0xB0
+      ; 0xAA
+      ; 0xA7
+      ; 0xD6
+L10:
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "bubbles")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "cancelable")
+      constructprop       QName(PackageNamespace("_-23"), "TweenEvent"), 3
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-23:TweenEvent/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0xAF
+    ; 0xC5
+    ; 0x29
+    ; 0x90
+    ; 0xA9
+    ; 0xA0
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "VERSION")
+    pushdouble          1.1
+    initproperty        QName(PackageNamespace(""), "VERSION")
+
+    getlocal2
+    dup
+    iftrue              L23
+
+    pop
+    getlocal2
+    convert_b
+L23:
+    iffalse             L81
+
+    findproperty        QName(PackageNamespace(""), "_-G8")
+    pushstring          "start"
+    initproperty        QName(PackageNamespace(""), "_-G8")
+
+    getlocal1
+    dup
+    iffalse             L40
+
+    pop
+    getlocal0
+    jump                L39
+
+    ; 0xD6
+    ; 0x90
+    ; 0xAF
+    ; 0x21
+    ; 0x57
+    ; 0x76
+L39:
+    convert_b
+L40:
+    iftrue              L44
+
+    findproperty        QName(PackageNamespace(""), "UPDATE")
+    pushstring          "change"
+    initproperty        QName(PackageNamespace(""), "UPDATE")
+
+L44:
+    findproperty        QName(PackageNamespace(""), "COMPLETE")
+    pushstring          "complete"
+    initproperty        QName(PackageNamespace(""), "COMPLETE")
+
+    getlocal1
+    dup
+    iffalse             L53
+
+    pop
+    getlocal0
+    convert_b
+L53:
+    iftrue              L71
+
+    jump                L61
+
+    ; 0xA4
+    ; 0x1D
+    ; 0xB0
+    ; 0xC4
+    ; 0x23
+    ; 0xAA
+L61:
+    findproperty        QName(PackageNamespace(""), "_-Hx")
+    pushstring          "reverseComplete"
+    initproperty        QName(PackageNamespace(""), "_-Hx")
+
+    getlocal2
+    dup
+    iftrue              L70
+
+    pop
+    getlocal0
+    convert_b
+L70:
+    iffalse             L81
+
+L71:
+    findproperty        QName(PackageNamespace(""), "_-Le")
+    pushstring          "repeat"
+    initproperty        QName(PackageNamespace(""), "_-Le")
+
+    getlocal2
+    dup
+    iftrue              L80
+
+    pop
+    getlocal0
+    convert_b
+L80:
+    iffalse             L84
+
+L81:
+    findproperty        QName(PackageNamespace(""), "INIT")
+    pushstring          "init"
+    initproperty        QName(PackageNamespace(""), "INIT")
+
+L84:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "VERSION") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1.1) end
+ trait const QName(PackageNamespace(""), "_-G8") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("start") end
+ trait const QName(PackageNamespace(""), "UPDATE") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("change") end
+ trait const QName(PackageNamespace(""), "COMPLETE") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("complete") end
+ trait const QName(PackageNamespace(""), "_-Hx") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("reverseComplete") end
+ trait const QName(PackageNamespace(""), "_-Le") slotid 6 type QName(PackageNamespace(""), "String") value Utf8("repeat") end
+ trait const QName(PackageNamespace(""), "INIT") slotid 7 type QName(PackageNamespace(""), "String") value Utf8("init") end
+end ; class

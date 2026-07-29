@@ -1,0 +1,68 @@
+method
+ refid "_-3I:_-0K/instance/_-3I:_-0K/instance/_-J5/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "onLabUnloaded")
+   getlex              QName(PackageInternalNs("_-3I"), "chargingEnded")
+   callpropvoid        QName(PackageNamespace(""), "remove"), 1
+
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "onLabLoaded")
+   getlex              QName(PackageInternalNs("_-3I"), "chargingEnded")
+   callpropvoid        QName(PackageNamespace(""), "remove"), 1
+
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-0K/instance"), "weaponsCharging")
+   dup
+   setlocal2
+
+   getproperty         QName(PrivateNamespace("*", "_-3I:_-0K/instance"), "weaponsCharging")
+   decrement
+   setlocal3
+
+   getlocal2
+   getlocal3
+   setproperty         QName(PrivateNamespace("*", "_-3I:_-0K/instance"), "weaponsCharging")
+
+   kill                3
+   kill                2
+   getlex              QName(PrivateNamespace("*", "_-3I:_-0K/instance"), "weaponsCharging")
+   pushbyte            0
+   ifne                L26
+
+   getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+   getproperty         QName(PackageNamespace(""), "manager")
+   pushstring          "weapon.charging"
+   callpropvoid        QName(PackageNamespace(""), "_-Dy"), 1
+
+L26:
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "labState")
+   getlex              QName(PackageNamespace("_-3I"), "_-Aq")
+   getproperty         QName(PackageNamespace(""), "_-5f")
+   ifne                L36
+
+   getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+   getproperty         QName(PackageNamespace(""), "manager")
+   pushstring          "weapon.loaded"
+   callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+   jump                L40
+
+L36:
+   getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+   getproperty         QName(PackageNamespace(""), "manager")
+   pushstring          "weapon.unloaded"
+   callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+L40:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

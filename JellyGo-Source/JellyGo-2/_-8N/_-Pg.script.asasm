@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-8N:_-Pg/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-8N:_-Pg"
+    popscope
+    initproperty        QName(PackageNamespace("_-8N"), "_-Pg")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-8N"), "_-Pg") slotid 1
+  #include "_-Pg.class.asasm"
+ end ; trait
+end ; script

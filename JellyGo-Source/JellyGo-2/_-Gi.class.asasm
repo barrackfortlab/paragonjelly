@@ -1,0 +1,67 @@
+class
+ refid "_-Gi"
+ instance QName(PackageNamespace(""), "_-Gi")
+  extends QName(PackageNamespace("flash.media"), "Sound")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Gi")
+  iinit
+   refid "_-Gi/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x1E
+     ; 0xB1
+     ; 0x82
+     ; 0x28
+     ; 0x2B
+     ; 0xAF
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal2
+     convert_b
+L19:
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+L22:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-Gi/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,38 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#10"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "price_mc")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PackageInternalNs("_-3I"), "player")
+   getproperty         QName(PackageNamespace(""), "_-OZ")
+   callpropvoid        QName(PackageNamespace(""), "_-CV"), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   pushstring          "attack"
+   callpropvoid        Multiname("gotoAndStop", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")]), 1
+
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-C4")
+   callproperty        QName(ProtectedNamespace("_-6l"), "_-C4"), 0
+   getlex              QName(PackageInternalNs("_-3I"), "mc")
+   getproperty         Multiname("actions_mc", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   getproperty         Multiname("nextFrame", [PrivateNamespace("*", "_-3I:_-5h"), ProtectedNamespace("_-6l"), PackageNamespace(""), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-5h/instance"), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-6l")])
+   callpropvoid        QName(PackageNamespace(""), "_-Aw"), 2
+
+   findpropstrict      QName(ProtectedNamespace("_-6l"), "_-k")
+   callpropvoid        QName(ProtectedNamespace("_-6l"), "_-k"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

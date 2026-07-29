@@ -1,0 +1,25 @@
+method
+ refid "org.kaisergames.assets:_-HU/instance/init/inline_method#0"
+ param QName(PackageNamespace("flash.events"), "MouseEvent")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 4
+  localcount 2
+  initscopedepth 10
+  maxscopedepth 10
+  code
+   findpropstrict      QName(PackageNamespace("flash.net"), "navigateToURL")
+   findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+   pushstring          "http://www.games1.com/?utm_medium=brandedgames_external&utm_campaign="
+   getlex              QName(PackageInternalNs("org.kaisergames.assets"), "campaign")
+   add
+   pushstring          "&utm_source=host&utm_content=preloader"
+   add
+   constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 1
+   pushstring          "_new"
+   callpropvoid        QName(PackageNamespace("flash.net"), "navigateToURL"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

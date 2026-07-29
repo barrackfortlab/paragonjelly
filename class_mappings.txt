@@ -1,0 +1,1459 @@
+================================================================================
+JELLYGO CLASS MAPPING REPORT
+================================================================================
+
+
+================================================================================
+1. CLASS HIERARCHY
+================================================================================
+
+
+--- flash.display:MovieClip ---
+  IceParticle1
+    File: JellyGo-2/IceParticle1.class.asasm
+    Extends: flash.display:MovieClip
+  IceParticle2
+    File: JellyGo-2/IceParticle2.class.asasm
+    Extends: flash.display:MovieClip
+  IceParticle3
+    File: JellyGo-2/IceParticle3.class.asasm
+    Extends: flash.display:MovieClip
+  _-0F
+    File: JellyGo-2/_-0F.class.asasm
+    Extends: flash.display:MovieClip
+    _-0-
+      File: JellyGo-2/_-0-.class.asasm
+      Extends: _-0F
+    _-2u
+      File: JellyGo-2/_-2u.class.asasm
+      Extends: _-0F
+    _-8e
+      File: JellyGo-2/_-8e.class.asasm
+      Extends: _-0F
+    _-8p
+      File: JellyGo-2/_-8p.class.asasm
+      Extends: _-0F
+    _-A3
+      File: JellyGo-2/_-A3.class.asasm
+      Extends: _-0F
+    _-BV
+      File: JellyGo-2/_-BV.class.asasm
+      Extends: _-0F
+    _-OB
+      File: JellyGo-2/_-OB.class.asasm
+      Extends: _-0F
+  _-1M: in
+    File: JellyGo-2/_-1M/%20in.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-03
+    File: JellyGo-2/_-1M/_-03.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-0T
+    File: JellyGo-2/_-1M/_-0T.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-19
+    File: JellyGo-2/_-1M/_-19.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-3K
+    File: JellyGo-2/_-1M/_-3K.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-3X
+    File: JellyGo-2/_-1M/_-3X.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-4b
+    File: JellyGo-2/_-1M/_-4b.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-4k
+    File: JellyGo-2/_-1M/_-4k.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-4m
+    File: JellyGo-2/_-1M/_-4m.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-5w
+    File: JellyGo-2/_-1M/_-5w.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-6T
+    File: JellyGo-2/_-1M/_-6T.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-6Z
+    File: JellyGo-2/_-1M/_-6Z.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-6h
+    File: JellyGo-2/_-1M/_-6h.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-87
+    File: JellyGo-2/_-1M/_-87.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-9C
+    File: JellyGo-2/_-1M/_-9C.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-AG
+    File: JellyGo-2/_-1M/_-AG.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-AH
+    File: JellyGo-2/_-1M/_-AH.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-B-
+    File: JellyGo-2/_-1M/_-B-.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-B3
+    File: JellyGo-2/_-1M/_-B3.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-BZ
+    File: JellyGo-2/_-1M/_-BZ.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Ej
+    File: JellyGo-2/_-1M/_-Ej.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Et
+    File: JellyGo-2/_-1M/_-Et.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-F6
+    File: JellyGo-2/_-1M/_-F6.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-FI
+    File: JellyGo-2/_-1M/_-FI.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-FT
+    File: JellyGo-2/_-1M/_-FT.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-G-
+    File: JellyGo-2/_-1M/_-G-.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-G6
+    File: JellyGo-2/_-1M/_-G6.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-GF
+    File: JellyGo-2/_-1M/_-GF.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Gc
+    File: JellyGo-2/_-1M/_-Gc.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Hj
+    File: JellyGo-2/_-1M/_-Hj.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-IM
+    File: JellyGo-2/_-1M/_-IM.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-JX
+    File: JellyGo-2/_-1M/_-JX.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Jd
+    File: JellyGo-2/_-1M/_-Jd.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Jk
+    File: JellyGo-2/_-1M/_-Jk.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Jw
+    File: JellyGo-2/_-1M/_-Jw.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-K3
+    File: JellyGo-2/_-1M/_-K3.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-K8
+    File: JellyGo-2/_-1M/_-K8.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Kj
+    File: JellyGo-2/_-1M/_-Kj.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-NB
+    File: JellyGo-2/_-1M/_-NB.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-NR
+    File: JellyGo-2/_-1M/_-NR.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Ol
+    File: JellyGo-2/_-1M/_-Ol.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Ov
+    File: JellyGo-2/_-1M/_-Ov.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Oz
+    File: JellyGo-2/_-1M/_-Oz.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-P-
+    File: JellyGo-2/_-1M/_-P-.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Qa
+    File: JellyGo-2/_-1M/_-Qa.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-Qh
+    File: JellyGo-2/_-1M/_-Qh.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-S8
+    File: JellyGo-2/_-1M/_-S8.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:_-SP
+    File: JellyGo-2/_-1M/_-SP.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:for
+    File: JellyGo-2/_-1M/for.class.asasm
+    Extends: flash.display:MovieClip
+  _-1M:throw
+    File: JellyGo-2/_-1M/throw.class.asasm
+    Extends: flash.display:MovieClip
+  _-1X
+    File: JellyGo-2/_-1X.class.asasm
+    Extends: flash.display:MovieClip
+    _-5W
+      File: JellyGo-2/_-5W.class.asasm
+      Extends: _-1X
+    _-9s
+      File: JellyGo-2/_-9s_.class.asasm
+      Extends: _-1X
+    _-B5
+      File: JellyGo-2/_-B5.class.asasm
+      Extends: _-1X
+  _-1r:_-78
+    File: JellyGo-2/_-1r/_-78.class.asasm
+    Extends: flash.display:MovieClip
+  _-1r:_-81
+    File: JellyGo-2/_-1r/_-81.class.asasm
+    Extends: flash.display:MovieClip
+  _-1r:_-AX
+    File: JellyGo-2/_-1r/_-AX.class.asasm
+    Extends: flash.display:MovieClip
+  _-1r:_-EU
+    File: JellyGo-2/_-1r/_-EU.class.asasm
+    Extends: flash.display:MovieClip
+  _-1r:_-JY
+    File: JellyGo-2/_-1r/_-JY.class.asasm
+    Extends: flash.display:MovieClip
+  _-2T
+    File: JellyGo-2/_-2T.class.asasm
+    Extends: flash.display:MovieClip
+  _-38
+    File: JellyGo-2/_-38.class.asasm
+    Extends: flash.display:MovieClip
+  _-3M
+    File: JellyGo-2/_-3M.class.asasm
+    Extends: flash.display:MovieClip
+  _-3c
+    File: JellyGo-2/_-3c.class.asasm
+    Extends: flash.display:MovieClip
+  _-3i
+    File: JellyGo-2/_-3i_.class.asasm
+    Extends: flash.display:MovieClip
+    _-75
+      File: JellyGo-2/_-75.class.asasm
+      Extends: _-3i
+    _-Bn
+      File: JellyGo-2/_-Bn.class.asasm
+      Extends: _-3i
+    _-Da
+      File: JellyGo-2/_-Da.class.asasm
+      Extends: _-3i
+    _-Df
+      File: JellyGo-2/_-Df.class.asasm
+      Extends: _-3i
+    _-NV
+      File: JellyGo-2/_-NV.class.asasm
+      Extends: _-3i
+    _-PM
+      File: JellyGo-2/_-PM.class.asasm
+      Extends: _-3i
+    _-SX
+      File: JellyGo-2/_-SX.class.asasm
+      Extends: _-3i
+    _-Sc
+      File: JellyGo-2/_-Sc.class.asasm
+      Extends: _-3i
+    _-h
+      File: JellyGo-2/_-h_.class.asasm
+      Extends: _-3i
+    class
+      File: JellyGo-2/class.class.asasm
+      Extends: _-3i
+  _-4J
+    File: JellyGo-2/_-4J.class.asasm
+    Extends: flash.display:MovieClip
+  _-4U
+    File: JellyGo-2/_-4U.class.asasm
+    Extends: flash.display:MovieClip
+    var:_-Qz
+      File: JellyGo-2/var/_-Qz.class.asasm
+      Extends: _-4U
+  _-4V
+    File: JellyGo-2/_-4V.class.asasm
+    Extends: flash.display:MovieClip
+    _-2R
+      File: JellyGo-2/_-2R.class.asasm
+      Extends: _-4V
+    _-7c
+      File: JellyGo-2/_-7c.class.asasm
+      Extends: _-4V
+    _-7n
+      File: JellyGo-2/_-7n.class.asasm
+      Extends: _-4V
+    _-8M
+      File: JellyGo-2/_-8M.class.asasm
+      Extends: _-4V
+    _-9U
+      File: JellyGo-2/_-9U.class.asasm
+      Extends: _-4V
+    _-QT
+      File: JellyGo-2/_-QT.class.asasm
+      Extends: _-4V
+    _-Sf
+      File: JellyGo-2/_-Sf.class.asasm
+      Extends: _-4V
+    _-q
+      File: JellyGo-2/_-q.class.asasm
+      Extends: _-4V
+    import
+      File: JellyGo-2/import.class.asasm
+      Extends: _-4V
+  _-61
+    File: JellyGo-2/_-61.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I:_-3A
+      File: JellyGo-2/_-3I/_-3A.class.asasm
+      Extends: _-61
+  _-6z
+    File: JellyGo-2/_-6z.class.asasm
+    Extends: flash.display:MovieClip
+  _-9S
+    File: JellyGo-2/_-9S.class.asasm
+    Extends: flash.display:MovieClip
+  _-A5
+    File: JellyGo-2/_-A5.class.asasm
+    Extends: flash.display:MovieClip
+    var:_-Fo
+      File: JellyGo-2/var/_-Fo.class.asasm
+      Extends: _-A5
+  _-Af
+    File: JellyGo-2/_-Af.class.asasm
+    Extends: flash.display:MovieClip
+  _-Cl
+    File: JellyGo-2/_-Cl.class.asasm
+    Extends: flash.display:MovieClip
+  _-Cs
+    File: JellyGo-2/_-Cs.class.asasm
+    Extends: flash.display:MovieClip
+  _-DA
+    File: JellyGo-2/_-DA_.class.asasm
+    Extends: flash.display:MovieClip
+  _-Dv
+    File: JellyGo-2/_-Dv.class.asasm
+    Extends: flash.display:MovieClip
+  _-EO
+    File: JellyGo-2/_-EO.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I:_-1n
+      File: JellyGo-2/_-3I/_-1n.class.asasm
+      Extends: _-EO
+  _-Ei
+    File: JellyGo-2/_-Ei.class.asasm
+    Extends: flash.display:MovieClip
+  _-FG
+    File: JellyGo-2/_-FG.class.asasm
+    Extends: flash.display:MovieClip
+  _-Fx
+    File: JellyGo-2/_-Fx.class.asasm
+    Extends: flash.display:MovieClip
+  _-Gj:_-Ma
+    File: JellyGo-2/_-Gj/_-Ma.class.asasm
+    Extends: flash.display:MovieClip
+    _-FN:_-1J
+      File: JellyGo-2/_-FN/_-1J.class.asasm
+      Extends: _-Gj:_-Ma
+    _-FN:_-GJ
+      File: JellyGo-2/_-FN/_-GJ.class.asasm
+      Extends: _-Gj:_-Ma
+      _-3I:_-9-
+        File: JellyGo-2/_-3I/_-9-.class.asasm
+        Extends: _-FN:_-GJ
+      _-FN:_-0o
+        File: JellyGo-2/_-FN/_-0o.class.asasm
+        Extends: _-FN:_-GJ
+      _-FN:_-73
+        File: JellyGo-2/_-FN/_-73.class.asasm
+        Extends: _-FN:_-GJ
+      _-FN:_-II
+        File: JellyGo-2/_-FN/_-II.class.asasm
+        Extends: _-FN:_-GJ
+      _-FN:_-Oi
+        File: JellyGo-2/_-FN/_-Oi.class.asasm
+        Extends: _-FN:_-GJ
+  _-H
+    File: JellyGo-2/_-H.class.asasm
+    Extends: flash.display:MovieClip
+    _-G7
+      File: JellyGo-2/_-G7.class.asasm
+      Extends: _-H
+    _-GV
+      File: JellyGo-2/_-GV.class.asasm
+      Extends: _-H
+    _-PZ
+      File: JellyGo-2/_-PZ.class.asasm
+      Extends: _-H
+    _-Pk
+      File: JellyGo-2/_-Pk.class.asasm
+      Extends: _-H
+    _-RK
+      File: JellyGo-2/_-RK.class.asasm
+      Extends: _-H
+  _-HI
+    File: JellyGo-2/_-HI.class.asasm
+    Extends: flash.display:MovieClip
+  _-Hf
+    File: JellyGo-2/_-Hf.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I: for
+      File: JellyGo-2/_-3I/%20for.class.asasm
+      Extends: _-Hf
+  _-IL
+    File: JellyGo-2/_-IL.class.asasm
+    Extends: flash.display:MovieClip
+  _-JF
+    File: JellyGo-2/_-JF.class.asasm
+    Extends: flash.display:MovieClip
+    var:_-DM
+      File: JellyGo-2/var/_-DM.class.asasm
+      Extends: _-JF
+  _-K7
+    File: JellyGo-2/_-K7.class.asasm
+    Extends: flash.display:MovieClip
+  _-Kc
+    File: JellyGo-2/_-Kc.class.asasm
+    Extends: flash.display:MovieClip
+  _-Mr
+    File: JellyGo-2/_-Mr.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I:_-BA
+      File: JellyGo-2/_-3I/_-BA.class.asasm
+      Extends: _-Mr
+  _-Nm
+    File: JellyGo-2/_-Nm.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I:_-Pn
+      File: JellyGo-2/_-3I/_-Pn.class.asasm
+      Extends: _-Nm
+  _-PH
+    File: JellyGo-2/_-PH.class.asasm
+    Extends: flash.display:MovieClip
+  _-Pq
+    File: JellyGo-2/_-Pq.class.asasm
+    Extends: flash.display:MovieClip
+  _-Sm
+    File: JellyGo-2/_-Sm.class.asasm
+    Extends: flash.display:MovieClip
+  _-St
+    File: JellyGo-0/_-St.class.asasm
+    Extends: flash.display:MovieClip
+  _-U
+    File: JellyGo-2/_-U.class.asasm
+    Extends: flash.display:MovieClip
+    var:_-A
+      File: JellyGo-2/var/_-A.class.asasm
+      Extends: _-U
+  break
+    File: JellyGo-2/break.class.asasm
+    Extends: flash.display:MovieClip
+  com.avoxgames.jelly:Screenshots_mc
+    File: JellyGo-1/com/avoxgames/jelly/Screenshots_mc.class.asasm
+    Extends: flash.display:MovieClip
+  com.avoxgames.jelly:_-1D
+    File: JellyGo-0/com/avoxgames/jelly/_-1D.class.asasm
+    Extends: flash.display:MovieClip
+  else 
+    File: JellyGo-2/else%20.class.asasm
+    Extends: flash.display:MovieClip
+  get 
+    File: JellyGo-2/get%20.class.asasm
+    Extends: flash.display:MovieClip
+    _-3I:_-Aq
+      File: JellyGo-2/_-3I/_-Aq.class.asasm
+      Extends: get 
+
+--- flash.display:Sprite ---
+  _-Gj:_-Sv
+    File: JellyGo-2/_-Gj/_-Sv.class.asasm
+    Extends: flash.display:Sprite
+    com.avoxgames.jelly:Main
+      File: JellyGo-2/com/avoxgames/jelly/Main.class.asasm
+      Extends: _-Gj:_-Sv
+  _-NI:_-LH
+    File: JellyGo-0/_-NI/_-LH.class.asasm
+    Extends: flash.display:Sprite
+  _-O1:_-Se
+    File: JellyGo-2/_-O1/_-Se.class.asasm
+    Extends: flash.display:Sprite
+    _-Gf:_-OD
+      File: JellyGo-2/_-Gf/_-OD.class.asasm
+      Extends: _-O1:_-Se
+  _-P6:ParticleEffects
+    File: JellyGo-2/_-P6/ParticleEffects.class.asasm
+    Extends: flash.display:Sprite
+  _-P6:_-Sk
+    File: JellyGo-2/_-P6/_-Sk.class.asasm
+    Extends: flash.display:Sprite
+  _-Pe:_-1g
+    File: JellyGo-2/_-Pe/_-1g.class.asasm
+    Extends: flash.display:Sprite
+  final:_-IP
+    File: JellyGo-2/final/_-IP.class.asasm
+    Extends: flash.display:Sprite
+  org.kaisergames.assets:_-HU
+    File: JellyGo-2/org/kaisergames/assets/_-HU.class.asasm
+    Extends: flash.display:Sprite
+
+--- flash.events:EventDispatcher ---
+  _-2L:Animator
+    File: JellyGo-2/_-2L/Animator.class.asasm
+    Extends: flash.events:EventDispatcher
+  _-2n:_-ED
+    File: JellyGo-2/_-2n/_-ED.class.asasm
+    Extends: flash.events:EventDispatcher
+  _-Bw:_-I-
+    File: JellyGo-2/_-Bw/_-I-.class.asasm
+    Extends: flash.events:EventDispatcher
+  _-Bw:_-I7
+    File: JellyGo-2/_-Bw/_-I7.class.asasm
+    Extends: flash.events:EventDispatcher
+  _-Dt:_-8E
+    File: JellyGo-2/_-Dt/_-8E.class.asasm
+    Extends: flash.events:EventDispatcher
+    _-B1:_-Kv
+      File: JellyGo-2/_-B1/_-Kv.class.asasm
+      Extends: _-Dt:_-8E
+  fl.transitions:Transition
+    File: JellyGo-2/fl/transitions/Transition.class.asasm
+    Extends: flash.events:EventDispatcher
+    fl.transitions:Fade
+      File: JellyGo-2/fl/transitions/Fade.class.asasm
+      Extends: fl.transitions:Transition
+    fl.transitions:Iris
+      File: JellyGo-2/fl/transitions/Iris.class.asasm
+      Extends: fl.transitions:Transition
+  fl.transitions:TransitionManager
+    File: JellyGo-2/fl/transitions/TransitionManager.class.asasm
+    Extends: flash.events:EventDispatcher
+  fl.transitions:Tween
+    File: JellyGo-2/fl/transitions/Tween.class.asasm
+    Extends: flash.events:EventDispatcher
+
+--- Object ---
+  _-2L:Transition
+    File: JellyGo-2/_-2L/Transition.class.asasm
+    Extends: Object
+  _-2L:_-RS
+    File: JellyGo-2/_-2L/_-RS.class.asasm
+    Extends: Object
+    _-2L:_-OR
+      File: JellyGo-2/_-2L/_-OR.class.asasm
+      Extends: _-2L:_-RS
+  _-2P:_-8U
+    File: JellyGo-2/_-2P/_-8U.class.asasm
+    Extends: Object
+  _-2n:_-Ef
+    File: JellyGo-2/_-2n/_-Ef.class.asasm
+    Extends: Object
+  _-3I:_-0K
+    File: JellyGo-2/_-3I/_-0K.class.asasm
+    Extends: Object
+  _-3I:_-0w
+    File: JellyGo-2/_-3I/_-0w.class.asasm
+    Extends: Object
+  _-3I:_-5h
+    File: JellyGo-2/_-3I/_-5h.class.asasm
+    Extends: Object
+  _-3I:_-8L
+    File: JellyGo-2/_-3I/_-8L.class.asasm
+    Extends: Object
+  _-3I:_-8V
+    File: JellyGo-2/_-3I/_-8V.class.asasm
+    Extends: Object
+  _-3I:_-BG
+    File: JellyGo-2/_-3I/_-BG.class.asasm
+    Extends: Object
+  _-3I:_-DN
+    File: JellyGo-2/_-3I/_-DN.class.asasm
+    Extends: Object
+  _-3I:_-Ge
+    File: JellyGo-2/_-3I/_-Ge.class.asasm
+    Extends: Object
+  _-3I:_-IG
+    File: JellyGo-2/_-3I/_-IG.class.asasm
+    Extends: Object
+  _-3I:_-Ot
+    File: JellyGo-2/_-3I/_-Ot.class.asasm
+    Extends: Object
+  _-3I:case 
+    File: JellyGo-2/_-3I/case%20.class.asasm
+    Extends: Object
+    _-3I:_-4l
+      File: JellyGo-2/_-3I/_-4l.class.asasm
+      Extends: _-3I:case 
+    _-ND:_-48
+      File: JellyGo-2/_-ND/_-48.class.asasm
+      Extends: _-3I:case 
+      _-ND:_-0S
+        File: JellyGo-2/_-ND/_-0S.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-3Q
+        File: JellyGo-2/_-ND/_-3Q.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-50
+        File: JellyGo-2/_-ND/_-50.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-Ga
+        File: JellyGo-2/_-ND/_-Ga.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-Lf
+        File: JellyGo-2/_-ND/_-Lf.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-Qt
+        File: JellyGo-2/_-ND/_-Qt.class.asasm
+        Extends: _-ND:_-48
+      _-ND:_-Ry
+        File: JellyGo-2/_-ND/_-Ry.class.asasm
+        Extends: _-ND:_-48
+  _-3z:_-2z
+    File: JellyGo-2/_-3z/_-2z.class.asasm
+    Extends: Object
+  _-3z:_-Li
+    File: JellyGo-2/_-3z/_-Li.class.asasm
+    Extends: Object
+  _-3z:_-Mz
+    File: JellyGo-0/_-3z/_-Mz.class.asasm
+    Extends: Object
+  _-5L:_-6a
+    File: JellyGo-2/_-5L/_-6a.class.asasm
+    Extends: Object
+  _-5X:_-65
+    File: JellyGo-2/_-5X/_-65.class.asasm
+    Extends: Object
+  _-6O:_-0i
+    File: JellyGo-2/_-6O/_-0i.class.asasm
+    Extends: Object
+  _-6O:_-4g
+    File: JellyGo-2/_-6O/_-4g.class.asasm
+    Extends: Object
+  _-6O:_-8P
+    File: JellyGo-2/_-6O/_-8P.class.asasm
+    Extends: Object
+  _-6O:_-9q
+    File: JellyGo-2/_-6O/_-9q.class.asasm
+    Extends: Object
+  _-6O:_-Eg
+    File: JellyGo-2/_-6O/_-Eg.class.asasm
+    Extends: Object
+  _-6O:_-Ki
+    File: JellyGo-2/_-6O/_-Ki.class.asasm
+    Extends: Object
+  _-6V:_-BH
+    File: JellyGo-2/_-6V/_-BH.class.asasm
+    Extends: Object
+  _-6V:package
+    File: JellyGo-2/_-6V/package.class.asasm
+    Extends: Object
+    _-3z:_-5A
+      File: JellyGo-2/_-3z/_-5A.class.asasm
+      Extends: _-6V:package
+      _-3z:TweenMax
+        File: JellyGo-2/_-3z/TweenMax.class.asasm
+        Extends: _-3z:_-5A
+    _-6V:_-Pp
+      File: JellyGo-2/_-6V/_-Pp.class.asasm
+      Extends: _-6V:package
+      _-3z:_-Ai
+        File: JellyGo-2/_-3z/_-Ai.class.asasm
+        Extends: _-6V:_-Pp
+        _-3z:_-Qx
+          File: JellyGo-2/_-3z/_-Qx.class.asasm
+          Extends: _-3z:_-Ai
+  _-8N:_-Pg
+    File: JellyGo-2/_-8N/_-Pg.class.asasm
+    Extends: Object
+  _-At:_-BX
+    File: JellyGo-2/_-At/_-BX.class.asasm
+    Extends: Object
+  _-Db:_-9B
+    File: JellyGo-2/_-Db/_-9B.class.asasm
+    Extends: Object
+  _-E9:_-FB
+    File: JellyGo-2/_-E9/_-FB.class.asasm
+    Extends: Object
+  _-E9:_-Q1
+    File: JellyGo-2/_-E9/_-Q1.class.asasm
+    Extends: Object
+  _-F2:_-Bo
+    File: JellyGo-2/_-F2/_-Bo.class.asasm
+    Extends: Object
+    _-DD:_-QC
+      File: JellyGo-2/_-DD/_-QC.class.asasm
+      Extends: _-F2:_-Bo
+    _-F2:_-4Q
+      File: JellyGo-2/_-F2/_-4Q.class.asasm
+      Extends: _-F2:_-Bo
+      _-F2:_-QH
+        File: JellyGo-2/_-F2/_-QH.class.asasm
+        Extends: _-F2:_-4Q
+    _-F2:_-Ik
+      File: JellyGo-2/_-F2/_-Ik.class.asasm
+      Extends: _-F2:_-Bo
+  _-FN:_-9p
+    File: JellyGo-2/_-FN/_-9p.class.asasm
+    Extends: Object
+  _-Ft:EventListenerManager
+    File: JellyGo-2/_-Ft/EventListenerManager.class.asasm
+    Extends: Object
+  _-Ft:FrameListener
+    File: JellyGo-2/_-Ft/FrameListener.class.asasm
+    Extends: Object
+  _-Ft:Waiters
+    File: JellyGo-2/_-Ft/Waiters.class.asasm
+    Extends: Object
+  _-Ft:_-5s
+    File: JellyGo-2/_-Ft/_-5s.class.asasm
+    Extends: Object
+  _-Ft:_-BL
+    File: JellyGo-2/_-Ft/_-BL.class.asasm
+    Extends: Object
+  _-Ft:_-ER
+    File: JellyGo-2/_-Ft/_-ER.class.asasm
+    Extends: Object
+  _-Ft:_-GR
+    File: JellyGo-2/_-Ft/_-GR.class.asasm
+    Extends: Object
+  _-Ft:_-Mu
+    File: JellyGo-2/_-Ft/_-Mu.class.asasm
+    Extends: Object
+  _-Ft:_-O
+    File: JellyGo-2/_-Ft/_-O.class.asasm
+    Extends: Object
+  _-Ft:_-RU
+    File: JellyGo-2/_-Ft/_-RU.class.asasm
+    Extends: Object
+  _-HA:_-MB
+    File: JellyGo-2/_-HA/_-MB.class.asasm
+    Extends: Object
+  _-JE:Linear
+    File: JellyGo-2/_-JE/Linear.class.asasm
+    Extends: Object
+  _-JE:_-Cy
+    File: JellyGo-2/_-JE/_-Cy.class.asasm
+    Extends: Object
+  _-LN:_-5r
+    File: JellyGo-2/_-LN/_-5r.class.asasm
+    Extends: Object
+  _-LN:_-8D
+    File: JellyGo-2/_-LN/_-8D.class.asasm
+    Extends: Object
+  _-LN:_-Q4
+    File: JellyGo-2/_-LN/_-Q4.class.asasm
+    Extends: Object
+  _-LW:_-JW
+    File: JellyGo-2/_-LW/_-JW.class.asasm
+    Extends: Object
+    _-LW:_-Fb
+      File: JellyGo-2/_-LW/_-Fb.class.asasm
+      Extends: _-LW:_-JW
+  _-LW:_-K6
+    File: JellyGo-2/_-LW/_-K6.class.asasm
+    Extends: Object
+  _-LW:_-M2
+    File: JellyGo-2/_-LW/_-M2.class.asasm
+    Extends: Object
+  _-OC:_-6w
+    File: JellyGo-2/_-OC/_-6w.class.asasm
+    Extends: Object
+    _-At:_-4N
+      File: JellyGo-2/_-At/_-4N.class.asasm
+      Extends: _-OC:_-6w
+  _-OV
+    File: JellyGo-2/_-OV.class.asasm
+    Extends: Object
+  _-PO:_-Lg
+    File: JellyGo-2/_-PO/_-Lg.class.asasm
+    Extends: Object
+    _-PO: get
+      File: JellyGo-2/_-PO/%20get.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:BezierPlugin
+      File: JellyGo-2/_-PO/BezierPlugin.class.asasm
+      Extends: _-PO:_-Lg
+      _-PO:_-HS
+        File: JellyGo-2/_-PO/_-HS.class.asasm
+        Extends: _-PO:BezierPlugin
+    _-PO:EndArrayPlugin
+      File: JellyGo-2/_-PO/EndArrayPlugin.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:HexColorsPlugin
+      File: JellyGo-2/_-PO/HexColorsPlugin.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:_-0Y
+      File: JellyGo-2/_-PO/_-0Y.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:_-AL
+      File: JellyGo-2/_-PO/_-AL.class.asasm
+      Extends: _-PO:_-Lg
+      _-PO:_-6y
+        File: JellyGo-2/_-PO/_-6y.class.asasm
+        Extends: _-PO:_-AL
+      _-PO:_-7U
+        File: JellyGo-2/_-PO/_-7U.class.asasm
+        Extends: _-PO:_-AL
+      _-PO:_-F0
+        File: JellyGo-2/_-PO/_-F0.class.asasm
+        Extends: _-PO:_-AL
+      _-PO:_-Jh
+        File: JellyGo-2/_-PO/_-Jh.class.asasm
+        Extends: _-PO:_-AL
+      _-PO:_-Lb
+        File: JellyGo-2/_-PO/_-Lb.class.asasm
+        Extends: _-PO:_-AL
+    _-PO:_-DR
+      File: JellyGo-2/_-PO/_-DR.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:_-Hb
+      File: JellyGo-2/_-PO/_-Hb.class.asasm
+      Extends: _-PO:_-Lg
+      _-PO:_-Dr
+        File: JellyGo-2/_-PO/_-Dr_.class.asasm
+        Extends: _-PO:_-Hb
+      _-PO:_-Js
+        File: JellyGo-2/_-PO/_-Js.class.asasm
+        Extends: _-PO:_-Hb
+    _-PO:_-Ne
+      File: JellyGo-2/_-PO/_-Ne.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:_-O3
+      File: JellyGo-2/_-PO/_-O3.class.asasm
+      Extends: _-PO:_-Lg
+    _-PO:_-PA
+      File: JellyGo-2/_-PO/_-PA.class.asasm
+      Extends: _-PO:_-Lg
+      _-PO:_-NL
+        File: JellyGo-2/_-PO/_-NL.class.asasm
+        Extends: _-PO:_-PA
+    _-PO:_-Rl
+      File: JellyGo-2/_-PO/_-Rl.class.asasm
+      Extends: _-PO:_-Lg
+  _-QZ:_-6K
+    File: JellyGo-2/_-QZ/_-6K.class.asasm
+    Extends: Object
+    _-QZ:Fade
+      File: JellyGo-2/_-QZ/Fade.class.asasm
+      Extends: _-QZ:_-6K
+    _-QZ:_-KI
+      File: JellyGo-2/_-QZ/_-KI.class.asasm
+      Extends: _-QZ:_-6K
+    _-Qm:_-A1
+      File: JellyGo-2/_-Qm/_-A1.class.asasm
+      Extends: _-QZ:_-6K
+    _-Qm:_-B6
+      File: JellyGo-2/_-Qm/_-B6.class.asasm
+      Extends: _-QZ:_-6K
+    _-Qm:_-Mw
+      File: JellyGo-2/_-Qm/_-Mw.class.asasm
+      Extends: _-QZ:_-6K
+  _-RP:FGSLogger
+    File: JellyGo-0/_-RP/FGSLogger.class.asasm
+    Extends: Object
+  _-RP:_-Ec
+    File: JellyGo-0/_-RP/_-Ec.class.asasm
+    Extends: Object
+  _-RP:_-Hg
+    File: JellyGo-0/_-RP/_-Hg.class.asasm
+    Extends: Object
+  _-RP:_-Ml
+    File: JellyGo-0/_-RP/_-Ml.class.asasm
+    Extends: Object
+  _-RP:_-Qc
+    File: JellyGo-0/_-RP/_-Qc.class.asasm
+    Extends: Object
+  _-RP:_-Qo
+    File: JellyGo-0/_-RP/_-Qo.class.asasm
+    Extends: Object
+  _-Sx:null 
+    File: JellyGo-2/_-Sx_/null%20.class.asasm
+    Extends: Object
+  _-o:Linear
+    File: JellyGo-2/_-o/Linear.class.asasm
+    Extends: Object
+  _-o:_-6e
+    File: JellyGo-0/_-o/_-6e.class.asasm
+    Extends: Object
+  _-o:_-7d
+    File: JellyGo-2/_-o/_-7d.class.asasm
+    Extends: Object
+  _-o:_-CF
+    File: JellyGo-0/_-o/_-CF.class.asasm
+    Extends: Object
+  _-o:_-NU
+    File: JellyGo-2/_-o/_-NU.class.asasm
+    Extends: Object
+  com.avoxgames.jelly:_-Ia
+    File: JellyGo-2/com/avoxgames/jelly/_-Ia.class.asasm
+    Extends: Object
+  fl.motion.easing:Linear
+    File: JellyGo-2/fl/motion/easing/Linear.class.asasm
+    Extends: Object
+  mx.utils:NameUtil
+    File: JellyGo-2/mx/utils/NameUtil.class.asasm
+    Extends: Object
+  var:_-Py
+    File: JellyGo-2/var/_-Py.class.asasm
+    Extends: Object
+  var:_-R1
+    File: JellyGo-2/var/_-R1.class.asasm
+    Extends: Object
+
+--- Orphan Classes (no known parent) ---
+   do -> extends flash.media:Sound
+   each -> extends flash.media:Sound
+  _-0C -> extends flash.media:Sound
+  _-0P:_-GK
+  _-1G -> extends flash.media:Sound
+  _-23:TweenEvent -> extends flash.events:Event
+  _-2C -> extends flash.media:Sound
+  _-2L:_-Lu
+  _-2f -> extends flash.media:Sound
+  _-2h -> extends flash.media:Sound
+  _-32 -> extends flash.media:Sound
+  _-3:_-EZ -> extends flash.events:Event
+  _-3:_-HC -> extends flash.events:Event
+  _-3:_-P2 -> extends flash.events:Event
+  _-3I:_-G4 -> extends mx.core:ByteArrayAsset
+  _-3I:_-R7 -> extends flash.display:Shape
+  _-3I:_-RL -> extends flash.display:Shape
+  _-3a -> extends flash.media:Sound
+  _-4n -> extends flash.media:Sound
+  _-4p -> extends flash.media:Sound
+  _-4t -> extends flash.media:Sound
+  _-59 -> extends flash.media:Sound
+  _-5E -> extends flash.media:Sound
+  _-5X:_-LL
+  _-5d -> extends flash.media:Sound
+  _-63 -> extends flash.media:Sound
+  _-6t -> extends flash.media:Sound
+  _-7 -> extends flash.media:Sound
+  _-71 -> extends flash.media:Sound
+  _-7S -> extends flash.media:Sound
+  _-9M -> extends flash.media:Sound
+  _-A6 -> extends flash.media:Sound
+  _-Ag -> extends flash.media:Sound
+  _-Al:_-SR
+  _-Bw:SoundManagerEvent -> extends flash.events:Event
+  _-DQ -> extends flash.media:Sound
+  _-E9:_-OO
+  _-EK -> extends flash.media:Sound
+  _-ES:_-CE
+  _-F -> extends flash.media:Sound
+  _-F2:_-0N
+  _-FW -> extends flash.media:Sound
+  _-Gi -> extends flash.media:Sound
+  _-Gj:_-3Y
+  _-Gj:_-5H
+  _-Gy:_-Ax -> extends flash.events:Event
+  _-HD -> extends flash.media:Sound
+  _-JH -> extends flash.media:Sound
+  _-KB -> extends flash.media:Sound
+  _-KG -> extends flash.media:Sound
+  ... and 39 more
+
+
+================================================================================
+2. PACKAGE ORGANIZATION
+================================================================================
+
+
+Package: (default)
+  Classes: 126
+    -  do
+    -  each
+    - IceParticle1
+    - IceParticle2
+    - IceParticle3
+    - _-0-
+    - _-0C
+    - _-0F
+    - _-1G
+    - _-1X
+    ... and 116 more
+
+Package: _-0P
+  Classes: 1
+    - _-0P:_-GK
+
+Package: _-1M
+  Classes: 50
+    - _-1M: in
+    - _-1M:_-03
+    - _-1M:_-0T
+    - _-1M:_-19
+    - _-1M:_-3K
+    - _-1M:_-3X
+    - _-1M:_-4b
+    - _-1M:_-4k
+    - _-1M:_-4m
+    - _-1M:_-5w
+    ... and 40 more
+
+Package: _-1r
+  Classes: 5
+    - _-1r:_-78
+    - _-1r:_-81
+    - _-1r:_-AX
+    - _-1r:_-EU
+    - _-1r:_-JY
+
+Package: _-23
+  Classes: 1
+    - _-23:TweenEvent
+
+Package: _-2L
+  Classes: 5
+    - _-2L:Animator
+    - _-2L:Transition
+    - _-2L:_-Lu
+    - _-2L:_-OR
+    - _-2L:_-RS
+
+Package: _-2P
+  Classes: 1
+    - _-2P:_-8U
+
+Package: _-2n
+  Classes: 2
+    - _-2n:_-ED
+    - _-2n:_-Ef
+
+Package: _-3
+  Classes: 3
+    - _-3:_-EZ
+    - _-3:_-HC
+    - _-3:_-P2
+
+Package: _-3I
+  Classes: 22
+    - _-3I: for
+    - _-3I:_-0K
+    - _-3I:_-0w
+    - _-3I:_-1n
+    - _-3I:_-3A
+    - _-3I:_-4l
+    - _-3I:_-5h
+    - _-3I:_-8L
+    - _-3I:_-8V
+    - _-3I:_-9-
+    ... and 12 more
+
+Package: _-3z
+  Classes: 7
+    - _-3z:TweenMax
+    - _-3z:_-2z
+    - _-3z:_-5A
+    - _-3z:_-Ai
+    - _-3z:_-Li
+    - _-3z:_-Mz
+    - _-3z:_-Qx
+
+Package: _-5L
+  Classes: 1
+    - _-5L:_-6a
+
+Package: _-5X
+  Classes: 2
+    - _-5X:_-65
+    - _-5X:_-LL
+
+Package: _-6O
+  Classes: 6
+    - _-6O:_-0i
+    - _-6O:_-4g
+    - _-6O:_-8P
+    - _-6O:_-9q
+    - _-6O:_-Eg
+    - _-6O:_-Ki
+
+Package: _-6V
+  Classes: 3
+    - _-6V:_-BH
+    - _-6V:_-Pp
+    - _-6V:package
+
+Package: _-8N
+  Classes: 1
+    - _-8N:_-Pg
+
+Package: _-Al
+  Classes: 1
+    - _-Al:_-SR
+
+Package: _-At
+  Classes: 2
+    - _-At:_-4N
+    - _-At:_-BX
+
+Package: _-B1
+  Classes: 1
+    - _-B1:_-Kv
+
+Package: _-Bw
+  Classes: 3
+    - _-Bw:SoundManagerEvent
+    - _-Bw:_-I-
+    - _-Bw:_-I7
+
+Package: _-DD
+  Classes: 1
+    - _-DD:_-QC
+
+Package: _-Db
+  Classes: 1
+    - _-Db:_-9B
+
+Package: _-Dt
+  Classes: 1
+    - _-Dt:_-8E
+
+Package: _-E9
+  Classes: 3
+    - _-E9:_-FB
+    - _-E9:_-OO
+    - _-E9:_-Q1
+
+Package: _-ES
+  Classes: 1
+    - _-ES:_-CE
+
+Package: _-F2
+  Classes: 5
+    - _-F2:_-0N
+    - _-F2:_-4Q
+    - _-F2:_-Bo
+    - _-F2:_-Ik
+    - _-F2:_-QH
+
+Package: _-FN
+  Classes: 7
+    - _-FN:_-0o
+    - _-FN:_-1J
+    - _-FN:_-73
+    - _-FN:_-9p
+    - _-FN:_-GJ
+    - _-FN:_-II
+    - _-FN:_-Oi
+
+Package: _-Ft
+  Classes: 10
+    - _-Ft:EventListenerManager
+    - _-Ft:FrameListener
+    - _-Ft:Waiters
+    - _-Ft:_-5s
+    - _-Ft:_-BL
+    - _-Ft:_-ER
+    - _-Ft:_-GR
+    - _-Ft:_-Mu
+    - _-Ft:_-O
+    - _-Ft:_-RU
+
+Package: _-Gf
+  Classes: 1
+    - _-Gf:_-OD
+
+Package: _-Gj
+  Classes: 4
+    - _-Gj:_-3Y
+    - _-Gj:_-5H
+    - _-Gj:_-Ma
+    - _-Gj:_-Sv
+
+Package: _-Gy
+  Classes: 1
+    - _-Gy:_-Ax
+
+Package: _-HA
+  Classes: 1
+    - _-HA:_-MB
+
+Package: _-JE
+  Classes: 2
+    - _-JE:Linear
+    - _-JE:_-Cy
+
+Package: _-LN
+  Classes: 3
+    - _-LN:_-5r
+    - _-LN:_-8D
+    - _-LN:_-Q4
+
+Package: _-LW
+  Classes: 7
+    - _-LW:_-17
+    - _-LW:_-Fb
+    - _-LW:_-JW
+    - _-LW:_-K6
+    - _-LW:_-M2
+    - _-LW:_-S4
+    - _-LW:implements
+
+Package: _-ND
+  Classes: 8
+    - _-ND:_-0S
+    - _-ND:_-3Q
+    - _-ND:_-48
+    - _-ND:_-50
+    - _-ND:_-Ga
+    - _-ND:_-Lf
+    - _-ND:_-Qt
+    - _-ND:_-Ry
+
+Package: _-NI
+  Classes: 1
+    - _-NI:_-LH
+
+Package: _-O1
+  Classes: 2
+    - _-O1:_-13
+    - _-O1:_-Se
+
+Package: _-OC
+  Classes: 2
+    - _-OC:_-6w
+    - _-OC:_-BM
+
+Package: _-P6
+  Classes: 2
+    - _-P6:ParticleEffects
+    - _-P6:_-Sk
+
+Package: _-PO
+  Classes: 22
+    - _-PO: get
+    - _-PO:BezierPlugin
+    - _-PO:EndArrayPlugin
+    - _-PO:HexColorsPlugin
+    - _-PO:_-0Y
+    - _-PO:_-6y
+    - _-PO:_-7U
+    - _-PO:_-AL
+    - _-PO:_-DR
+    - _-PO:_-Dr
+    ... and 12 more
+
+Package: _-Pe
+  Classes: 1
+    - _-Pe:_-1g
+
+Package: _-QZ
+  Classes: 4
+    - _-QZ:Fade
+    - _-QZ:_-6K
+    - _-QZ:_-KI
+    - _-QZ:_-OI
+
+Package: _-Qm
+  Classes: 3
+    - _-Qm:_-A1
+    - _-Qm:_-B6
+    - _-Qm:_-Mw
+
+Package: _-RP
+  Classes: 8
+    - _-RP:FGSLogger
+    - _-RP:JSONParseError
+    - _-RP:_-Ec
+    - _-RP:_-Hg
+    - _-RP:_-MW
+    - _-RP:_-Ml
+    - _-RP:_-Qc
+    - _-RP:_-Qo
+
+Package: _-Sx
+  Classes: 1
+    - _-Sx:null 
+
+Package: _-o
+  Classes: 5
+    - _-o:Linear
+    - _-o:_-6e
+    - _-o:_-7d
+    - _-o:_-CF
+    - _-o:_-NU
+
+Package: com.avoxgames.jelly
+  Classes: 4
+    - com.avoxgames.jelly:Main
+    - com.avoxgames.jelly:Screenshots_mc
+    - com.avoxgames.jelly:_-1D
+    - com.avoxgames.jelly:_-Ia
+
+Package: final
+  Classes: 1
+    - final:_-IP
+
+Package: fl.motion.easing
+  Classes: 1
+    - fl.motion.easing:Linear
+
+Package: fl.transitions
+  Classes: 6
+    - fl.transitions:Fade
+    - fl.transitions:Iris
+    - fl.transitions:Transition
+    - fl.transitions:TransitionManager
+    - fl.transitions:Tween
+    - fl.transitions:TweenEvent
+
+Package: mx.core
+  Classes: 9
+    - mx.core:BitmapAsset
+    - mx.core:ByteArrayAsset
+    - mx.core:FlexBitmap
+    - mx.core:IAssetLayoutFeatures
+    - mx.core:IFlexAsset
+    - mx.core:IFlexDisplayObject
+    - mx.core:ILayoutDirectionElement
+    - mx.core:IRepeaterClient
+    - mx.core:SoundAsset
+
+Package: mx.utils
+  Classes: 1
+    - mx.utils:NameUtil
+
+Package: org.kaisergames.assets
+  Classes: 6
+    - org.kaisergames.assets:GamesOneLogo_left
+    - org.kaisergames.assets:GamesOneLogo_one
+    - org.kaisergames.assets:GamesOneLogo_right
+    - org.kaisergames.assets:GamesOneLogo_sound
+    - org.kaisergames.assets:_-3x
+    - org.kaisergames.assets:_-HU
+
+Package: var
+  Classes: 6
+    - var:_-A
+    - var:_-DM
+    - var:_-Fo
+    - var:_-Py
+    - var:_-Qz
+    - var:_-R1
+
+
+================================================================================
+3. KEY CLASS REFERENCES
+================================================================================
+
+Most Referenced Classes:
+  1. flash.media:Sound (50 references)
+  2. _-3I:_-Aq (29 references)
+  3. _-3z:_-5A (27 references)
+  4. _-OC:_-6w (21 references)
+  5. _-Dt:_-8E (21 references)
+  6. _-PO:_-Lg (19 references)
+  7. _-6O:_-8P (18 references)
+  8. _-3z:TweenMax (18 references)
+  9. _-3I:_-8V (17 references)
+  10. _-3I:_-IG (16 references)
+  11. __AS3__.vec:Vector (16 references)
+  12. flash.text:TextField (14 references)
+  13. flash.geom:Point (14 references)
+  14. _-6O:_-4g (14 references)
+  15. flash.geom:Rectangle (14 references)
+  16. _-3I:_-DN (13 references)
+  17. com.avoxgames.jelly:_-Ia (12 references)
+  18. _-LW:_-Fb (12 references)
+  19. _-3I:_-Ge (10 references)
+  20. _-3I:_-0w (10 references)
+  21. _-Gj:_-Ma (10 references)
+  22. _-At:_-4N (10 references)
+  23. _-Ft:_-GR (9 references)
+  24. _-6O:_-Eg (9 references)
+  25. _-ND:_-48 (9 references)
+  26. _-LN:_-8D (9 references)
+  27. _-3I:_-BA (8 references)
+  28. _-Ft:EventListenerManager (7 references)
+  29. _-6V:package (7 references)
+  30. _-6V:_-BH (7 references)
+
+
+================================================================================
+4. POTENTIALLY IMPORTANT CLASSES
+================================================================================
+
+Classes matching important patterns:
+
+Game-related classes:
+  - com.avoxgames.jelly:Main (extends _-Sv)
+    File: JellyGo-2/com/avoxgames/jelly/Main.class.asasm
+  - com.avoxgames.jelly:Screenshots_mc (extends MovieClip)
+    File: JellyGo-1/com/avoxgames/jelly/Screenshots_mc.class.asasm
+  - com.avoxgames.jelly:_-1D (extends MovieClip)
+    File: JellyGo-0/com/avoxgames/jelly/_-1D.class.asasm
+  - com.avoxgames.jelly:_-Ia (extends Object)
+    File: JellyGo-2/com/avoxgames/jelly/_-Ia.class.asasm
+  - org.kaisergames.assets:GamesOneLogo_left (extends BitmapAsset)
+    File: JellyGo-2/org/kaisergames/assets/GamesOneLogo_left.class.asasm
+  - org.kaisergames.assets:GamesOneLogo_one (extends BitmapAsset)
+    File: JellyGo-2/org/kaisergames/assets/GamesOneLogo_one.class.asasm
+  - org.kaisergames.assets:GamesOneLogo_right (extends BitmapAsset)
+    File: JellyGo-2/org/kaisergames/assets/GamesOneLogo_right.class.asasm
+  - org.kaisergames.assets:GamesOneLogo_sound (extends SoundAsset)
+    File: JellyGo-2/org/kaisergames/assets/GamesOneLogo_sound.class.asasm
+  - org.kaisergames.assets:_-3x
+    File: JellyGo-2/org/kaisergames/assets/_-3x.class.asasm
+  - org.kaisergames.assets:_-HU (extends Sprite)
+    File: JellyGo-2/org/kaisergames/assets/_-HU.class.asasm
+
+Gameplay classes:
+  - mx.core:IFlexDisplayObject
+    File: JellyGo-2/mx/core/IFlexDisplayObject.class.asasm
+
+Jelly-specific classes:
+  - com.avoxgames.jelly:Main (extends _-Sv)
+    File: JellyGo-2/com/avoxgames/jelly/Main.class.asasm
+  - com.avoxgames.jelly:Screenshots_mc (extends MovieClip)
+    File: JellyGo-1/com/avoxgames/jelly/Screenshots_mc.class.asasm
+  - com.avoxgames.jelly:_-1D (extends MovieClip)
+    File: JellyGo-0/com/avoxgames/jelly/_-1D.class.asasm
+  - com.avoxgames.jelly:_-Ia (extends Object)
+    File: JellyGo-2/com/avoxgames/jelly/_-Ia.class.asasm
+
+Screen/UI classes:
+  - com.avoxgames.jelly:Screenshots_mc (extends MovieClip)
+    File: JellyGo-1/com/avoxgames/jelly/Screenshots_mc.class.asasm
+
+Manager classes:
+  - _-Bw:SoundManagerEvent (extends Event)
+    File: JellyGo-2/_-Bw/SoundManagerEvent.class.asasm
+  - _-Ft:EventListenerManager (extends Object)
+    File: JellyGo-2/_-Ft/EventListenerManager.class.asasm
+  - fl.transitions:TransitionManager (extends EventDispatcher)
+    File: JellyGo-2/fl/transitions/TransitionManager.class.asasm
+
+
+
+================================================================================
+5. STATISTICS
+================================================================================
+
+Total Classes: 384
+Total Scripts: 384
+Total Standalone Methods: 33
+Unique Packages: 55
+
+Class Distribution by Parent:
+  flash.display:MovieClip: 101 subclasses
+  Object: 75 subclasses
+  flash.media:Sound: 48 subclasses
+  _-PO:_-Lg: 12 subclasses
+  _-3i: 10 subclasses
+  _-4V: 9 subclasses
+  flash.events:Event: 8 subclasses
+  flash.display:Sprite: 8 subclasses
+  flash.events:EventDispatcher: 8 subclasses
+  _-0F: 7 subclasses
+  _-ND:_-48: 7 subclasses
+  _-H: 5 subclasses
+  _-FN:_-GJ: 5 subclasses
+  _-QZ:_-6K: 5 subclasses
+  _-PO:_-AL: 5 subclasses
+  _-1X: 3 subclasses
+  _-F2:_-Bo: 3 subclasses
+  mx.core:BitmapAsset: 3 subclasses
+  _-3I:case : 2 subclasses
+  flash.display:Shape: 2 subclasses

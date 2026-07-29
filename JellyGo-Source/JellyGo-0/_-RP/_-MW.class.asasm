@@ -1,0 +1,417 @@
+class
+ refid "_-RP:_-MW"
+ instance QName(PackageNamespace("_-RP"), "_-MW")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-L")
+  iinit
+   refid "_-RP:_-MW/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional False()
+   optional False()
+   body
+    maxstack 10
+    localcount 9
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L14
+
+     ; 0xA1
+     ; 0xC3
+     ; 0x05
+     ; 0x94
+     ; 0x02
+     ; 0x94
+     ; 0x04
+     ; 0x76
+     ; 0xC2
+     ; 0x02
+L14:
+     setlocal            7
+
+     setlocal            8
+
+     pushfalse
+     pushtrue
+     getlocal            8
+     iffalse             L28
+
+     swap
+     getlocal            7
+     dup
+     iffalse             L27
+
+     pop
+     getlocal3
+     convert_b
+L27:
+     iftrue              L30
+
+L28:
+     newfunction         "_-RP:_-MW/instance/init/inline_method"
+     pop
+L30:
+     jump                L39
+
+     ; 0x20
+     ; 0xAB
+     ; 0xC3
+     ; 0x03
+     ; 0x27
+     ; 0xA0
+     ; 0xC2
+     ; 0x04
+L39:
+     setlocal            5
+
+     setlocal            6
+
+     getlocal0
+     jump                L51
+
+     ; 0xC2
+     ; 0x04
+     ; 0xC2
+     ; 0x03
+     ; 0x73
+     ; 0x1D
+     ; 0x1D
+     ; 0x1D
+L51:
+     pushscope
+
+     jump                L65
+
+     ; 0xC3
+     ; 0x03
+     ; 0xC2
+     ; 0x06
+     ; 0xC3
+     ; 0x06
+     ; 0x62
+     ; 0x04
+     ; 0xC2
+     ; 0x07
+     ; 0x92
+     ; 0x06
+L65:
+     getlocal            8
+     dup
+     iftrue              L71
+
+     pop
+     getlocal1
+     convert_b
+L71:
+     iffalse             L105
+
+     getlocal            6
+     getlocal            8
+     dup
+     iftrue              L79
+
+     pop
+     getlocal2
+     convert_b
+L79:
+     iffalse             L88
+
+     not
+     getlocal            7
+     dup
+     iffalse             L87
+
+     pop
+     getlocal0
+     convert_b
+L87:
+     iftrue              L113
+
+L88:
+     iftrue              L124
+
+     getlocal            8
+     dup
+     iftrue              L104
+
+     jump                L101
+
+     ; 0xD6
+     ; 0xA6
+     ; 0x94
+     ; 0x02
+     ; 0x94
+     ; 0x02
+     ; 0xC4
+     ; 0xD0
+L101:
+     pop
+     getlocal2
+     convert_b
+L104:
+     iffalse             L124
+
+L105:
+     getlocal0
+     getlocal1
+     getlocal3
+     getlocal            4
+     constructsuper      3
+
+     getlocal            7
+     iftrue              L121
+
+     getlocal            5
+L113:
+     iftrue              L124
+
+     getlocal            7
+     dup
+     iffalse             L120
+
+     pop
+     getlocal2
+     convert_b
+L120:
+     iftrue              L124
+
+L121:
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "data")
+
+L124:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "data") type QName(PackageNamespace(""), "Object") end
+  trait method QName(PackageNamespace(""), "clone") flag OVERRIDE
+   method
+    refid "_-RP:_-MW/instance/clone"
+    returns QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 8
+     localcount 3
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xC6
+      ; 0xA7
+      ; 0x26
+      ; 0xA1
+      ; 0xAA
+      ; 0x82
+L10:
+      setlocal2
+
+      getlocal0
+      getlocal1
+      dup
+      iftrue              L25
+
+      jump                L22
+
+      ; 0x73
+      ; 0x30
+      ; 0xAC
+      ; 0x1C
+      ; 0xAC
+      ; 0xC1
+L22:
+      pop
+      getlocal1
+      convert_b
+L25:
+      iffalse             L28
+
+      newfunction         "_-RP:_-MW/instance/clone/inline_method"
+      pop
+L28:
+      jump                L35
+
+      ; 0x28
+      ; 0xA6
+      ; 0x1F
+      ; 0xA0
+      ; 0xA3
+      ; 0xAC
+L35:
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-RP"), "_-MW")
+      getlex              QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "data")
+      getlex              QName(PackageNamespace(""), "bubbles")
+      getlex              QName(PackageNamespace(""), "cancelable")
+      constructprop       QName(PackageNamespace("_-RP"), "_-MW"), 4
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-RP:_-MW/class/init"
+  body
+   maxstack 8
+   localcount 5
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L16
+
+    ; 0x92
+    ; 0x03
+    ; 0xC3
+    ; 0x03
+    ; 0x94
+    ; 0x02
+    ; 0x08
+    ; 0x02
+    ; 0x08
+    ; 0x02
+    ; 0x92
+    ; 0x02
+L16:
+    setlocal3
+
+    setlocal            4
+
+    pushfalse
+    pushtrue
+    getlocal            4
+    dup
+    iftrue              L26
+
+    pop
+    getlocal0
+    convert_b
+L26:
+    iffalse             L37
+
+    swap
+    getlocal            4
+    dup
+    iftrue              L34
+
+    pop
+    getlocal0
+    convert_b
+L34:
+    iffalse             L37
+
+    newfunction         "_-RP:_-MW/class/init/inline_method"
+    pop
+L37:
+    jump                L55
+
+    ; 0xA6
+    ; 0xA3
+    ; 0xC6
+    ; 0xA6
+    ; 0x07
+    ; 0x93
+    ; 0x10
+    ; 0x07
+    ; 0x00
+    ; 0x00
+    ; 0x75
+    ; 0x92
+    ; 0x03
+    ; 0x97
+    ; 0xAB
+    ; 0xD3
+    ; 0x29
+L55:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal            4
+    iffalse             L94
+
+    getlocal1
+    getlocal3
+    dup
+    iffalse             L76
+
+    pop
+    jump                L74
+
+    ; 0xC3
+    ; 0x02
+    ; 0x28
+    ; 0xA6
+    ; 0x91
+    ; 0xA3
+    ; 0x23
+L74:
+    getlocal2
+    convert_b
+L76:
+    iftrue              L91
+
+    iftrue              L97
+
+    getlocal3
+    dup
+    iffalse             L84
+
+    pop
+    getlocal0
+    convert_b
+L84:
+    iftrue              L90
+
+    findproperty        QName(PackageNamespace(""), "_-MX")
+    pushstring          "isAllowedLinks"
+    initproperty        QName(PackageNamespace(""), "_-MX")
+
+    getlocal3
+    iftrue              L97
+
+L90:
+    getlocal1
+L91:
+    iftrue              L97
+
+    getlocal3
+    iftrue              L97
+
+L94:
+    findproperty        QName(PackageNamespace(""), "_-CK")
+    pushstring          "isRunningLocal"
+    initproperty        QName(PackageNamespace(""), "_-CK")
+
+L97:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-MX") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("isAllowedLinks") end
+ trait const QName(PackageNamespace(""), "_-CK") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("isRunningLocal") end
+end ; class

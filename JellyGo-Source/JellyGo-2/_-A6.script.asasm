@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "_-A6/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "EventDispatcher")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.media"), "Sound")
+    newclass            "_-A6"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace(""), "_-A6")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace(""), "_-A6") slotid 1
+  #include "_-A6.class.asasm"
+ end ; trait
+end ; script

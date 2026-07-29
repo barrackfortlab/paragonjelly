@@ -1,0 +1,17 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-QR/inline_method#3"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "n")
+   getlex              QName(PackageInternalNs("_-3I"), "price")
+   greaterequals
+   returnvalue
+  end ; code
+ end ; body
+end ; method

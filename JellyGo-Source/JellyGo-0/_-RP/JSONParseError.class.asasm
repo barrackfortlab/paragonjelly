@@ -1,0 +1,295 @@
+class
+ refid "_-RP:JSONParseError"
+ instance QName(PackageNamespace("_-RP"), "JSONParseError")
+  extends QName(PackageNamespace(""), "Error")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-1e")
+  iinit
+   refid "_-RP:JSONParseError/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "int")
+   param QName(PackageNamespace(""), "String")
+   flag HAS_OPTIONAL
+   optional Utf8("")
+   optional Integer(0)
+   optional Utf8("")
+   body
+    maxstack 8
+    localcount 8
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L13
+
+     ; 0x94
+     ; 0x03
+     ; 0xC2
+     ; 0x02
+     ; 0x30
+     ; 0x29
+     ; 0x94
+     ; 0x02
+     ; 0xC6
+L13:
+     setlocal            6
+
+     setlocal            7
+
+     pushfalse
+     pushtrue
+     getlocal            7
+     iffalse             L27
+
+     swap
+     getlocal            7
+     dup
+     iftrue              L26
+
+     pop
+     getlocal0
+     convert_b
+L26:
+     iffalse             L29
+
+L27:
+     newfunction         "_-RP:JSONParseError/instance/init/inline_method"
+     pop
+L29:
+     jump                L41
+
+     ; 0xC3
+     ; 0x04
+     ; 0x08
+     ; 0x04
+     ; 0x92
+     ; 0x04
+     ; 0x92
+     ; 0x03
+     ; 0xD6
+     ; 0xC2
+     ; 0x02
+L41:
+     setlocal            4
+
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     getlocal            7
+     dup
+     iftrue              L52
+
+     pop
+     getlocal3
+     convert_b
+L52:
+     iffalse             L134
+
+     iftrue              L135
+
+     getlocal            6
+     dup
+     iffalse             L68
+
+     pop
+     jump                L66
+
+     ; 0x1D
+     ; 0x21
+     ; 0x74
+     ; 0x08
+     ; 0x05
+     ; 0x57
+     ; 0xB1
+L66:
+     getlocal1
+     convert_b
+L68:
+     iftrue              L138
+
+     jump                L78
+
+     ; 0x23
+     ; 0xC3
+     ; 0x04
+     ; 0xD2
+     ; 0xC2
+     ; 0x03
+     ; 0xA1
+     ; 0xD6
+L78:
+     getlocal0
+     getlocal1
+     jump                L90
+
+     ; 0x08
+     ; 0x04
+     ; 0xD6
+     ; 0x92
+     ; 0x02
+     ; 0xA3
+     ; 0x08
+     ; 0x02
+     ; 0xAA
+L90:
+     constructsuper      1
+
+     getlocal            5
+     getlocal            6
+     dup
+     iffalse             L98
+
+     pop
+     getlocal0
+     convert_b
+L98:
+     iftrue              L124
+
+     not
+     getlocal            7
+     iffalse             L134
+
+     iftrue              L138
+
+     findproperty        QName(PackageNamespace(""), "name")
+     pushstring          "JSONParseError"
+     jump                L115
+
+     ; 0x94
+     ; 0x06
+     ; 0xAC
+     ; 0x96
+     ; 0xC2
+     ; 0x04
+     ; 0x87
+     ; 0x08
+     ; 0x04
+L115:
+     initproperty        QName(PackageNamespace(""), "name")
+
+     getlocal            5
+     getlocal            6
+     dup
+     iffalse             L123
+
+     pop
+     getlocal0
+     convert_b
+L123:
+     iftrue              L134
+
+L124:
+     not
+     getlocal            7
+     iffalse             L134
+
+     iftrue              L138
+
+     getlocal            7
+     iffalse             L133
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-4d")
+
+L133:
+     getlocal            4
+L134:
+     iftrue              L138
+
+L135:
+     getlocal0
+     getlocal3
+     initproperty        QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-Kz")
+
+L138:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-4d") type QName(PackageNamespace(""), "int") end
+  trait getter QName(PackageNamespace(""), "location")
+   method
+    refid "_-RP:JSONParseError/instance/location/getter"
+    returns QName(PackageNamespace(""), "int")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-4d")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-Kz") type QName(PackageNamespace(""), "String") end
+  trait getter QName(PackageNamespace(""), "text")
+   method
+    refid "_-RP:JSONParseError/instance/text/getter"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-RP:JSONParseError/instance"), "_-Kz")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-RP:JSONParseError/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x26
+    ; 0x85
+    ; 0x1D
+    ; 0xAF
+    ; 0xAC
+    ; 0x20
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    returnvoid
+
+    ; 0x40
+    ; 0x99
+    ; 0x02
+    ; 0x29
+   end ; code
+  end ; body
+ end ; method
+end ; class

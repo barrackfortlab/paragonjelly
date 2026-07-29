@@ -1,0 +1,37 @@
+script
+ sinit
+  refid "_-3I:_-G4/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-G4", [PackageNamespace("_-3I")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.utils"), "ByteArray")
+    pushscope
+
+    getlex              QName(PackageNamespace("mx.core"), "ByteArrayAsset")
+    pushscope
+
+    getlex              QName(PackageNamespace("mx.core"), "ByteArrayAsset")
+    newclass            "_-3I:_-G4"
+    popscope
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-3I"), "_-G4")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-3I"), "_-G4")
+  #include "_-G4.class.asasm"
+ end ; trait
+end ; script

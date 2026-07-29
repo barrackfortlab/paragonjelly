@@ -1,0 +1,26 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#22"
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ body
+  maxstack 3
+  localcount 2
+  initscopedepth 6
+  maxscopedepth 7
+  code
+   newactivation
+   dup
+   setlocal1
+
+   pushscope
+
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   newfunction         "_-3I:_-5h/instance/init/inline_method#21"
+   pushshort           10000
+   callpropvoid        QName(PackageNamespace(""), "setTimeout"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

@@ -1,0 +1,685 @@
+class
+ refid "_-Ft:EventListenerManager"
+ instance QName(PackageNamespace("_-Ft"), "EventListenerManager")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-RF")
+  iinit
+   refid "_-Ft:EventListenerManager/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xC5
+     ; 0x73
+     ; 0x97
+     ; 0x85
+     ; 0xAB
+     ; 0x70
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     jump                L20
+
+     ; 0xA9
+     ; 0x26
+     ; 0xA5
+     ; 0x30
+     ; 0xA4
+     ; 0x20
+L20:
+     getlocal2
+     dup
+     iffalse             L26
+
+     pop
+     getlocal1
+     convert_b
+L26:
+     iftrue              L39
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iffalse             L35
+
+     pop
+     getlocal2
+     convert_b
+L35:
+     iftrue              L39
+
+     getlocal0
+     newarray            0
+     initproperty        QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+
+L39:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq") type QName(PackageNamespace(""), "Array") end
+  trait method QName(PackageNamespace(""), "add")
+   method
+    refid "_-Ft:EventListenerManager/instance/add"
+    param QName(PackageNamespace("flash.events"), "IEventDispatcher")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 6
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L14
+
+      ; 0x94
+      ; 0x04
+      ; 0xC7
+      ; 0x95
+      ; 0x94
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x03
+L14:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iftrue              L23
+
+      pop
+      getlocal1
+      convert_b
+L23:
+      iffalse             L32
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+      findpropstrict      QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      getlocal1
+      getlocal2
+      getlocal3
+      constructprop       QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener"), 3
+      callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "push"), 1
+
+L32:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "addOnce")
+   method
+    refid "_-Ft:EventListenerManager/instance/addOnce"
+    param QName(PackageNamespace("flash.events"), "IEventDispatcher")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    flag NEED_ACTIVATION
+    body
+     maxstack 5
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 7
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L11
+
+      ; 0x97
+      ; 0x26
+      ; 0x93
+      ; 0x26
+      ; 0xA1
+      ; 0xC3
+      ; 0x02
+L11:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      newactivation
+      dup
+      setlocal            4
+
+      pushscope
+
+      getscopeobject      1
+      getlocal            5
+      dup
+      iftrue              L25
+
+      pop
+      getlocal0
+      convert_b
+L25:
+      iffalse             L74
+
+      getlocal1
+      jump                L37
+
+      ; 0xB0
+      ; 0x57
+      ; 0xD0
+      ; 0x92
+      ; 0x02
+      ; 0xC3
+      ; 0x03
+      ; 0xC2
+      ; 0x05
+L37:
+      setslot             1
+
+      getlocal            6
+      iftrue              L56
+
+      getscopeobject      1
+      getlocal            6
+      iftrue              L74
+
+      getlocal2
+      setslot             2
+
+      getlocal            5
+      iffalse             L73
+
+      jump                L56
+
+      ; 0xC4
+      ; 0xC3
+      ; 0x03
+      ; 0xC4
+      ; 0xD7
+      ; 0x87
+      ; 0x94
+      ; 0x05
+L56:
+      getscopeobject      1
+      getlocal            6
+      dup
+      iffalse             L63
+
+      pop
+      getlocal0
+      convert_b
+L63:
+      iftrue              L74
+
+      getlocal3
+      setslot             3
+
+      getlocal            6
+      dup
+      iffalse             L72
+
+      pop
+      getlocal2
+      convert_b
+L72:
+      iftrue              L79
+
+L73:
+      getscopeobject      1
+L74:
+      getslot             1
+      getscopeobject      1
+      getslot             2
+      newfunction         "_-Ft:EventListenerManager/instance/addOnce/inline_method"
+      callpropvoid        QName(Namespace("flash.events:IEventDispatcher"), "addEventListener"), 2
+
+L79:
+      returnvoid
+     end ; code
+     trait slot QName(PackageInternalNs("_-Ft"), "obj") slotid 1 type QName(PackageNamespace("flash.events"), "IEventDispatcher") end
+     trait slot QName(PackageInternalNs("_-Ft"), "type") slotid 2 type QName(PackageNamespace(""), "String") end
+     trait slot QName(PackageInternalNs("_-Ft"), "listener") slotid 3 type QName(PackageNamespace(""), "Function") end
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "remove")
+   method
+    refid "_-Ft:EventListenerManager/instance/remove"
+    param QName(PackageNamespace("flash.events"), "IEventDispatcher")
+    param QName(PackageNamespace(""), "String")
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 9
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0x94
+      ; 0x04
+      ; 0xC2
+      ; 0x05
+      ; 0x77
+      ; 0x63
+      ; 0x05
+      ; 0x63
+      ; 0x05
+      ; 0xAB
+L14:
+      setlocal            7
+
+      setlocal            8
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      setlocal            4
+
+      pushbyte            0
+      setlocal            5
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+      coerce_a
+      setlocal            6
+
+      jump                L107
+
+L28:
+      label
+      getlocal            6
+      getlocal            5
+      nextvalue
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      dup
+      setlocal            4
+
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal1
+      equals
+      getlocal            8
+      iffalse             L61
+
+      dup
+      getlocal            8
+      dup
+      iftrue              L57
+
+      pop
+      jump                L55
+
+      ; 0x85
+      ; 0x78
+      ; 0x62
+      ; 0x07
+      ; 0x63
+      ; 0x07
+      ; 0xB0
+      ; 0x62
+      ; 0x05
+L55:
+      getlocal3
+      convert_b
+L57:
+      iffalse             L76
+
+      iffalse             L75
+
+      getlocal            8
+      iffalse             L75
+
+L61:
+      pop
+      getlocal            7
+      dup
+      iffalse             L68
+
+      pop
+      getlocal3
+      convert_b
+L68:
+      iftrue              L106
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "type")
+      getlocal2
+      equals
+      getlocal            8
+      iffalse             L100
+
+L75:
+      dup
+L76:
+      iffalse             L100
+
+      getlocal            8
+      iffalse             L100
+
+      jump                L88
+
+      ; 0x63
+      ; 0x07
+      ; 0x63
+      ; 0x06
+      ; 0x78
+      ; 0xD6
+      ; 0x91
+      ; 0x1C
+L88:
+      pop
+      getlocal            8
+      dup
+      iftrue              L95
+
+      pop
+      getlocal1
+      convert_b
+L95:
+      iffalse             L106
+
+      getlocal            4
+      getproperty         QName(PackageNamespace(""), "listener")
+      getlocal3
+      equals
+L100:
+      iffalse             L107
+
+      getlocal            8
+      iffalse             L106
+
+      getlocal            4
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "enabled")
+
+L106:
+      jump                L109
+
+L107:
+      hasnext2            6, 5
+      iftrue              L28
+
+L109:
+      kill                6
+      kill                5
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "removeAll")
+   method
+    refid "_-Ft:EventListenerManager/instance/removeAll"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x76
+      ; 0xC0
+      ; 0xA7
+      ; 0xD0
+      ; 0x27
+      ; 0xAF
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      iftrue              L25
+
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "disableAll"), 0
+
+      getlocal2
+      dup
+      iftrue              L24
+
+      pop
+      getlocal2
+      convert_b
+L24:
+      iffalse             L29
+
+L25:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "length")
+
+L29:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "disableAll")
+   method
+    refid "_-Ft:EventListenerManager/instance/disableAll"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L11
+
+      ; 0x1C
+      ; 0xD3
+      ; 0x82
+      ; 0xC2
+      ; 0x04
+      ; 0xAC
+      ; 0x1C
+L11:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      setlocal1
+
+      pushbyte            0
+      setlocal2
+
+      jump                L27
+
+      ; 0xC5
+      ; 0x78
+      ; 0xB1
+      ; 0x94
+      ; 0x03
+      ; 0x82
+      ; 0xAB
+L27:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+      coerce_a
+      setlocal3
+
+      jump                L48
+
+L32:
+      label
+      getlocal3
+      getlocal2
+      nextvalue
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      setlocal1
+
+      getlocal            4
+      dup
+      iftrue              L44
+
+      pop
+      getlocal1
+      convert_b
+L44:
+      iffalse             L48
+
+      getlocal1
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "enabled")
+
+L48:
+      hasnext2            3, 2
+      iftrue              L32
+
+      kill                3
+      kill                2
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "enableAll")
+   method
+    refid "_-Ft:EventListenerManager/instance/enableAll"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L12
+
+      ; 0xD7
+      ; 0x62
+      ; 0x04
+      ; 0xB1
+      ; 0x2B
+      ; 0x08
+      ; 0x04
+      ; 0x97
+L12:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      setlocal1
+
+      pushbyte            0
+      setlocal2
+
+      jump                L29
+
+      ; 0xD3
+      ; 0x08
+      ; 0x02
+      ; 0xB3
+      ; 0xD6
+      ; 0x08
+      ; 0x02
+      ; 0xAC
+L29:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), "_-Fq")
+      coerce_a
+      setlocal3
+
+      jump                L50
+
+L34:
+      label
+      getlocal3
+      getlocal2
+      nextvalue
+      coerce              QName(PrivateNamespace("*", "_-Ft:EventListenerManager"), "Listener")
+      setlocal1
+
+      getlocal            4
+      dup
+      iftrue              L46
+
+      pop
+      getlocal1
+      convert_b
+L46:
+      iffalse             L50
+
+      getlocal1
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "enabled")
+
+L50:
+      hasnext2            3, 2
+      iftrue              L34
+
+      kill                3
+      kill                2
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Ft:EventListenerManager/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

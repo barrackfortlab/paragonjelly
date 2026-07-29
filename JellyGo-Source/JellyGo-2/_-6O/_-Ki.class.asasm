@@ -1,0 +1,255 @@
+class
+ refid "_-6O:_-Ki"
+ instance QName(PackageNamespace("_-6O"), "_-Ki")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-H1")
+  iinit
+   refid "_-6O:_-Ki/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xA6
+     ; 0xD3
+     ; 0xA2
+     ; 0xAB
+     ; 0x96
+     ; 0x73
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-6O:_-Ki/class/init"
+  body
+   maxstack 16
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0xAD
+    ; 0xA5
+    ; 0xA5
+    ; 0x20
+    ; 0x76
+    ; 0x76
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "_-Gr")
+    pushstring          ""
+    initproperty        QName(PackageNamespace(""), "_-Gr")
+
+    findproperty        QName(PackageNamespace(""), "_-5R")
+    pushstring          "idle"
+    initproperty        QName(PackageNamespace(""), "_-5R")
+
+    findproperty        QName(PackageNamespace(""), "_-7J")
+    pushstring          "sleep"
+    initproperty        QName(PackageNamespace(""), "_-7J")
+
+    findproperty        QName(PackageNamespace(""), "_-5k")
+    pushstring          "help"
+    initproperty        QName(PackageNamespace(""), "_-5k")
+
+    findproperty        QName(PackageNamespace(""), "_-6Q")
+    pushstring          "over"
+    initproperty        QName(PackageNamespace(""), "_-6Q")
+
+    findproperty        QName(PackageNamespace(""), "_-Mf")
+    pushstring          "shoot"
+    initproperty        QName(PackageNamespace(""), "_-Mf")
+
+    jump                L39
+
+    ; 0xA5
+    ; 0xC6
+    ; 0xAA
+    ; 0xA5
+    ; 0x77
+    ; 0x93
+L39:
+    findproperty        QName(PackageNamespace(""), "_-Cz")
+    pushstring          "superweapon"
+    initproperty        QName(PackageNamespace(""), "_-Cz")
+
+    findproperty        QName(PackageNamespace(""), "_-DK")
+    pushstring          "fight"
+    initproperty        QName(PackageNamespace(""), "_-DK")
+
+    getlocal2
+    dup
+    iftrue              L51
+
+    pop
+    getlocal0
+    convert_b
+L51:
+    iffalse             L84
+
+    findproperty        QName(PackageNamespace(""), "_-98")
+    pushstring          "rejoice"
+    jump                L61
+
+    ; 0xA1
+    ; 0x2B
+    ; 0xD7
+    ; 0x07
+    ; 0xA1
+    ; 0xA5
+L61:
+    initproperty        QName(PackageNamespace(""), "_-98")
+
+    findproperty        QName(PackageNamespace(""), "_-H8")
+    pushstring          "upgrade"
+    initproperty        QName(PackageNamespace(""), "_-H8")
+
+    findproperty        QName(PackageNamespace(""), "_-H3")
+    getlex              QName(PackageNamespace(""), "_-Gr")
+    getlex              QName(PackageNamespace(""), "_-7J")
+    getlex              QName(PackageNamespace(""), "_-5R")
+    getlex              QName(PackageNamespace(""), "_-98")
+    getlex              QName(PackageNamespace(""), "_-6Q")
+    getlex              QName(PackageNamespace(""), "_-5k")
+    getlex              QName(PackageNamespace(""), "_-Mf")
+    getlex              QName(PackageNamespace(""), "_-DK")
+    getlex              QName(PackageNamespace(""), "_-Cz")
+    getlex              QName(PackageNamespace("_-6O"), "_-8P")
+    getproperty         QName(PackageNamespace(""), "_-IS")
+    getlex              QName(PackageNamespace("_-6O"), "_-8P")
+    getproperty         QName(PackageNamespace(""), "_-Oy")
+    getlex              QName(PackageNamespace("_-6O"), "_-8P")
+    getproperty         QName(PackageNamespace(""), "_-KZ")
+    getlex              QName(PackageNamespace(""), "_-H8")
+    newarray            13
+    initproperty        QName(PackageNamespace(""), "_-H3")
+
+L84:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-Gr") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("") end
+ trait const QName(PackageNamespace(""), "_-5R") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("idle") end
+ trait const QName(PackageNamespace(""), "_-7J") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("sleep") end
+ trait const QName(PackageNamespace(""), "_-5k") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("help") end
+ trait const QName(PackageNamespace(""), "_-6Q") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("over") end
+ trait const QName(PackageNamespace(""), "_-Mf") slotid 6 type QName(PackageNamespace(""), "String") value Utf8("shoot") end
+ trait const QName(PackageNamespace(""), "_-Cz") slotid 7 type QName(PackageNamespace(""), "String") value Utf8("superweapon") end
+ trait const QName(PackageNamespace(""), "_-DK") slotid 8 type QName(PackageNamespace(""), "String") value Utf8("fight") end
+ trait const QName(PackageNamespace(""), "_-98") slotid 9 type QName(PackageNamespace(""), "String") value Utf8("rejoice") end
+ trait const QName(PackageNamespace(""), "_-H8") slotid 10 type QName(PackageNamespace(""), "String") value Utf8("upgrade") end
+ trait const QName(PackageNamespace(""), "_-H3") slotid 11 type QName(PackageNamespace(""), "Array") end
+ trait method QName(PackageNamespace(""), "priority") flag FINAL dispid 3
+  method
+   refid "_-6O:_-Ki/class/priority"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "int")
+   body
+    maxstack 4
+    localcount 2
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace(""), "_-H3")
+     jump                L10
+
+     ; 0x90
+     ; 0x30
+     ; 0x96
+     ; 0x90
+     ; 0xD7
+     ; 0xC5
+L10:
+     getlocal1
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-Jp") flag FINAL dispid 4
+  method
+   refid "_-6O:_-Ki/class/_-Jp"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "Boolean")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L12
+
+     ; 0x20
+     ; 0x08
+     ; 0x02
+     ; 0xA9
+     ; 0x29
+     ; 0x1F
+     ; 0x92
+     ; 0x02
+L12:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlex              QName(PackageNamespace(""), "_-H3")
+     getlocal1
+     callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+     pushbyte            -1
+     equals
+     getlocal2
+     iffalse             L23
+
+     not
+L23:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

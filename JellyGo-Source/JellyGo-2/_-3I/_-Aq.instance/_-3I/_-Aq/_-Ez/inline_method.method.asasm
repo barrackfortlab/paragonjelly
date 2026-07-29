@@ -1,0 +1,23 @@
+method
+ refid "_-3I:_-Aq/instance/_-3I:_-Aq/_-Ez/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 12
+  maxscopedepth 12
+  code
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Aq"), "_-f")
+   pushfalse
+   setproperty         QName(PackageNamespace(""), "visible")
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Aq"), "_-f")
+   callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-Aq"), "_-7q")
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-Aq"), "_-7q"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

@@ -1,0 +1,2417 @@
+class
+ refid "_-PO:BezierPlugin"
+ instance QName(PackageNamespace("_-PO"), "BezierPlugin")
+  extends QName(PackageNamespace("_-PO"), "_-Lg")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-9r")
+  iinit
+   refid "_-PO:BezierPlugin/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xA7
+     ; 0x28
+     ; 0xD1
+     ; 0x23
+     ; 0x93
+     ; 0x73
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iftrue              L27
+
+     pop
+     jump                L25
+
+     ; 0x90
+     ; 0x78
+     ; 0x73
+     ; 0xD6
+     ; 0xA1
+     ; 0xC4
+L25:
+     getlocal0
+     convert_b
+L27:
+     iffalse             L50
+
+     getlocal0
+     newobject           0
+     initproperty        QName(ProtectedNamespace("_-9r"), "_-Di")
+
+     getlocal1
+     iftrue              L47
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     iffalse             L50
+
+     getlocal0
+     pushstring          "bezier"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal1
+     dup
+     iffalse             L46
+
+     pop
+     getlocal2
+     convert_b
+L46:
+     iftrue              L50
+
+L47:
+     getlocal0
+     newarray            0
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+L50:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-9r"), "_-Q-") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(ProtectedNamespace("_-9r"), "_-LB") type QName(PackageNamespace(""), "Array") end
+  trait slot QName(ProtectedNamespace("_-9r"), "_-PP") type QName(PackageNamespace(""), "Boolean") end
+  trait slot QName(ProtectedNamespace("_-9r"), "_-Di") type QName(PackageNamespace(""), "Object") end
+  trait slot QName(ProtectedNamespace("_-9r"), "_-Hv") type QName(PackageNamespace(""), "Object") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "_-PO:BezierPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("_-3z"), "_-5A")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 6
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L14
+
+      ; 0x08
+      ; 0x03
+      ; 0xC2
+      ; 0x03
+      ; 0x27
+      ; 0x94
+      ; 0x03
+      ; 0xA2
+      ; 0xC3
+      ; 0x03
+L14:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      iffalse             L76
+
+      getlocal2
+      getlex              QName(PackageNamespace(""), "Array")
+      istypelate
+      getlocal            5
+      dup
+      jump                L34
+
+      ; 0xC3
+      ; 0x02
+      ; 0xD6
+      ; 0xC3
+      ; 0x02
+      ; 0xA6
+      ; 0xC2
+      ; 0x02
+      ; 0xA6
+L34:
+      iffalse             L47
+
+      pop
+      getlocal2
+      convert_b
+      jump                L47
+
+      ; 0x1D
+      ; 0xC2
+      ; 0x03
+      ; 0x2A
+      ; 0xC3
+      ; 0x04
+      ; 0xA4
+      ; 0x2B
+L47:
+      iftrue              L77
+
+      iftrue              L69
+
+      getlocal            4
+      iffalse             L69
+
+      pushfalse
+      getlocal            5
+      iftrue              L77
+
+      returnvalue
+
+      ; 0x62
+      ; 0x05
+      ; 0x2A
+      ; 0x12
+      ; 0x03
+      ; 0x00
+      ; 0x00
+      ; 0x29
+      ; 0xD2
+      ; 0x76
+      ; 0x11
+      ; 0x0B
+      ; 0x00
+      ; 0x00
+L69:
+      getlocal0
+      getlocal3
+      getlocal2
+      getlex              QName(PackageNamespace(""), "Array")
+      astypelate
+      pushfalse
+      callpropvoid        QName(ProtectedNamespace("_-9r"), "init"), 3
+
+L76:
+      pushtrue
+L77:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-9r"), "init")
+   method
+    refid "_-PO:BezierPlugin/instance/_-9r:init"
+    param QName(PackageNamespace("_-3z"), "_-5A")
+    param QName(PackageNamespace(""), "Array")
+    param QName(PackageNamespace(""), "Boolean")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 13
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L12
+
+      ; 0x63
+      ; 0x07
+      ; 0xD6
+      ; 0x74
+      ; 0x1C
+      ; 0x62
+      ; 0x0B
+      ; 0xA6
+L12:
+      setlocal            11
+
+      setlocal            12
+
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal            6
+
+      pushnull
+      coerce_s
+      setlocal            7
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            8
+
+      getlocal            11
+      iftrue              L42
+
+      getlocal0
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "target")
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-Q-")
+
+      getlocal            11
+      dup
+      iffalse             L36
+
+      pop
+      getlocal3
+      convert_b
+L36:
+      iftrue              L42
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("isTV", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      pushtrue
+      ifne                L47
+
+L42:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "vars")
+      getproperty         Multiname("exposedVars", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce              QName(PackageNamespace(""), "Object")
+      jump                L50
+
+L47:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "vars")
+      coerce              QName(PackageNamespace(""), "Object")
+L50:
+      coerce              QName(PackageNamespace(""), "Object")
+      dup
+      setlocal            4
+
+      getproperty         Multiname("orientToBezier", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      pushtrue
+      ifne                L82
+
+      getlocal            12
+      iffalse             L95
+
+      getlocal0
+      pushstring          "x"
+      pushstring          "y"
+      pushstring          "rotation"
+      pushbyte            0
+      pushdouble          0.01
+      newarray            5
+      getlocal            11
+      iftrue              L68
+
+      newarray            1
+L68:
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-LB")
+
+      getlocal            12
+      dup
+      iftrue              L75
+
+      pop
+      getlocal2
+      convert_b
+L75:
+      iffalse             L81
+
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-PP")
+
+      getlocal            11
+      iftrue              L95
+
+L81:
+      jump                L98
+
+L82:
+      getlocal            4
+      getproperty         Multiname("orientToBezier", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlex              QName(PackageNamespace(""), "Array")
+      istypelate
+      iffalse             L98
+
+      getlocal            12
+      iffalse             L95
+
+      getlocal0
+      getlocal            4
+      getproperty         Multiname("orientToBezier", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-LB")
+
+      getlocal            11
+      iftrue              L98
+
+L95:
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-PP")
+
+L98:
+      newobject           0
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            5
+
+      getlocal            12
+      dup
+      iftrue              L107
+
+      pop
+      getlocal3
+      convert_b
+L107:
+      iffalse             L110
+
+      pushbyte            0
+      setlocal            6
+
+L110:
+      jump                L249
+
+L111:
+      label
+      pushbyte            0
+      getlocal            11
+      dup
+      iffalse             L119
+
+      pop
+      getlocal0
+      convert_b
+L119:
+      iftrue              L236
+
+      setlocal            9
+
+      getlocal            12
+      iffalse             L271
+
+      getlocal2
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce_a
+      setlocal            10
+
+      jump                L201
+
+L129:
+      label
+      getlocal            10
+      getlocal            9
+      nextname
+      coerce_s
+      setlocal            7
+
+      getlocal            5
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlex              QName(PackageNamespace(""), "undefined")
+      ifne                L157
+
+      getlocal            11
+      iftrue              L157
+
+      getlocal            5
+      getlocal            7
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      newarray            1
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      getlocal            11
+      dup
+      iffalse             L156
+
+      pop
+      getlocal1
+      convert_b
+L156:
+      iftrue              L165
+
+L157:
+      getlocal2
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      typeof
+      pushstring          "number"
+      ifne                L175
+
+L165:
+      getlocal            5
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal2
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      callpropvoid        Multiname("push", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")]), 1
+
+      jump                L201
+
+L175:
+      getlocal            5
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      jump                L188
+
+      ; 0x76
+      ; 0xD6
+      ; 0xC2
+      ; 0x08
+      ; 0x28
+      ; 0x94
+      ; 0x04
+      ; 0x92
+      ; 0x0B
+L188:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal2
+      getlocal            6
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      add
+      callpropvoid        Multiname("push", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")]), 1
+
+L201:
+      hasnext2            10, 9
+      getlocal            11
+      iftrue              L368
+
+      iftrue              L129
+
+      getlocal            12
+      dup
+      iftrue              L211
+
+      pop
+      getlocal0
+      convert_b
+L211:
+      iffalse             L369
+
+      kill                10
+      getlocal            12
+      dup
+      iftrue              L219
+
+      pop
+      getlocal0
+      convert_b
+L219:
+      iffalse             L370
+
+      kill                9
+      getlocal            11
+      dup
+      iffalse             L227
+
+      pop
+      getlocal1
+      convert_b
+L227:
+      iftrue              L373
+
+      getlocal            6
+      getlocal            11
+      dup
+      iffalse             L235
+
+      pop
+      getlocal2
+      convert_b
+L235:
+      iftrue              L246
+
+L236:
+      pushbyte            1
+      add
+      convert_i
+      getlocal            11
+      dup
+      iffalse             L245
+
+      pop
+      getlocal0
+      convert_b
+L245:
+      iftrue              L268
+
+L246:
+      setlocal            6
+
+      getlocal            12
+      iffalse             L267
+
+L249:
+      getlocal            6
+      getlocal            11
+      dup
+      iffalse             L256
+
+      pop
+      getlocal0
+      convert_b
+L256:
+      iftrue              L268
+
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "length")
+      iflt                L111
+
+      getlocal            11
+      dup
+      iffalse             L266
+
+      pop
+      getlocal2
+      convert_b
+L266:
+      iftrue              L373
+
+L267:
+      pushbyte            0
+L268:
+      setlocal            9
+
+      getlocal            11
+      iftrue              L370
+
+L271:
+      getlocal            5
+      coerce_a
+      setlocal            10
+
+      jump                L367
+
+L275:
+      label
+      getlocal            10
+      getlocal            9
+      nextname
+      coerce_s
+      setlocal            7
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "overwriteProps")
+      getproperty         QName(PackageNamespace(""), "length")
+      getlocal            7
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      getlocal            11
+      iftrue              L334
+
+      getlocal            4
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlex              QName(PackageNamespace(""), "undefined")
+      ifeq                L367
+
+      getlocal            11
+      iftrue              L305
+
+      getlocal            4
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      typeof
+      pushstring          "number"
+      ifne                L320
+
+      getlocal            12
+      iffalse             L334
+
+L305:
+      getlocal            5
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            4
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      callpropvoid        Multiname("push", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")]), 1
+
+      getlocal            12
+      dup
+      iftrue              L318
+
+      pop
+      getlocal0
+      convert_b
+L318:
+      iffalse             L334
+
+      jump                L334
+
+L320:
+      getlocal            5
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "target")
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      findpropstrict      QName(PackageNamespace(""), "Number")
+      getlocal            4
+      getlocal            7
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      callproperty        QName(PackageNamespace(""), "Number"), 1
+      add
+      callpropvoid        Multiname("push", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")]), 1
+
+L334:
+      newobject           0
+      coerce              QName(PackageNamespace(""), "Object")
+      dup
+      setlocal            8
+
+      getlocal            7
+      pushtrue
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      getlocal            11
+      iftrue              L363
+
+      getlocal1
+      getlocal            8
+      pushfalse
+      callpropvoid        QName(PackageNamespace(""), "extends"), 2
+
+      jump                L356
+
+      ; 0x62
+      ; 0x07
+      ; 0xB3
+      ; 0x64
+      ; 0x63
+      ; 0x06
+      ; 0x29
+      ; 0x97
+L356:
+      getlocal            11
+      dup
+      iffalse             L362
+
+      pop
+      getlocal3
+      convert_b
+L362:
+      iftrue              L367
+
+L363:
+      getlocal            4
+      getlocal            7
+      deleteproperty      MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      pop
+L367:
+      hasnext2            10, 9
+L368:
+      iftrue              L275
+
+L369:
+      kill                10
+L370:
+      kill                9
+      getlocal            11
+      iftrue              L379
+
+L373:
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "_-B8")
+      getlocal            5
+      getlocal3
+      callproperty        QName(PackageNamespace(""), "_-B8"), 2
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-Hv")
+
+L379:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "killProps") flag OVERRIDE
+   method
+    refid "_-PO:BezierPlugin/instance/killProps"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      jump                L14
+
+      ; 0xA7
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x03
+      ; 0xC3
+      ; 0x04
+      ; 0x57
+      ; 0xC2
+      ; 0x05
+L14:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal2
+
+      pushbyte            0
+      setlocal3
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      coerce_a
+      setlocal            4
+
+      jump                L73
+
+L27:
+      label
+      getlocal            4
+      getlocal3
+      nextname
+      jump                L41
+
+      ; 0x08
+      ; 0x02
+      ; 0x23
+      ; 0x92
+      ; 0x02
+      ; 0x23
+      ; 0x63
+      ; 0x04
+      ; 0x91
+L41:
+      coerce_s
+      getlocal            5
+      dup
+      iftrue              L48
+
+      pop
+      getlocal3
+      convert_b
+L48:
+      iffalse             L61
+
+      setlocal2
+
+      getlocal            5
+      jump                L59
+
+      ; 0x30
+      ; 0xAB
+      ; 0x92
+      ; 0x05
+      ; 0xAC
+      ; 0xD6
+      ; 0x23
+L59:
+      iffalse             L68
+
+      getlocal2
+L61:
+      getlocal1
+      in
+      getlocal            5
+      iffalse             L72
+
+      iffalse             L73
+
+      getlocal            6
+      iftrue              L73
+
+L68:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      getlocal2
+      deleteproperty      MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+L72:
+      pop
+L73:
+      hasnext2            4, 3
+      iftrue              L27
+
+      kill                4
+      kill                3
+      getlocal            6
+      iftrue              L82
+
+      getlocal0
+      getlocal1
+      callsupervoid       QName(PackageNamespace(""), "killProps"), 1
+L82:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "_-PO:BezierPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 11
+     localcount 19
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0xA6
+      ; 0x62
+      ; 0x06
+      ; 0x27
+      ; 0x92
+      ; 0x04
+      ; 0x63
+      ; 0x06
+      ; 0x20
+L13:
+      setlocal            17
+
+      setlocal            18
+
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      setlocal2
+
+      pushnull
+      coerce_s
+      setlocal3
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            4
+
+      pushnan
+      setlocal            5
+
+      pushbyte            0
+      setlocal            6
+
+      pushnan
+      setlocal            7
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            8
+
+      pushnan
+      setlocal            9
+
+      pushnan
+      setlocal            10
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            11
+
+      pushnan
+      setlocal            12
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            13
+
+      pushfalse
+      setlocal            14
+
+      getlocal            17
+      iftrue              L60
+
+      findproperty        QName(ProtectedNamespace("_-4r"), "_-3t")
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-4r"), "_-3t")
+
+      getlocal            17
+      dup
+      iffalse             L59
+
+      pop
+      getlocal2
+      convert_b
+L59:
+      iftrue              L63
+
+L60:
+      getlocal1
+      pushbyte            1
+      ifne                L123
+
+L63:
+      pushbyte            0
+      setlocal            15
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      coerce_a
+      setlocal            16
+
+      jump                L100
+
+L70:
+      label
+      getlocal            16
+      getlocal            15
+      nextname
+      coerce_s
+      setlocal3
+
+      getlocal            18
+      iffalse             L88
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      decrement
+      convert_i
+      setlocal2
+
+      getlocal            18
+      iffalse             L100
+
+L88:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal3
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L100:
+      hasnext2            16, 15
+      getlocal            18
+      iffalse             L381
+
+      iftrue              L70
+
+      getlocal            18
+      dup
+      iftrue              L110
+
+      pop
+      getlocal1
+      convert_b
+L110:
+      iffalse             L382
+
+      kill                16
+      getlocal            18
+      dup
+      iftrue              L118
+
+      pop
+      getlocal3
+      convert_b
+L118:
+      iffalse             L134
+
+      kill                15
+      getlocal            18
+      iffalse             L396
+
+      jump                L391
+
+L123:
+      pushbyte            0
+      getlocal            18
+      dup
+      iftrue              L130
+
+      pop
+      getlocal2
+      convert_b
+L130:
+      iffalse             L400
+
+      setlocal            15
+
+      getlocal            18
+      iffalse             L383
+
+L134:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      coerce_a
+      setlocal            16
+
+      jump                L380
+
+L139:
+      label
+      getlocal            16
+      getlocal            15
+      nextname
+      coerce_s
+      setlocal3
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      convert_i
+      getlocal            18
+      iffalse             L191
+
+      setlocal            6
+
+      getlocal            17
+      dup
+      iffalse             L160
+
+      pop
+      getlocal0
+      convert_b
+L160:
+      iftrue              L175
+
+      getlocal1
+      pushbyte            0
+      getlocal            17
+      dup
+      iffalse             L169
+
+      pop
+      getlocal1
+      convert_b
+L169:
+      iftrue              L185
+
+      ifnlt               L176
+
+      pushbyte            0
+      getlocal            17
+      iftrue              L202
+
+      setlocal2
+
+L175:
+      jump                L226
+
+L176:
+      getlocal1
+      pushbyte            1
+      getlocal            18
+      dup
+      iftrue              L184
+
+      pop
+      getlocal0
+      convert_b
+L184:
+      iffalse             L243
+
+L185:
+      ifnge               L206
+
+      getlocal            17
+      iftrue              L226
+
+      getlocal            6
+      getlocal            18
+      iffalse             L225
+
+L191:
+      decrement
+      getlocal            18
+      dup
+      iftrue              L198
+
+      pop
+      getlocal0
+      convert_b
+L198:
+      iffalse             L229
+
+      convert_i
+      getlocal            18
+      iffalse             L225
+
+L202:
+      setlocal2
+
+      getlocal            17
+      iftrue              L246
+
+      jump                L226
+
+L206:
+      getlocal            6
+      getlocal            18
+      dup
+      iftrue              L213
+
+      pop
+      getlocal1
+      convert_b
+L213:
+      iffalse             L225
+
+      getlocal1
+      multiply
+      pushbyte            0
+      getlocal            17
+      dup
+      iffalse             L223
+
+      pop
+      getlocal0
+      convert_b
+L223:
+      iftrue              L237
+
+      rshift
+L225:
+      setlocal2
+
+L226:
+      getlocal1
+      getlocal            18
+      iffalse             L244
+
+L229:
+      getlocal2
+      getlocal            18
+      dup
+      iftrue              L236
+
+      pop
+      getlocal2
+      convert_b
+L236:
+      iffalse             L243
+
+L237:
+      pushbyte            1
+      getlocal            6
+      divide
+      multiply
+      subtract
+      getlocal            6
+L243:
+      multiply
+L244:
+      convert_d
+      setlocal            5
+
+L246:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Hv")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            4
+
+      getlocal            18
+      iffalse             L309
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "round")
+      iffalse             L347
+
+      getlocal            17
+      dup
+      iffalse             L265
+
+      pop
+      getlocal2
+      convert_b
+L265:
+      iftrue              L346
+
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            5
+      pushbyte            2
+      pushbyte            1
+      getlocal            5
+      subtract
+      multiply
+      getlocal            4
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+      multiply
+      getlocal            5
+      getlocal            4
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+      multiply
+      add
+      multiply
+      add
+      convert_d
+      getlocal            17
+      iftrue              L300
+
+      dup
+      setlocal            7
+
+L300:
+      pushbyte            0
+      ifngt               L335
+
+      getlocal            17
+      dup
+      iffalse             L308
+
+      pop
+      getlocal1
+      convert_b
+L308:
+      iftrue              L346
+
+L309:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal3
+      getlocal            7
+      pushdouble          0.5
+      add
+      pushbyte            0
+      rshift
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      jump                L327
+
+      ; 0xD3
+      ; 0xD0
+      ; 0x63
+      ; 0x11
+      ; 0xC2
+      ; 0x07
+      ; 0x1F
+      ; 0x64
+L327:
+      getlocal            18
+      dup
+      iftrue              L333
+
+      pop
+      getlocal0
+      convert_b
+L333:
+      iffalse             L346
+
+      jump                L346
+
+L335:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal3
+      getlocal            7
+      pushdouble          0.5
+      subtract
+      pushbyte            0
+      rshift
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      getlocal            18
+      iffalse             L380
+
+L346:
+      jump                L380
+
+L347:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal3
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            5
+      pushbyte            2
+      pushbyte            1
+      getlocal            5
+      subtract
+      multiply
+      getlocal            4
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+      multiply
+      getlocal            5
+      getlocal            4
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            4
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+      multiply
+      add
+      multiply
+      add
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L380:
+      hasnext2            16, 15
+L381:
+      iftrue              L139
+
+L382:
+      kill                16
+L383:
+      kill                15
+      getlocal            17
+      dup
+      iffalse             L390
+
+      pop
+      getlocal2
+      convert_b
+L390:
+      iftrue              L401
+
+L391:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-PP")
+      iffalse             L657
+
+      getlocal            17
+      iftrue              L401
+
+L396:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-LB")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+L400:
+      setlocal2
+
+L401:
+      newobject           0
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            8
+
+      getlocal            18
+      dup
+      iftrue              L410
+
+      pop
+      getlocal1
+      convert_b
+L410:
+      iffalse             L464
+
+      jump                L450
+
+L412:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-LB")
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            11
+
+      getlocal            18
+      iffalse             L450
+
+      getlocal            8
+      getlocal            11
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal            11
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+      getlocal            17
+      dup
+      iffalse             L438
+
+      pop
+      getlocal2
+      convert_b
+L438:
+      iftrue              L450
+
+      getlocal            8
+      getlocal            11
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      getlocal            11
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L450:
+      getlocal2
+      getlocal            18
+      dup
+      iftrue              L457
+
+      pop
+      getlocal0
+      convert_b
+L457:
+      iffalse             L463
+
+      dup
+      getlocal            17
+      iftrue              L462
+
+      decrement_i
+L462:
+      setlocal2
+
+L463:
+      iftrue              L412
+
+L464:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Q-")
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            13
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "round")
+      convert_b
+      setlocal            14
+
+      getlocal            18
+      dup
+      iftrue              L478
+
+      pop
+      getlocal0
+      convert_b
+L478:
+      iffalse             L483
+
+      getlocal0
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Di")
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-Q-")
+
+L483:
+      getlocal0
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "round")
+
+      getlocal0
+      pushfalse
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-PP")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-LB")
+      getlocal            18
+      dup
+      iftrue              L497
+
+      pop
+      getlocal1
+      convert_b
+L497:
+      iffalse             L519
+
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      getlocal            17
+      dup
+      iffalse             L506
+
+      pop
+      getlocal1
+      convert_b
+L506:
+      iftrue              L640
+
+      setlocal2
+
+      getlocal            17
+      dup
+      iffalse             L514
+
+      pop
+      getlocal1
+      convert_b
+L514:
+      iftrue              L654
+
+      jump                L618
+
+L516:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-LB")
+L519:
+      getlocal2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce              QName(PackageNamespace(""), "Array")
+      setlocal            11
+
+      getlocal0
+      getlocal1
+      getlocal            18
+      dup
+      iftrue              L531
+
+      pop
+      getlocal1
+      convert_b
+L531:
+      iffalse             L539
+
+      getlocal            11
+      pushbyte            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      coerce_a
+      dup
+      iftrue              L541
+
+      pop
+L539:
+      pushdouble          0.01
+      coerce_a
+L541:
+      add
+      setproperty         QName(PackageNamespace(""), "changeFactor")
+
+      getlocal            11
+      pushbyte            3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      convert_d
+      dup
+      iftrue              L554
+
+      getlocal            18
+      iffalse             L596
+
+      pop
+      pushbyte            0
+      convert_d
+L554:
+      convert_d
+      setlocal            12
+
+      getlocal            18
+      dup
+      iftrue              L562
+
+      pop
+      getlocal2
+      convert_b
+L562:
+      iffalse             L618
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Di")
+      getlocal            11
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            8
+      getlocal            11
+      pushbyte            0
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+      convert_d
+      getlocal            17
+      dup
+      iffalse             L582
+
+      pop
+      getlocal0
+      convert_b
+L582:
+      iftrue              L596
+
+      setlocal            9
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-9r"), "_-Di")
+      getlocal            11
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlocal            8
+      getlocal            11
+      pushbyte            1
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      subtract
+L596:
+      convert_d
+      setlocal            10
+
+      getlocal            17
+      dup
+      iffalse             L604
+
+      pop
+      getlocal2
+      convert_b
+L604:
+      iftrue              L618
+
+      getlocal            13
+      getlocal            11
+      pushbyte            2
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal            10
+      getlocal            9
+      callproperty        QName(PackageNamespace(""), "atan2"), 2
+      getlex              QName(StaticProtectedNs("_-9r"), "_-Rv")
+      multiply
+      getlocal            12
+      add
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L618:
+      getlocal2
+      getlocal            17
+      dup
+      iffalse             L634
+
+      pop
+      getlocal1
+      convert_b
+      jump                L634
+
+      ; 0x63
+      ; 0x11
+      ; 0xB3
+      ; 0xC6
+      ; 0xA6
+      ; 0xC7
+      ; 0xC3
+      ; 0x09
+L634:
+      iftrue              L640
+
+      dup
+      getlocal            17
+      iftrue              L639
+
+      decrement_i
+L639:
+      setlocal2
+
+L640:
+      iftrue              L516
+
+      getlocal0
+      getlocal            13
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-Q-")
+
+      getlocal0
+      getlocal            14
+      setproperty         QName(PackageNamespace(""), "round")
+
+      getlocal            18
+      dup
+      iftrue              L653
+
+      pop
+      getlocal3
+      convert_b
+L653:
+      iffalse             L657
+
+L654:
+      getlocal0
+      pushtrue
+      initproperty        QName(ProtectedNamespace("_-9r"), "_-PP")
+
+L657:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-PO:BezierPlugin/class/init"
+  body
+   maxstack 5
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x77
+    ; 0xC6
+    ; 0x07
+    ; 0xA5
+    ; 0xA9
+    ; 0x29
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iftrue              L26
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    getlocal2
+    iftrue              L26
+
+    findproperty        QName(StaticProtectedNs("_-9r"), "_-Rv")
+    pushshort           180
+    getlex              QName(PackageNamespace(""), "Math")
+    getproperty         QName(PackageNamespace(""), "PI")
+    divide
+    initproperty        QName(StaticProtectedNs("_-9r"), "_-Rv")
+
+L26:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+ trait const QName(StaticProtectedNs("_-9r"), "_-Rv") slotid 2 type QName(PackageNamespace(""), "Number") value Double(57.29577951308232) end
+ trait method QName(PackageNamespace(""), "_-B8") flag FINAL dispid 3
+  method
+   refid "_-PO:BezierPlugin/class/_-B8"
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace(""), "Boolean")
+   returns QName(PackageNamespace(""), "Object")
+   flag HAS_OPTIONAL
+   optional False()
+   body
+    maxstack 10
+    localcount 13
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal            11
+
+     jump                L11
+
+     ; 0x1C
+     ; 0xAC
+     ; 0x63
+     ; 0x07
+     ; 0xAC
+     ; 0xB1
+     ; 0xD3
+L11:
+     setlocal            12
+
+     getlocal0
+     pushscope
+
+     pushbyte            0
+     setlocal3
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            4
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal            5
+
+     pushnull
+     coerce_s
+     setlocal            6
+
+     newobject           0
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal            7
+
+     getlocal            11
+     iffalse             L32
+
+     getlocal2
+     iffalse             L199
+
+L32:
+     pushbyte            0
+     setlocal            8
+
+     getlocal1
+     coerce_a
+     setlocal            9
+
+     jump                L171
+
+L38:
+     label
+     getlocal            9
+     getlocal            8
+     nextname
+     coerce_s
+     setlocal            6
+
+     getlocal1
+     getlocal            6
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            4
+
+     getlocal            7
+     getlocal            6
+     newarray            0
+     dup
+     setlocal            10
+
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal            5
+
+     getlocal            10
+     kill                10
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            2
+     ifngt               L151
+
+     getlocal            11
+     iffalse             L171
+
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            2
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     subtract
+     pushbyte            4
+     divide
+     subtract
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     pushbyte            1
+     getlocal            11
+     dup
+     iftrue              L96
+
+     pop
+     getlocal2
+     convert_b
+L96:
+     iffalse             L132
+
+     setlocal3
+
+     jump                L145
+
+L99:
+     label
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            5
+     getlocal3
+     decrement
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     subtract
+     add
+     getlocal            4
+     getlocal3
+     pushbyte            1
+     add
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     getlocal            12
+     iftrue              L171
+
+     getlocal3
+     getlocal            12
+     iftrue              L146
+
+L132:
+     pushbyte            1
+     add
+     convert_i
+     getlocal            11
+     dup
+     iftrue              L141
+
+     pop
+     getlocal3
+     convert_b
+L141:
+     iffalse             L146
+
+     setlocal3
+
+     getlocal            11
+     iffalse             L171
+
+L145:
+     getlocal3
+L146:
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     decrement
+     iflt                L99
+
+     jump                L171
+
+L151:
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     add
+     pushbyte            2
+     divide
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L171:
+     hasnext2            9, 8
+     getlocal            12
+     dup
+     iffalse             L178
+
+     pop
+     getlocal1
+     convert_b
+L178:
+     iftrue              L426
+
+     iftrue              L38
+
+     getlocal            11
+     dup
+     iftrue              L186
+
+     pop
+     getlocal1
+     convert_b
+L186:
+     iffalse             L427
+
+     kill                9
+     getlocal            11
+     iffalse             L218
+
+     kill                8
+     getlocal            12
+     dup
+     iffalse             L197
+
+     pop
+     getlocal3
+     convert_b
+L197:
+     iftrue              L429
+
+     jump                L429
+
+L199:
+     pushbyte            0
+     setlocal            8
+
+     jump                L211
+
+     ; 0x70
+     ; 0x08
+     ; 0x04
+     ; 0x97
+     ; 0xD3
+     ; 0xC2
+     ; 0x06
+     ; 0xC3
+     ; 0x04
+L211:
+     getlocal            12
+     dup
+     iffalse             L217
+
+     pop
+     getlocal0
+     convert_b
+L217:
+     iftrue              L428
+
+L218:
+     getlocal1
+     coerce_a
+     setlocal            9
+
+     getlocal            11
+     iffalse             L230
+
+     jump                L425
+
+L224:
+     label
+     getlocal            9
+     getlocal            8
+     nextname
+     coerce_s
+     setlocal            6
+
+L230:
+     getlocal1
+     getlocal            6
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     coerce              QName(PackageNamespace(""), "Array")
+     setlocal            4
+
+     getlocal            7
+     getlocal            6
+     newarray            0
+     dup
+     setlocal            10
+
+     coerce              QName(PackageNamespace(""), "Object")
+     setlocal            5
+
+     getlocal            10
+     kill                10
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     getlocal            11
+     iffalse             L326
+
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            3
+     ifngt               L363
+
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            2
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     add
+     pushbyte            2
+     divide
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     getlocal            12
+     iftrue              L339
+
+     pushbyte            2
+     getlocal            12
+     iftrue              L313
+
+     setlocal3
+
+     jump                L326
+
+L278:
+     label
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            5
+     getlocal3
+     pushbyte            2
+     subtract
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     pushbyte            2
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal3
+     pushbyte            1
+     add
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     add
+     pushbyte            2
+     divide
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     getlocal3
+     getlocal            12
+     dup
+     iffalse             L312
+
+     pop
+     getlocal2
+     convert_b
+L312:
+     iftrue              L318
+
+L313:
+     pushbyte            1
+     add
+     convert_i
+     getlocal            11
+     iffalse             L327
+
+L318:
+     setlocal3
+
+     getlocal            11
+     dup
+     iftrue              L325
+
+     pop
+     getlocal3
+     convert_b
+L325:
+     iffalse             L388
+
+L326:
+     getlocal3
+L327:
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            2
+     subtract
+     iflt                L278
+
+     getlocal            11
+     dup
+     iftrue              L338
+
+     pop
+     getlocal3
+     convert_b
+L338:
+     iffalse             L374
+
+L339:
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     decrement
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     pushbyte            2
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            2
+     subtract
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     decrement
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+     jump                L425
+
+L363:
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            3
+     ifne                L389
+
+     getlocal            11
+     dup
+     iftrue              L373
+
+     pop
+     getlocal1
+     convert_b
+L373:
+     iffalse             L393
+
+L374:
+     getlocal            5
+     getlocal            5
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            2
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L388:
+     jump                L425
+
+L389:
+     getlocal            4
+     getproperty         QName(PackageNamespace(""), "length")
+     pushbyte            2
+     ifne                L425
+
+L393:
+     getlocal            5
+     getlocal            5
+     jump                L407
+
+     ; 0x94
+     ; 0x02
+     ; 0xC2
+     ; 0x03
+     ; 0x08
+     ; 0x08
+     ; 0x26
+     ; 0x62
+     ; 0x08
+     ; 0x92
+     ; 0x03
+L407:
+     getproperty         Multiname("length", [PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            0
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     add
+     pushbyte            2
+     divide
+     getlocal            4
+     pushbyte            1
+     getproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+     newarray            3
+     setproperty         MultinameL([PrivateNamespace("*", "_-PO:BezierPlugin#0"), PackageNamespace(""), StaticProtectedNs("_-9r"), PrivateNamespace("*", "_-PO:BezierPlugin#1"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-9r"), StaticProtectedNs("_-4r")])
+
+L425:
+     hasnext2            9, 8
+L426:
+     iftrue              L224
+
+L427:
+     kill                9
+L428:
+     kill                8
+L429:
+     getlocal            7
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

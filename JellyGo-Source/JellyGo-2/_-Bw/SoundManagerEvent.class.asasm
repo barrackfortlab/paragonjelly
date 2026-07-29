@@ -1,0 +1,348 @@
+class
+ refid "_-Bw:SoundManagerEvent"
+ instance QName(PackageNamespace("_-Bw"), "SoundManagerEvent")
+  extends QName(PackageNamespace("flash.events"), "Event")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-MV")
+  iinit
+   refid "_-Bw:SoundManagerEvent/instance/init"
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace("_-Bw"), "_-I-")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Boolean")
+   param QName(PackageNamespace(""), "Boolean")
+   flag HAS_OPTIONAL
+   optional Null()
+   optional Integer(0)
+   optional Integer(0)
+   optional False()
+   optional False()
+   body
+    maxstack 6
+    localcount 9
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal            7
+
+     jump                L13
+
+     ; 0xAA
+     ; 0x63
+     ; 0x07
+     ; 0x94
+     ; 0x07
+     ; 0xC0
+     ; 0x94
+     ; 0x03
+     ; 0xC5
+L13:
+     setlocal            8
+
+     getlocal0
+     pushscope
+
+     getlocal            7
+     iffalse             L48
+
+     getlocal0
+     getlocal1
+     jump                L28
+
+     ; 0x76
+     ; 0xD3
+     ; 0x1E
+     ; 0x1E
+     ; 0x97
+     ; 0xC3
+     ; 0x02
+L28:
+     getlocal            5
+     getlocal            6
+     constructsuper      3
+
+     getlocal            8
+     iftrue              L38
+
+     getlocal0
+     getlocal2
+     initproperty        QName(PackageNamespace(""), "soundItem")
+
+     getlocal            8
+     iftrue              L48
+
+L38:
+     getlocal0
+     getlocal3
+     initproperty        QName(PackageNamespace(""), "duration")
+
+     getlocal            7
+     dup
+     iftrue              L47
+
+     pop
+     getlocal1
+     convert_b
+L47:
+     iffalse             L51
+
+L48:
+     getlocal0
+     getlocal            4
+     initproperty        QName(PackageNamespace(""), "percent")
+
+L51:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "soundItem") type QName(PackageNamespace("_-Bw"), "_-I-") end
+  trait slot QName(PackageNamespace(""), "duration") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(PackageNamespace(""), "percent") type QName(PackageNamespace(""), "Number") end
+  trait method QName(PackageNamespace(""), "clone") flag OVERRIDE
+   method
+    refid "_-Bw:SoundManagerEvent/instance/clone"
+    returns QName(PackageNamespace("flash.events"), "Event")
+    body
+     maxstack 9
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace("_-Bw"), "SoundManagerEvent")
+      jump                L10
+
+      ; 0x23
+      ; 0x70
+      ; 0x87
+      ; 0xD7
+      ; 0x74
+      ; 0xA0
+L10:
+      getlex              QName(PackageNamespace(""), "type")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "soundItem")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "duration")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "percent")
+      getlex              QName(PackageNamespace(""), "bubbles")
+      getlex              QName(PackageNamespace(""), "cancelable")
+      constructprop       QName(PackageNamespace("_-Bw"), "SoundManagerEvent"), 6
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "toString") flag OVERRIDE
+   method
+    refid "_-Bw:SoundManagerEvent/instance/toString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 10
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "formatToString")
+      jump                L10
+
+      ; 0xC0
+      ; 0x21
+      ; 0x70
+      ; 0x1F
+      ; 0xD1
+      ; 0x57
+L10:
+      pushstring          "SoundManagerEvent"
+      pushstring          "soundItem"
+      pushstring          "duration"
+      pushstring          "percent"
+      pushstring          "type"
+      pushstring          "bubbles"
+      pushstring          "cancelable"
+      callproperty        QName(PackageNamespace(""), "formatToString"), 7
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-Bw:SoundManagerEvent/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x28
+    ; 0xD2
+    ; 0xA4
+    ; 0xAF
+    ; 0xA0
+    ; 0x27
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L61
+
+    findproperty        QName(PackageNamespace(""), "_-QN")
+    pushstring          "sound.item.added"
+    initproperty        QName(PackageNamespace(""), "_-QN")
+
+    findproperty        QName(PackageNamespace(""), " use")
+    pushstring          "sound.item.removed"
+    initproperty        QName(PackageNamespace(""), " use")
+
+    getlocal2
+    iffalse             L99
+
+    findproperty        QName(PackageNamespace(""), "_-8G")
+    pushstring          "sound.item.play.start"
+    initproperty        QName(PackageNamespace(""), "_-8G")
+
+    findproperty        QName(PackageNamespace(""), "_-FM")
+    pushstring          "sound.item.pause"
+    initproperty        QName(PackageNamespace(""), "_-FM")
+
+    getlocal2
+    iffalse             L52
+
+    findproperty        QName(PackageNamespace(""), "_-2J")
+    pushstring          "sound.item.stop"
+    initproperty        QName(PackageNamespace(""), "_-2J")
+
+    getlocal1
+    dup
+    iffalse             L48
+
+    pop
+    jump                L46
+
+    ; 0x64
+    ; 0x74
+    ; 0x20
+    ; 0xD6
+    ; 0x78
+    ; 0xD6
+L46:
+    getlocal2
+    convert_b
+L48:
+    iftrue              L52
+
+    findproperty        QName(PackageNamespace(""), "_-6d")
+    pushstring          "sound.item.play.complete"
+    initproperty        QName(PackageNamespace(""), "_-6d")
+
+L52:
+    findproperty        QName(PackageNamespace(""), "_-OG")
+    pushstring          "sound.item.fade"
+    initproperty        QName(PackageNamespace(""), "_-OG")
+
+    findproperty        QName(PackageNamespace(""), "_-R2")
+    pushstring          "sound.item.fade.complete"
+    initproperty        QName(PackageNamespace(""), "_-R2")
+
+    findproperty        QName(PackageNamespace(""), "_-NW")
+    pushstring          "sound.item.load.error"
+    initproperty        QName(PackageNamespace(""), "_-NW")
+
+L61:
+    findproperty        QName(PackageNamespace(""), "_-RZ")
+    pushstring          "sound.item.load.progress"
+    initproperty        QName(PackageNamespace(""), "_-RZ")
+
+    getlocal2
+    dup
+    iftrue              L77
+
+    pop
+    getlocal0
+    jump                L76
+
+    ; 0x28
+    ; 0xAE
+    ; 0xAC
+    ; 0x97
+    ; 0xC0
+    ; 0xC5
+L76:
+    convert_b
+L77:
+    iffalse             L93
+
+    findproperty        QName(PackageNamespace(""), "_-D1")
+    pushstring          "sound.item.load.complete"
+    initproperty        QName(PackageNamespace(""), "_-D1")
+
+    findproperty        QName(PackageNamespace(""), "_-E-")
+    pushstring          "removed.all"
+    initproperty        QName(PackageNamespace(""), "_-E-")
+
+    findproperty        QName(PackageNamespace(""), "_-S-")
+    pushstring          "play.all"
+    initproperty        QName(PackageNamespace(""), "_-S-")
+
+    findproperty        QName(PackageNamespace(""), "_-Fa")
+    pushstring          "stop.all"
+    initproperty        QName(PackageNamespace(""), "_-Fa")
+
+    findproperty        QName(PackageNamespace(""), "_-Lp")
+    pushstring          "pause.all"
+    initproperty        QName(PackageNamespace(""), "_-Lp")
+
+L93:
+    findproperty        QName(PackageNamespace(""), "_-Fd")
+    pushstring          "mute.all"
+    initproperty        QName(PackageNamespace(""), "_-Fd")
+
+    findproperty        QName(PackageNamespace(""), "_-O4")
+    pushstring          "unmute.all"
+    initproperty        QName(PackageNamespace(""), "_-O4")
+
+L99:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-QN") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("sound.item.added") end
+ trait const QName(PackageNamespace(""), " use") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("sound.item.removed") end
+ trait const QName(PackageNamespace(""), "_-8G") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("sound.item.play.start") end
+ trait const QName(PackageNamespace(""), "_-FM") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("sound.item.pause") end
+ trait const QName(PackageNamespace(""), "_-2J") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("sound.item.stop") end
+ trait const QName(PackageNamespace(""), "_-6d") slotid 6 type QName(PackageNamespace(""), "String") value Utf8("sound.item.play.complete") end
+ trait const QName(PackageNamespace(""), "_-OG") slotid 7 type QName(PackageNamespace(""), "String") value Utf8("sound.item.fade") end
+ trait const QName(PackageNamespace(""), "_-R2") slotid 8 type QName(PackageNamespace(""), "String") value Utf8("sound.item.fade.complete") end
+ trait const QName(PackageNamespace(""), "_-NW") slotid 9 type QName(PackageNamespace(""), "String") value Utf8("sound.item.load.error") end
+ trait const QName(PackageNamespace(""), "_-RZ") slotid 10 type QName(PackageNamespace(""), "String") value Utf8("sound.item.load.progress") end
+ trait const QName(PackageNamespace(""), "_-D1") slotid 11 type QName(PackageNamespace(""), "String") value Utf8("sound.item.load.complete") end
+ trait const QName(PackageNamespace(""), "_-E-") slotid 12 type QName(PackageNamespace(""), "String") value Utf8("removed.all") end
+ trait const QName(PackageNamespace(""), "_-S-") slotid 13 type QName(PackageNamespace(""), "String") value Utf8("play.all") end
+ trait const QName(PackageNamespace(""), "_-Fa") slotid 14 type QName(PackageNamespace(""), "String") value Utf8("stop.all") end
+ trait const QName(PackageNamespace(""), "_-Lp") slotid 15 type QName(PackageNamespace(""), "String") value Utf8("pause.all") end
+ trait const QName(PackageNamespace(""), "_-Fd") slotid 16 type QName(PackageNamespace(""), "String") value Utf8("mute.all") end
+ trait const QName(PackageNamespace(""), "_-O4") slotid 17 type QName(PackageNamespace(""), "String") value Utf8("unmute.all") end
+end ; class

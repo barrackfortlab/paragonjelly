@@ -1,0 +1,23 @@
+method
+ refid "_-3I:_-IG/instance/getByTypes/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "int")
+ param TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageNamespace("_-3I"), "_-Aq")>)
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "types")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "type")
+   callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "indexOf"), 1
+   pushbyte            -1
+   equals
+   not
+   returnvalue
+  end ; code
+ end ; body
+end ; method

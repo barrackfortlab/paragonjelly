@@ -1,0 +1,22 @@
+method
+ refid "_-3I:_-BG/instance/_-DO/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-BA")
+ param QName(PackageNamespace("_-3I"), "_-BA")
+ returns QName(PackageNamespace(""), "int")
+ body
+  maxstack 2
+  localcount 3
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "distanceRemaining")
+   getlocal2
+   getproperty         QName(PackageNamespace(""), "distanceRemaining")
+   subtract
+   getlex              QName(PackageInternalNs("_-3I"), "sign")
+   multiply
+   returnvalue
+  end ; code
+ end ; body
+end ; method

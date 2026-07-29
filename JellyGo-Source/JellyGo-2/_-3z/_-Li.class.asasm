@@ -1,0 +1,126 @@
+class
+ refid "_-3z:_-Li"
+ instance QName(PackageNamespace("_-3z"), "_-Li")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-8x")
+  iinit
+   refid "_-3z:_-Li/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xA9
+     ; 0xC6
+     ; 0xA2
+     ; 0x1F
+     ; 0xD6
+     ; 0x96
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-3z:_-Li/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x30
+    ; 0xA2
+    ; 0x26
+    ; 0xC0
+    ; 0x2B
+    ; 0xAD
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L43
+
+    jump                L23
+
+    ; 0x21
+    ; 0xC0
+    ; 0xD6
+    ; 0xAF
+    ; 0xA2
+    ; 0x23
+L23:
+    findproperty        QName(PackageNamespace(""), "_-8O")
+    pushstring          "normal"
+    initproperty        QName(PackageNamespace(""), "_-8O")
+
+    getlocal2
+    dup
+    iftrue              L32
+
+    pop
+    getlocal1
+    convert_b
+L32:
+    iffalse             L43
+
+    findproperty        QName(PackageNamespace(""), "catch")
+    pushstring          "sequence"
+    initproperty        QName(PackageNamespace(""), "catch")
+
+    getlocal2
+    dup
+    iftrue              L42
+
+    pop
+    getlocal2
+    convert_b
+L42:
+    iffalse             L46
+
+L43:
+    findproperty        QName(PackageNamespace(""), "_-G8")
+    pushstring          "start"
+    initproperty        QName(PackageNamespace(""), "_-G8")
+
+L46:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-8O") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("normal") end
+ trait const QName(PackageNamespace(""), "catch") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("sequence") end
+ trait const QName(PackageNamespace(""), "_-G8") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("start") end
+end ; class

@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-LW:_-K6/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-K6", [PackageNamespace("_-LW")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-LW:_-K6"
+    popscope
+    initproperty        QName(PackageNamespace("_-LW"), "_-K6")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-LW"), "_-K6")
+  #include "_-K6.class.asasm"
+ end ; trait
+end ; script

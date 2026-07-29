@@ -1,0 +1,52 @@
+class
+ refid "_-5X:_-LL"
+ instance QName(PackageNamespace("_-5X"), "_-LL")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-5X:_-LL/instance/init"
+  end ; method
+  trait method QName(Namespace("_-4v"), "contains")
+   method
+    refid "_-5X:_-LL/instance/_-4v:contains"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "Boolean")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-4v"), "_-0U")
+   method
+    refid "_-5X:_-LL/instance/_-4v:_-0U"
+    returns QName(PackageNamespace("flash.geom"), "Point")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-4v"), "_-6s")
+   method
+    refid "_-5X:_-LL/instance/_-4v:_-6s"
+    returns QName(PackageNamespace(""), "Number")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-4v"), "_-F7")
+   method
+    refid "_-5X:_-LL/instance/_-4v:_-F7"
+    param QName(PackageNamespace("_-At"), "_-4N")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "Boolean")
+    flag HAS_OPTIONAL
+    optional Integer(1)
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-5X:_-LL/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

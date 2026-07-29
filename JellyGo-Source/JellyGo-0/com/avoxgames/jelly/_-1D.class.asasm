@@ -1,0 +1,1227 @@
+class
+ refid "com.avoxgames.jelly:_-1D"
+ instance QName(PackageNamespace("com.avoxgames.jelly"), "_-1D")
+  extends QName(PackageNamespace("flash.display"), "MovieClip")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Pj")
+  iinit
+   refid "com.avoxgames.jelly:_-1D/instance/init"
+   body
+    maxstack 6
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 11
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x93
+     ; 0x75
+     ; 0x1E
+     ; 0xC7
+     ; 0xAF
+     ; 0x2A
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L46
+
+     jump                L23
+
+     ; 0x1E
+     ; 0x74
+     ; 0xA4
+     ; 0xAC
+     ; 0xD3
+     ; 0xD3
+L23:
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     iffalse             L46
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushfalse
+     setproperty         QName(PackageNamespace(""), "_-94")
+
+     getlocal1
+     iftrue              L44
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "43dd49b4fdb9bede653e94468ff8df1e"
+     pushstring          "49902ffb-24ed-4e3a-a9d8-87146a33bf88-s1"
+     getlex              QName(PackageNamespace(""), "root")
+     callpropvoid        QName(PackageNamespace(""), "Log"), 3
+
+     getlocal1
+     dup
+     iffalse             L43
+
+     pop
+     getlocal2
+     convert_b
+L43:
+     iftrue              L46
+
+L44:
+     getlocal0
+     callpropvoid        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-J7"), 0
+
+L46:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen") type QName(PackageNamespace(""), "_-St") end
+  trait slot QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-LI") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-NP")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/_-NP"
+    param QName(PackageNamespace("_-RP"), "_-MW")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x97
+      ; 0xA5
+      ; 0x94
+      ; 0x02
+      ; 0xC2
+      ; 0x03
+      ; 0xA5
+      ; 0xC2
+      ; 0x03
+L13:
+      setlocal3
+
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      findpropstrict      QName(PackageNamespace(""), "Boolean")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "data")
+      callproperty        QName(PackageNamespace(""), "Boolean"), 1
+      convert_b
+      setlocal2
+
+      getlocal            4
+      iffalse             L72
+
+      getlocal2
+      iffalse             L74
+
+      jump                L36
+
+      ; 0xA6
+      ; 0xA2
+      ; 0xA0
+      ; 0x08
+      ; 0x03
+      ; 0x08
+      ; 0x03
+      ; 0xD7
+L36:
+      getlocal3
+      iftrue              L72
+
+      getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+      getlex              QName(PackageNamespace("_-RP"), "_-MW")
+      getproperty         QName(PackageNamespace(""), "_-MX")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-NP")
+      jump                L51
+
+      ; 0x1E
+      ; 0xD0
+      ; 0x78
+      ; 0xC7
+      ; 0x94
+      ; 0x03
+      ; 0x1C
+L51:
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal3
+      dup
+      iffalse             L58
+
+      pop
+      getlocal3
+      convert_b
+L58:
+      iftrue              L72
+
+      getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+      getlex              QName(PackageNamespace("_-RP"), "_-MW")
+      getproperty         QName(PackageNamespace(""), "_-CK")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-NP")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal3
+      dup
+      iffalse             L71
+
+      pop
+      getlocal1
+      convert_b
+L71:
+      iftrue              L74
+
+L72:
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-J7"), 0
+
+L74:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-J7")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/_-J7"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xA8
+      ; 0x57
+      ; 0x96
+      ; 0xD1
+      ; 0x82
+      ; 0xD6
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace(""), "_-St")
+      constructprop       QName(PackageNamespace(""), "_-St"), 0
+      initproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+
+      getlocal1
+      dup
+      iffalse             L24
+
+      pop
+      getlocal1
+      convert_b
+L24:
+      iftrue              L91
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getlocal1
+      iftrue              L81
+
+      getproperty         QName(PackageNamespace(""), "play_btn")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      findpropstrict      QName(PackageNamespace(""), "addChild")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      jump                L42
+
+      ; 0x20
+      ; 0xB3
+      ; 0xB1
+      ; 0x27
+      ; 0x1C
+      ; 0xA3
+L42:
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      getlocal1
+      iftrue              L91
+
+      getlocal0
+      callproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-1v"), 0
+      iftrue              L50
+
+      getlocal0
+      callpropvoid        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-CN"), 0
+
+L50:
+      getlex              QName(PackageNamespace(""), "loaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "ProgressEvent")
+      getproperty         QName(PackageNamespace(""), "PROGRESS")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "progress")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlex              QName(PackageNamespace(""), "loaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "complete")
+      jump                L68
+
+      ; 0x28
+      ; 0x20
+      ; 0xAA
+      ; 0x90
+      ; 0x1F
+      ; 0x28
+L68:
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal2
+      iffalse             L91
+
+      findpropstrict      QName(PackageNamespace(""), "addEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ADDED_TO_STAGE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "added")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal2
+      iffalse             L91
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+L81:
+      getproperty         QName(PackageNamespace(""), "sponsor_btn")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      findpropstrict      QName(PackageNamespace(""), "_-NQ")
+      pushstring          "preloader"
+      callproperty        QName(PackageNamespace(""), "_-NQ"), 1
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+L91:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "added")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/added"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 4
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L15
+
+      ; 0x94
+      ; 0x02
+      ; 0xC3
+      ; 0x02
+      ; 0xC2
+      ; 0x02
+      ; 0x1D
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L15:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      jump                L30
+
+      ; 0x08
+      ; 0x02
+      ; 0x26
+      ; 0xC2
+      ; 0x02
+      ; 0x73
+      ; 0x92
+      ; 0x02
+      ; 0x90
+L30:
+      iftrue              L34
+
+      pop
+      getlocal2
+      convert_b
+L34:
+      iffalse             L51
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ADDED_TO_STAGE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "added")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal3
+      dup
+      iffalse             L47
+
+      pop
+      getlocal2
+      convert_b
+L47:
+      iftrue              L51
+
+      getlex              QName(PackageNamespace(""), "stage")
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "showDefaultContextMenu")
+
+L51:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-1v")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/_-1v"
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace(""), "stage")
+      jump                L10
+
+      ; 0xC6
+      ; 0x78
+      ; 0x78
+      ; 0x95
+      ; 0x76
+      ; 0x87
+L10:
+      getproperty         QName(PackageNamespace(""), "loaderInfo")
+      getproperty         QName(PackageNamespace(""), "loaderURL")
+      coerce_s
+      setlocal1
+
+      getlex              QName(PackageNamespace(""), "RegExp")
+      pushstring          "^http:\\/\\/[^.\\/]*\\.?(kongregate\\.com|ungrounded\\.net)\\/"
+      construct           1
+      coerce              QName(PackageNamespace(""), "RegExp")
+      setlocal2
+
+      getlocal2
+      getlocal1
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "test"), 1
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-CN")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/_-CN"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0xD1
+      ; 0xA6
+      ; 0x94
+      ; 0x04
+      ; 0xD2
+      ; 0xC1
+      ; 0xD2
+L11:
+      setlocal            4
+
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.display"), "Sprite")
+      setlocal3
+
+      pushstring          "9312Q46AEC775"
+      setlocal1
+
+      findpropstrict      QName(PackageNamespace("_-NI"), "_-LH")
+      getlocal1
+      constructprop       QName(PackageNamespace("_-NI"), "_-LH"), 1
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      setlocal2
+
+      findpropstrict      QName(PackageNamespace("flash.display"), "Sprite")
+      constructprop       QName(PackageNamespace("flash.display"), "Sprite"), 0
+      coerce              QName(PackageNamespace("flash.display"), "Sprite")
+      setlocal3
+
+      getlocal            4
+      iftrue              L103
+
+      getlocal3
+      getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+      getproperty         QName(PackageNamespace(""), "x")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal            4
+      dup
+      iffalse             L51
+
+      pop
+      getlocal1
+      jump                L50
+
+      ; 0xB0
+      ; 0x62
+      ; 0x04
+      ; 0xC2
+      ; 0x04
+      ; 0x77
+      ; 0xC2
+      ; 0x02
+      ; 0xD6
+L50:
+      convert_b
+L51:
+      iftrue              L103
+
+      getlocal3
+      getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+      getproperty         QName(PackageNamespace(""), "y")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal            4
+      dup
+      iffalse             L62
+
+      pop
+      getlocal2
+      convert_b
+L62:
+      iftrue              L103
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getlocal            4
+      dup
+      iffalse             L71
+
+      pop
+      getlocal3
+      convert_b
+L71:
+      iftrue              L91
+
+      getproperty         QName(PackageNamespace(""), "_-SI")
+      jump                L80
+
+      ; 0xC0
+      ; 0xB0
+      ; 0xC0
+      ; 0x1D
+      ; 0x75
+      ; 0xD2
+L80:
+      pushfalse
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal            5
+      dup
+      iftrue              L88
+
+      pop
+      getlocal2
+      convert_b
+L88:
+      iffalse             L103
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+L91:
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+      getlocal            4
+      dup
+      iffalse             L99
+
+      pop
+      getlocal3
+      convert_b
+L99:
+      iftrue              L103
+
+      getlocal3
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+L103:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "progress")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/progress"
+    param QName(PackageNamespace("flash.events"), "ProgressEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 7
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0xC2
+      ; 0x04
+      ; 0xAF
+      ; 0xD6
+      ; 0xD6
+      ; 0xC2
+      ; 0x04
+      ; 0xC3
+      ; 0x05
+L13:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Class")
+      setlocal3
+
+      pushnull
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      setlocal            4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "bytesLoaded")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "bytesTotal")
+      divide
+      getlocal            6
+      dup
+      iftrue              L34
+
+      pop
+      getlocal1
+      convert_b
+L34:
+      iffalse             L36
+
+      convert_d
+L36:
+      setlocal2
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "_-3p")
+      getproperty         Multiname("line_mc", [PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), PackageInternalNs("com.avoxgames.jelly"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace("*", "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/progress"), PackageNamespace("com.avoxgames.jelly"), ProtectedNamespace("_-Pj"), StaticProtectedNs("_-Pj"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher")])
+      getlocal2
+      setproperty         Multiname("scaleX", [PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), PackageInternalNs("com.avoxgames.jelly"), PackageNamespace(""), Namespace("http://adobe.com/AS3/2006/builtin"), PrivateNamespace("*", "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/progress"), PackageNamespace("com.avoxgames.jelly"), ProtectedNamespace("_-Pj"), StaticProtectedNs("_-Pj"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher")])
+
+      getlocal            6
+      dup
+      iftrue              L49
+
+      pop
+      getlocal0
+      convert_b
+L49:
+      iffalse             L95
+
+      getlex              QName(PackageNamespace(""), "framesLoaded")
+      pushbyte            2
+      equals
+      dup
+      getlocal            6
+      dup
+      iftrue              L60
+
+      pop
+      getlocal0
+      convert_b
+L60:
+      iffalse             L82
+
+      jump                L69
+
+      ; 0xB3
+      ; 0x92
+      ; 0x02
+      ; 0xAF
+      ; 0x57
+      ; 0xD3
+      ; 0xD1
+L69:
+      iffalse             L81
+
+      pop
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-LI")
+      getlocal            5
+      dup
+      iffalse             L79
+
+      pop
+      getlocal1
+      convert_b
+L79:
+      iftrue              L81
+
+      not
+L81:
+      dup
+L82:
+      iffalse             L94
+
+      getlocal            6
+      dup
+      iftrue              L89
+
+      pop
+      getlocal0
+      convert_b
+L89:
+      iffalse             L93
+
+      pop
+      getlocal0
+      callproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-1v"), 0
+L93:
+      convert_b
+L94:
+      iffalse             L143
+
+L95:
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-LI")
+
+      getlocal            5
+      iftrue              L103
+
+      findpropstrict      QName(PackageNamespace(""), "gotoAndStop")
+      pushbyte            2
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+L103:
+      findpropstrict      QName(PackageNamespace(""), "Class")
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getDefinitionByName")
+      pushstring          "com.avoxgames.jelly.Screenshots_mc"
+      callproperty        QName(PackageNamespace("flash.utils"), "getDefinitionByName"), 1
+      callproperty        QName(PackageNamespace(""), "Class"), 1
+      coerce              QName(PackageNamespace(""), "Class")
+      setlocal3
+
+      jump                L120
+
+      ; 0xC3
+      ; 0x03
+      ; 0xC2
+      ; 0x03
+      ; 0x27
+      ; 0x94
+      ; 0x05
+      ; 0xD3
+      ; 0xD7
+L120:
+      getlocal            5
+      iftrue              L124
+
+      getlocal3
+      iffalse             L143
+
+L124:
+      getlocal3
+      construct           0
+      coerce              QName(PackageNamespace("flash.display"), "DisplayObject")
+      dup
+      setlocal            4
+
+      getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+      getproperty         QName(PackageNamespace(""), "x")
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal            6
+      iffalse             L140
+
+      getlocal            4
+      getlex              QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+      getproperty         QName(PackageNamespace(""), "y")
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal            5
+      iftrue              L143
+
+L140:
+      findpropstrict      QName(PackageNamespace(""), "addChild")
+      getlocal            4
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+L143:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "complete")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/complete"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 11
+     localcount 4
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L12
+
+      ; 0xD2
+      ; 0x96
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x87
+      ; 0xB3
+L12:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace(""), "loaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "ProgressEvent")
+      getproperty         QName(PackageNamespace(""), "PROGRESS")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "progress")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlex              QName(PackageNamespace(""), "loaderInfo")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "COMPLETE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "complete")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal3
+      dup
+      iffalse             L33
+
+      pop
+      getlocal1
+      convert_b
+L33:
+      iftrue              L105
+
+      getlex              QName(PackageNamespace("_-3z"), "_-Mz")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "_-3p")
+      pushdouble          1.5
+      pushstring          "y"
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "height")
+      pushbyte            50
+      add
+      jump                L55
+
+      ; 0xA6
+      ; 0xC2
+      ; 0x02
+      ; 0x96
+      ; 0xD2
+      ; 0x94
+      ; 0x02
+      ; 0x08
+      ; 0x02
+L55:
+      pushstring          "ease"
+      getlex              QName(PackageNamespace("_-o"), "_-6e")
+      getproperty         QName(PackageNamespace(""), "easeIn")
+      newobject           2
+      callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+      getlocal3
+      dup
+      iffalse             L66
+
+      pop
+      getlocal3
+      convert_b
+L66:
+      iftrue              L96
+
+      getlex              QName(PackageNamespace("_-3z"), "_-Mz")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "play_btn")
+      pushbyte            2
+      pushstring          "y"
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "height")
+      pushbyte            50
+      add
+      pushstring          "ease"
+      getlex              QName(PackageNamespace("_-o"), "_-CF")
+      getproperty         QName(PackageNamespace(""), "easeOut")
+      jump                L90
+
+      ; 0x57
+      ; 0x92
+      ; 0x02
+      ; 0x1C
+      ; 0x21
+      ; 0x92
+      ; 0x02
+      ; 0xD2
+L90:
+      pushstring          "delay"
+      pushdouble          1.5
+      newobject           3
+      callpropvoid        QName(PackageNamespace(""), "from"), 3
+
+      getlocal2
+      iffalse             L113
+
+L96:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getlocal2
+      iffalse             L107
+
+      getproperty         QName(PackageNamespace(""), "play_btn")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal3
+      iftrue              L113
+
+L105:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+L107:
+      getproperty         QName(PackageNamespace(""), "play_btn")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "start")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+L113:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "start")
+   method
+    refid "com.avoxgames.jelly:_-1D/instance/com.avoxgames.jelly:_-1D/start"
+    param QName(PackageNamespace("flash.events"), "Event")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 5
+     initscopedepth 10
+     maxscopedepth 11
+     code
+      pushfalse
+      pushtrue
+      setlocal3
+
+      jump                L12
+
+      ; 0x27
+      ; 0x92
+      ; 0x02
+      ; 0xAC
+      ; 0x94
+      ; 0x03
+      ; 0x91
+      ; 0xA2
+L12:
+      setlocal            4
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      iftrue              L25
+
+      findpropstrict      QName(PackageNamespace(""), "removeEventListener")
+      getlex              QName(PackageNamespace("flash.events"), "Event")
+      getproperty         QName(PackageNamespace(""), "ADDED_TO_STAGE")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "added")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal            4
+      iftrue              L53
+
+L25:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+      getproperty         QName(PackageNamespace(""), "play_btn")
+      getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+      getproperty         QName(PackageNamespace(""), "CLICK")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "start")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal3
+      dup
+      iftrue              L39
+
+      pop
+      getlocal3
+      convert_b
+L39:
+      iffalse             L53
+
+      getlocal0
+      jump                L51
+
+      ; 0xC4
+      ; 0xC2
+      ; 0x03
+      ; 0xC3
+      ; 0x02
+      ; 0xA2
+      ; 0x92
+      ; 0x03
+      ; 0xAA
+L51:
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "screen")
+
+L53:
+      jump                L60
+
+L54:
+      label
+      findpropstrict      QName(PackageNamespace(""), "removeChildAt")
+      pushbyte            0
+      callpropvoid        QName(PackageNamespace(""), "removeChildAt"), 1
+
+      getlocal3
+      iffalse             L65
+
+L60:
+      getlex              QName(PackageNamespace(""), "numChildren")
+      pushbyte            0
+      ifgt                L54
+
+      getlocal            4
+      iftrue              L68
+
+L65:
+      findpropstrict      QName(PackageNamespace(""), "gotoAndStop")
+      pushbyte            3
+      callpropvoid        QName(PackageNamespace(""), "gotoAndStop"), 1
+
+L68:
+      findpropstrict      QName(PackageNamespace(""), "Class")
+      findpropstrict      QName(PackageNamespace("flash.utils"), "getDefinitionByName")
+      pushstring          "com.avoxgames.jelly.Main"
+      callproperty        QName(PackageNamespace("flash.utils"), "getDefinitionByName"), 1
+      callproperty        QName(PackageNamespace(""), "Class"), 1
+      coerce              QName(PackageNamespace(""), "Class")
+      jump                L81
+
+      ; 0xD3
+      ; 0x90
+      ; 0x26
+      ; 0x76
+      ; 0xA5
+      ; 0xD2
+L81:
+      setlocal2
+
+      getlocal3
+      dup
+      iftrue              L88
+
+      pop
+      getlocal3
+      convert_b
+L88:
+      iffalse             L104
+
+      getlocal2
+      iffalse             L104
+
+      getlocal            4
+      dup
+      iffalse             L97
+
+      pop
+      getlocal2
+      convert_b
+L97:
+      iftrue              L104
+
+      findpropstrict      QName(PackageNamespace(""), "addChild")
+      findpropstrict      QName(PackageNamespace("flash.display"), "DisplayObject")
+      getlocal2
+      construct           0
+      callproperty        QName(PackageNamespace("flash.display"), "DisplayObject"), 1
+      callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+L104:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "com.avoxgames.jelly:_-1D/class/init"
+  body
+   maxstack 6
+   localcount 3
+   initscopedepth 9
+   maxscopedepth 10
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x23
+    ; 0xA9
+    ; 0xA8
+    ; 0xA9
+    ; 0xC7
+    ; 0xB3
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L22
+
+    findproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+    findpropstrict      QName(PackageNamespace("flash.geom"), "Point")
+    pushshort           250
+    pushshort           255
+    constructprop       QName(PackageNamespace("flash.geom"), "Point"), 2
+    initproperty        QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si")
+
+L22:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace("*", "com.avoxgames.jelly:_-1D"), "_-Si") slotid 1 type QName(PackageNamespace("flash.geom"), "Point") end
+ trait method QName(PackageNamespace(""), "_-NQ") flag FINAL dispid 3
+  method
+   refid "com.avoxgames.jelly:_-1D/class/_-NQ"
+   param QName(PackageNamespace(""), "String")
+   returns QName(PackageNamespace(""), "Function")
+   flag NEED_ACTIVATION
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 10
+    maxscopedepth 12
+    code
+     getlocal0
+     pushscope
+
+     newactivation
+     jump                L10
+
+     ; 0x23
+     ; 0x82
+     ; 0x27
+     ; 0xA1
+     ; 0x77
+     ; 0xA5
+L10:
+     dup
+     setlocal2
+
+     pushscope
+
+     getscopeobject      1
+     getlocal1
+     setslot             1
+
+     newfunction         "com.avoxgames.jelly:_-1D/class/_-NQ/inline_method"
+     returnvalue
+    end ; code
+    trait slot QName(PackageInternalNs("com.avoxgames.jelly"), "from") slotid 1 type QName(PackageNamespace(""), "String") end
+   end ; body
+  end ; method
+ end ; trait
+end ; class

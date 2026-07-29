@@ -1,0 +1,32 @@
+method
+ refid "_-3I:_-5h/instance/init/inline_method#21"
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ACTIVATION
+ body
+  maxstack 7
+  localcount 2
+  initscopedepth 7
+  maxscopedepth 8
+  code
+   newactivation
+   dup
+   setlocal1
+
+   pushscope
+
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-5h"), "_-QR")
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   pushstring          "capture"
+   pushbyte            50
+   getlex              QName(PackageInternalNs("_-3I"), "game")
+   getlex              QName(PackageInternalNs("_-3I"), "lab")
+   getproperty         QName(PackageNamespace(""), "level")
+   pushbyte            2
+   lessthan
+   newfunction         "_-3I:_-5h/instance/init/inline_method#20"
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-5h"), "_-QR"), 6
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

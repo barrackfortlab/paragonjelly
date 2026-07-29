@@ -1,0 +1,30 @@
+method
+ refid "_-3I:_-DN/instance/getPlayersAlive/inline_method"
+ param QName(PackageNamespace(""), "uint")
+ param QName(PackageNamespace(""), "int")
+ param QName(PackageNamespace(""), "Array")
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getlex              QName(PackageNamespace("_-6O"), "_-4g")
+   getproperty         QName(PackageNamespace(""), "_-N7")
+   equals
+   not
+   dup
+   iffalse             L12
+
+   pop
+   findpropstrict      QName(PackageNamespace(""), "IsAlive")
+   getlocal1
+   callproperty        QName(PackageNamespace(""), "IsAlive"), 1
+   convert_b
+L12:
+   returnvalue
+  end ; code
+ end ; body
+end ; method

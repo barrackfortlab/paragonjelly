@@ -1,0 +1,22 @@
+method
+ refid "_-3I:_-Ot/instance/init/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "container")
+   getproperty         Multiname("bonuslight", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")])
+   callpropvoid        Multiname("stop", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")]), 0
+
+   getlex              QName(PackageInternalNs("_-3I"), "container")
+   getproperty         Multiname("bonuslight", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")])
+   pushfalse
+   setproperty         Multiname("visible", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")])
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

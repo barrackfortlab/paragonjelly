@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-FN:_-9p/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-FN:_-9p"
+    popscope
+    initproperty        QName(PackageNamespace("_-FN"), "_-9p")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-FN"), "_-9p") slotid 1
+  #include "_-9p.class.asasm"
+ end ; trait
+end ; script

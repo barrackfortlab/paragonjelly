@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "var:_-Py/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Py", [PackageNamespace("var")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "var:_-Py"
+    popscope
+    initproperty        QName(PackageNamespace("var"), "_-Py")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("var"), "_-Py")
+  #include "_-Py.class.asasm"
+ end ; trait
+end ; script

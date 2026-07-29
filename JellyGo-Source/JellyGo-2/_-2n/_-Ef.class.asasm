@@ -1,0 +1,207 @@
+class
+ refid "_-2n:_-Ef"
+ instance QName(PackageNamespace("_-2n"), "_-Ef")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-0Z")
+  iinit
+   refid "_-2n:_-Ef/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x57
+     ; 0xA6
+     ; 0x96
+     ; 0x57
+     ; 0x23
+     ; 0xAE
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-2n:_-Ef/class/init"
+  body
+   maxstack 5
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x87
+    ; 0xB0
+    ; 0xAE
+    ; 0x73
+    ; 0xD6
+    ; 0xD0
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    jump                L21
+
+    ; 0x20
+    ; 0xD6
+    ; 0xA0
+    ; 0x30
+    ; 0xD1
+    ; 0xA9
+L21:
+    getlocal2
+    dup
+    iftrue              L27
+
+    pop
+    getlocal0
+    convert_b
+L27:
+    iffalse             L42
+
+    findproperty        QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-7x")
+    pushshort           180
+    getlex              QName(PackageNamespace(""), "Math")
+    getproperty         QName(PackageNamespace(""), "PI")
+    divide
+    initproperty        QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-7x")
+
+    getlocal1
+    iftrue              L42
+
+    findproperty        QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-JS")
+    getlex              QName(PackageNamespace(""), "Math")
+    getproperty         QName(PackageNamespace(""), "PI")
+    pushshort           180
+    divide
+    initproperty        QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-JS")
+
+L42:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-7x") slotid 1 type QName(PackageNamespace(""), "Number") value Double(57.29577951308232) end
+ trait const QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-JS") slotid 2 type QName(PackageNamespace(""), "Number") value Double(0.017453292519943296) end
+ trait method QName(PackageNamespace(""), "_-54") flag FINAL dispid 3
+  method
+   refid "_-2n:_-Ef/class/_-54"
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L11
+
+     ; 0x29
+     ; 0xD6
+     ; 0x07
+     ; 0x57
+     ; 0x27
+     ; 0x94
+     ; 0x02
+L11:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getlocal3
+     dup
+     iffalse             L21
+
+     pop
+     getlocal0
+     convert_b
+L21:
+     iftrue              L24
+
+     getlex              QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-7x")
+     multiply
+L24:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-CB") flag FINAL dispid 4
+  method
+   refid "_-2n:_-Ef/class/_-CB"
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L11
+
+     ; 0xC3
+     ; 0x02
+     ; 0xD6
+     ; 0x70
+     ; 0x75
+     ; 0xD2
+     ; 0xD2
+L11:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getlocal3
+     iftrue              L19
+
+     getlex              QName(PrivateNamespace("*", "_-2n:_-Ef/class"), "_-JS")
+     multiply
+L19:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

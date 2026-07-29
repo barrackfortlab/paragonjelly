@@ -1,0 +1,28 @@
+method
+ refid "var:_-Qz/instance/var:_-Qz/instance/scrollHats/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 12
+  maxscopedepth 12
+  code
+   findproperty        QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "locked")
+   pushfalse
+   initproperty        QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "locked")
+
+   getlex              QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "newHat")
+   getlex              QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "currentHatIndex")
+   ifeq                L11
+
+   findpropstrict      QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "scrollHats")
+   getlex              QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "newHat")
+   getlex              QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "currentHatIndex")
+   subtract
+   callpropvoid        QName(PrivateNamespace("*", "var:_-Qz/instance#0"), "scrollHats"), 1
+
+L11:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

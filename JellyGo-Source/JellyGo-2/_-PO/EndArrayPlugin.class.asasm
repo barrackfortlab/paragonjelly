@@ -1,0 +1,872 @@
+class
+ refid "_-PO:EndArrayPlugin"
+ instance QName(PackageNamespace("_-PO"), "EndArrayPlugin")
+  extends QName(PackageNamespace("_-PO"), "_-Lg")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-MZ")
+  iinit
+   refid "_-PO:EndArrayPlugin/instance/init#0"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xC7
+     ; 0x97
+     ; 0xA0
+     ; 0x27
+     ; 0x20
+     ; 0xA7
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal0
+     convert_b
+L19:
+     iftrue              L48
+
+     getlocal0
+     jump                L28
+
+     ; 0xA5
+     ; 0x1D
+     ; 0x82
+     ; 0x70
+     ; 0x26
+     ; 0x73
+L28:
+     newarray            0
+     initproperty        QName(ProtectedNamespace("_-MZ"), "_-DC")
+
+     getlocal2
+     dup
+     jump                L39
+
+     ; 0x82
+     ; 0xAA
+     ; 0x73
+     ; 0xAA
+     ; 0x87
+     ; 0x85
+L39:
+     iffalse             L43
+
+     pop
+     getlocal0
+     convert_b
+L43:
+     iftrue              L48
+
+     getlocal0
+     constructsuper      0
+
+     getlocal1
+     iffalse             L62
+
+L48:
+     getlocal0
+     pushstring          "endArray"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal1
+     dup
+     iftrue              L57
+
+     pop
+     getlocal1
+     convert_b
+L57:
+     iffalse             L62
+
+     getlocal0
+     pushstring          "endArray"
+     newarray            1
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+L62:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-MZ"), "_-Ro") type QName(PackageNamespace(""), "Array") end
+  trait slot QName(ProtectedNamespace("_-MZ"), "_-DC") type QName(PackageNamespace(""), "Array") end
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "_-PO:EndArrayPlugin/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("_-3z"), "_-5A")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 5
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L10
+
+      ; 0x26
+      ; 0xC5
+      ; 0xD3
+      ; 0x20
+      ; 0xA8
+      ; 0xA1
+L10:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iftrue              L19
+
+      pop
+      getlocal0
+      convert_b
+L19:
+      iffalse             L58
+
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Array")
+      istypelate
+      not
+      getlocal            4
+      jump                L35
+
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0xA2
+      ; 0x23
+      ; 0xA1
+      ; 0xC2
+      ; 0x03
+L35:
+      iffalse             L83
+
+      dup
+      iftrue              L55
+
+      pop
+      getlocal            5
+      iftrue              L76
+
+      getlocal2
+      getlex              QName(PackageNamespace(""), "Array")
+      jump                L53
+
+      ; 0x77
+      ; 0x08
+      ; 0x04
+      ; 0xD2
+      ; 0xC7
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x03
+L53:
+      istypelate
+      not
+L55:
+      iffalse             L76
+
+      getlocal            4
+      iffalse             L76
+
+L58:
+      pushfalse
+      getlocal            4
+      iffalse             L83
+
+      returnvalue
+
+      ; 0x62
+      ; 0x04
+      ; 0x2A
+      ; 0x11
+      ; 0x03
+      ; 0x00
+      ; 0x00
+      ; 0x29
+      ; 0xD1
+      ; 0x76
+      ; 0x12
+      ; 0x0A
+      ; 0x00
+      ; 0x00
+L76:
+      getlocal0
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Array")
+      astypelate
+      getlocal2
+      callpropvoid        QName(PackageNamespace(""), "init"), 2
+
+      pushtrue
+L83:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "init")
+   method
+    refid "_-PO:EndArrayPlugin/instance/init#1"
+    param QName(PackageNamespace(""), "Array")
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 10
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L12
+
+      ; 0x76
+      ; 0xA6
+      ; 0x92
+      ; 0x02
+      ; 0x08
+      ; 0x03
+      ; 0x75
+      ; 0xC1
+L12:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      iftrue              L20
+
+      getlocal0
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-MZ"), "_-Ro")
+
+L20:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal3
+
+      jump                L126
+
+L25:
+      label
+      getlocal1
+      getlocal            5
+      dup
+      iffalse             L33
+
+      pop
+      getlocal0
+      convert_b
+L33:
+      iftrue              L76
+
+      getlocal3
+      getlocal            5
+      iftrue              L77
+
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      getlocal2
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      equals
+      getlocal            5
+      iftrue              L83
+
+      not
+      getlocal            5
+      iftrue              L82
+
+      dup
+      iffalse             L83
+
+      getlocal            5
+      iftrue              L82
+
+      pop
+      getlocal            5
+      dup
+      iffalse             L67
+
+      jump                L64
+
+      ; 0x77
+      ; 0x87
+      ; 0xD7
+      ; 0x92
+      ; 0x04
+      ; 0x76
+      ; 0x63
+      ; 0x04
+L64:
+      pop
+      getlocal3
+      convert_b
+L67:
+      iftrue              L135
+
+      getlocal1
+      getlocal            5
+      dup
+      iffalse             L75
+
+      pop
+      getlocal0
+      convert_b
+L75:
+      iftrue              L93
+
+L76:
+      getlocal3
+L77:
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      pushnull
+      equals
+      getlocal            5
+      iftrue              L83
+
+L82:
+      not
+L83:
+      iffalse             L126
+
+      getlocal            4
+      dup
+      iftrue              L90
+
+      pop
+      getlocal0
+      convert_b
+L90:
+      iffalse             L135
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-DC")
+L93:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-DC")
+      getproperty         QName(PackageNamespace(""), "length")
+      findpropstrict      QName(PrivateNamespace("*", "_-PO:EndArrayPlugin"), "ArrayTweenInfo")
+      getlocal3
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-Ro")
+      jump                L112
+
+      ; 0x08
+      ; 0x03
+      ; 0x94
+      ; 0x03
+      ; 0xC0
+      ; 0x92
+      ; 0x02
+      ; 0xC3
+      ; 0x03
+      ; 0xC2
+      ; 0x04
+L112:
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      getlocal2
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-Ro")
+      getlocal3
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      subtract
+      constructprop       QName(PrivateNamespace("*", "_-PO:EndArrayPlugin"), "ArrayTweenInfo"), 3
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+
+      getlocal            4
+      iffalse             L135
+
+L126:
+      getlocal3
+      getlocal            4
+      iffalse             L134
+
+      dup
+      getlocal            5
+      iftrue              L133
+
+      decrement_i
+L133:
+      setlocal3
+
+L134:
+      iftrue              L25
+
+L135:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "changeFactor") flag OVERRIDE
+   method
+    refid "_-PO:EndArrayPlugin/instance/changeFactor/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 7
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0x94
+      ; 0x04
+      ; 0x08
+      ; 0x05
+      ; 0x85
+      ; 0x77
+      ; 0x92
+      ; 0x04
+      ; 0x70
+L13:
+      setlocal            5
+
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PrivateNamespace("*", "_-PO:EndArrayPlugin"), "ArrayTweenInfo")
+      setlocal3
+
+      pushnan
+      setlocal            4
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-DC")
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal2
+
+      getlocal            5
+      dup
+      iffalse             L33
+
+      pop
+      getlocal3
+      convert_b
+L33:
+      iftrue              L37
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "round")
+      iffalse             L204
+
+L37:
+      jump                L173
+
+L38:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-DC")
+      getlocal            6
+      dup
+      iftrue              L47
+
+      pop
+      getlocal0
+      convert_b
+L47:
+      iffalse             L208
+
+      getlocal2
+      getlocal            6
+      dup
+      iftrue              L55
+
+      pop
+      getlocal1
+      convert_b
+L55:
+      iffalse             L209
+
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      coerce              QName(PrivateNamespace("*", "_-PO:EndArrayPlugin"), "ArrayTweenInfo")
+      setlocal3
+
+      getlocal            5
+      dup
+      iffalse             L65
+
+      pop
+      getlocal3
+      convert_b
+L65:
+      iftrue              L160
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal            5
+      iftrue              L99
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal            6
+      dup
+      iftrue              L78
+
+      pop
+      getlocal2
+      convert_b
+L78:
+      iffalse             L100
+
+      getlocal1
+      multiply
+      getlocal            6
+      dup
+      iftrue              L87
+
+      pop
+      getlocal3
+      convert_b
+L87:
+      iffalse             L100
+
+      add
+      getlocal            5
+      iftrue              L99
+
+      convert_d
+      getlocal            6
+      dup
+      iftrue              L98
+
+      pop
+      getlocal0
+      convert_b
+L98:
+      iffalse             L101
+
+L99:
+      dup
+L100:
+      setlocal            4
+
+L101:
+      pushbyte            0
+      ifngt               L161
+
+      getlocal            6
+      dup
+      iftrue              L109
+
+      pop
+      getlocal0
+      convert_b
+L109:
+      iffalse             L173
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-Ro")
+      getlocal            5
+      iftrue              L163
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "index")
+      getlocal            5
+      iftrue              L165
+
+      getlocal            4
+      getlocal            5
+      iftrue              L146
+
+      jump                L130
+
+      ; 0x07
+      ; 0x92
+      ; 0x03
+      ; 0x1F
+      ; 0x21
+      ; 0xA3
+      ; 0xC2
+      ; 0x04
+L130:
+      pushdouble          0.5
+      getlocal            6
+      dup
+      iftrue              L137
+
+      pop
+      getlocal1
+      convert_b
+L137:
+      iffalse             L169
+
+      add
+      getlocal            5
+      dup
+      iffalse             L145
+
+      pop
+      getlocal0
+      convert_b
+L145:
+      iftrue              L170
+
+L146:
+      pushbyte            0
+      getlocal            6
+      dup
+      iftrue              L153
+
+      pop
+      getlocal1
+      convert_b
+L153:
+      iffalse             L171
+
+      rshift
+      getlocal            6
+      iffalse             L172
+
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+
+      getlocal            6
+      iffalse             L173
+
+L160:
+      jump                L173
+
+L161:
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-Ro")
+L163:
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "index")
+L165:
+      getlocal            4
+      getlocal            5
+      iftrue              L170
+
+      pushdouble          0.5
+L169:
+      subtract
+L170:
+      pushbyte            0
+L171:
+      rshift
+L172:
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+
+L173:
+      getlocal2
+      getlocal            6
+      dup
+      iftrue              L180
+
+      pop
+      getlocal0
+      convert_b
+L180:
+      iffalse             L262
+
+      dup
+      getlocal            6
+      dup
+      iftrue              L188
+
+      pop
+      getlocal2
+      convert_b
+L188:
+      iffalse             L261
+
+      decrement_i
+      getlocal            6
+      iffalse             L260
+
+      setlocal2
+
+      getlocal            5
+      dup
+      iffalse             L199
+
+      pop
+      getlocal2
+      convert_b
+L199:
+      iftrue              L257
+
+      iftrue              L38
+
+      getlocal            5
+      iftrue              L263
+
+      jump                L263
+
+L204:
+      jump                L249
+
+L205:
+      label
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-DC")
+L208:
+      getlocal2
+L209:
+      getproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+      coerce              QName(PrivateNamespace("*", "_-PO:EndArrayPlugin"), "ArrayTweenInfo")
+      setlocal3
+
+      getlocal            5
+      iftrue              L249
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-MZ"), "_-Ro")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "index")
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "start")
+      getlocal            6
+      dup
+      iftrue              L226
+
+      pop
+      getlocal0
+      convert_b
+L226:
+      iffalse             L248
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "change")
+      getlocal            6
+      dup
+      jump                L240
+
+      ; 0xC3
+      ; 0x05
+      ; 0xA2
+      ; 0xA9
+      ; 0xD0
+      ; 0xC3
+      ; 0x04
+      ; 0x93
+L240:
+      iftrue              L244
+
+      pop
+      getlocal2
+      convert_b
+L244:
+      iffalse             L247
+
+      getlocal1
+      multiply
+L247:
+      add
+L248:
+      setproperty         MultinameL([PrivateNamespace("*", "_-PO:EndArrayPlugin/instance"), PackageNamespace(""), ProtectedNamespace("_-MZ"), PackageNamespace("_-3z"), PrivateNamespace("*", "_-PO:EndArrayPlugin"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-MZ"), StaticProtectedNs("_-4r")])
+
+L249:
+      getlocal2
+      getlocal            6
+      dup
+      iftrue              L256
+
+      pop
+      getlocal3
+      convert_b
+L256:
+      iffalse             L262
+
+L257:
+      dup
+      getlocal            6
+      iffalse             L261
+
+L260:
+      decrement_i
+L261:
+      setlocal2
+
+L262:
+      iftrue              L205
+
+L263:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-PO:EndArrayPlugin/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x74
+    ; 0x74
+    ; 0x1C
+    ; 0x95
+    ; 0x23
+    ; 0x57
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iftrue              L18
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+L18:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

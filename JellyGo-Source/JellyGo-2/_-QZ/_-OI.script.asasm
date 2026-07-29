@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-QZ:_-OI/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-OI", [PackageNamespace("_-QZ")])
+    pushnull
+    newclass            "_-QZ:_-OI"
+    initproperty        QName(PackageNamespace("_-QZ"), "_-OI")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-QZ"), "_-OI")
+  #include "_-OI.class.asasm"
+ end ; trait
+end ; script

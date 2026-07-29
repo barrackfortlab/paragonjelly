@@ -1,0 +1,169 @@
+class
+ refid "_-FN:_-GJ"
+ instance QName(PackageNamespace("_-FN"), "_-GJ")
+  extends QName(PackageNamespace("_-Gj"), "_-Ma")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-0H")
+  iinit
+   refid "_-FN:_-GJ/instance/init"
+   body
+    maxstack 8
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x87
+     ; 0x07
+     ; 0x91
+     ; 0xB1
+     ; 0x78
+     ; 0x28
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L27
+
+     jump                L23
+
+     ; 0xD7
+     ; 0xA4
+     ; 0xC4
+     ; 0xC5
+     ; 0xA0
+     ; 0x20
+L23:
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     iffalse             L45
+
+L27:
+     getlocal0
+     findpropstrict      QName(PackageNamespace("_-Ft"), "EventListenerManager")
+     constructprop       QName(PackageNamespace("_-Ft"), "EventListenerManager"), 0
+     initproperty        QName(ProtectedNamespace("_-0H"), "ELM")
+
+     getlocal1
+     iftrue              L45
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("_-Pe"), "_-1g")
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "Main")
+     getproperty         QName(PackageNamespace(""), "_-8t")
+     getproperty         QName(PackageNamespace(""), "width")
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "Main")
+     getproperty         QName(PackageNamespace(""), "_-8t")
+     getproperty         QName(PackageNamespace(""), "height")
+     pushbyte            0
+     pushdouble          0.5
+     constructprop       QName(PackageNamespace("_-Pe"), "_-1g"), 4
+     initproperty        QName(ProtectedNamespace("_-0H"), "fade")
+
+L45:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(ProtectedNamespace("_-0H"), "fade") type QName(PackageNamespace("_-Pe"), "_-1g") end
+  trait slot QName(ProtectedNamespace("_-0H"), "ELM") type QName(PackageNamespace("_-Ft"), "EventListenerManager") end
+  trait method QName(PackageNamespace(""), "Exit") flag OVERRIDE
+   method
+    refid "_-FN:_-GJ/instance/Exit"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 11
+     maxscopedepth 12
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x82
+      ; 0xA3
+      ; 0x1D
+      ; 0x96
+      ; 0xA8
+      ; 0x70
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      jump                L20
+
+      ; 0xA4
+      ; 0x75
+      ; 0xAA
+      ; 0xA9
+      ; 0xD0
+      ; 0xC4
+L20:
+      getlocal2
+      dup
+      iffalse             L26
+
+      pop
+      getlocal2
+      convert_b
+L26:
+      iftrue              L40
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-0H"), "ELM")
+      callpropvoid        QName(PackageNamespace(""), "removeAll"), 0
+
+      getlocal2
+      dup
+      iffalse             L36
+
+      pop
+      getlocal1
+      convert_b
+L36:
+      iftrue              L40
+
+      getlocal0
+      pushnull
+      initproperty        QName(ProtectedNamespace("_-0H"), "fade")
+
+L40:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-FN:_-GJ/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

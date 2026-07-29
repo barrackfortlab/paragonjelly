@@ -1,0 +1,1851 @@
+class
+ refid "_-RP:_-OP"
+ instance QName(PackageInternalNs("_-RP"), "_-OP")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag FINAL
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-M0")
+  iinit
+   refid "_-RP:_-OP/instance/init"
+   body
+    maxstack 7
+    localcount 5
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0x08
+     ; 0x02
+     ; 0x92
+     ; 0x03
+     ; 0x95
+     ; 0x73
+     ; 0x30
+     ; 0xA4
+L12:
+     setlocal3
+
+     setlocal            4
+
+     pushfalse
+     pushtrue
+     setlocal1
+
+     getlocal            4
+     dup
+     iftrue              L23
+
+     pop
+     getlocal0
+     convert_b
+L23:
+     iffalse             L35
+
+     newfunction         "_-RP:_-OP/instance/init/inline_method"
+     pop
+     jump                L35
+
+     ; 0x96
+     ; 0x1C
+     ; 0xB1
+     ; 0x94
+     ; 0x02
+     ; 0xA6
+     ; 0x92
+     ; 0x02
+L35:
+     jump                L42
+
+     ; 0x93
+     ; 0xC0
+     ; 0xA7
+     ; 0x1E
+     ; 0xD6
+     ; 0x93
+L42:
+     setlocal2
+
+     jump                L52
+
+     ; 0xD0
+     ; 0xAF
+     ; 0xB0
+     ; 0xD1
+     ; 0xC3
+     ; 0x02
+     ; 0x08
+     ; 0x02
+L52:
+     getlocal0
+     pushscope
+
+     getlocal3
+     iftrue              L75
+
+     getlocal1
+     getlocal3
+     dup
+     iffalse             L63
+
+     pop
+     getlocal0
+     convert_b
+L63:
+     iftrue              L65
+
+     not
+L65:
+     iftrue              L75
+
+     getlocal            4
+     dup
+     iftrue              L72
+
+     pop
+     getlocal1
+     convert_b
+L72:
+     iffalse             L75
+
+     getlocal0
+     constructsuper      0
+
+L75:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-RP:_-OP/class/init"
+  body
+   maxstack 8
+   localcount 5
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L12
+
+    ; 0x27
+    ; 0x08
+    ; 0x03
+    ; 0xA8
+    ; 0x29
+    ; 0x08
+    ; 0x03
+    ; 0xC6
+L12:
+    setlocal3
+
+    setlocal            4
+
+    pushfalse
+    pushtrue
+    setlocal1
+
+    getlocal3
+    dup
+    iffalse             L23
+
+    pop
+    getlocal2
+    convert_b
+L23:
+    iftrue              L26
+
+    newfunction         "_-RP:_-OP/class/init/inline_method"
+    pop
+L26:
+    jump                L33
+
+    ; 0xA7
+    ; 0xC0
+    ; 0xC0
+    ; 0xD2
+    ; 0x26
+    ; 0x95
+L33:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal            4
+    iffalse             L74
+
+    getlocal1
+    getlocal3
+    iftrue              L126
+
+    not
+    getlocal3
+    dup
+    iffalse             L48
+
+    pop
+    getlocal1
+    convert_b
+L48:
+    iftrue              L82
+
+    iftrue              L139
+
+    findproperty        QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-P3")
+    jump                L72
+
+    ; 0x90
+    ; 0xA4
+    ; 0xA3
+    ; 0xC4
+    ; 0xA5
+    ; 0x2B
+    ; 0x10
+    ; 0x0A
+    ; 0x00
+    ; 0x00
+    ; 0x82
+    ; 0x94
+    ; 0x03
+    ; 0xC2
+    ; 0x03
+    ; 0xAA
+    ; 0x92
+    ; 0x03
+    ; 0xC3
+    ; 0x03
+L72:
+    pushstring          "vcheck.submityourgame.com"
+    setproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-P3")
+
+L74:
+    getlocal1
+    getlocal3
+    dup
+    iffalse             L81
+
+    pop
+    getlocal3
+    convert_b
+L81:
+    iftrue              L126
+
+L82:
+    iffalse             L135
+
+    findproperty        QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+    findpropstrict      QName(PackageNamespace("flash.net"), "URLLoader")
+    constructprop       QName(PackageNamespace("flash.net"), "URLLoader"), 0
+    setproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+
+    getlocal            4
+    dup
+    iftrue              L93
+
+    pop
+    getlocal3
+    convert_b
+L93:
+    iffalse             L135
+
+    getlocal1
+    getlocal3
+    dup
+    iffalse             L101
+
+    pop
+    getlocal2
+    convert_b
+L101:
+    iftrue              L126
+
+    iffalse             L135
+
+    findproperty        QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+    findpropstrict      QName(PackageNamespace("flash.net"), "URLRequest")
+    constructprop       QName(PackageNamespace("flash.net"), "URLRequest"), 0
+    setproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+
+    jump                L116
+
+    ; 0xD6
+    ; 0x08
+    ; 0x02
+    ; 0x2B
+    ; 0xD3
+    ; 0xD6
+    ; 0xC2
+    ; 0x03
+L116:
+    getlocal3
+    dup
+    iffalse             L122
+
+    pop
+    getlocal3
+    convert_b
+L122:
+    iftrue              L135
+
+    getlocal1
+    getlocal            4
+    iffalse             L127
+
+L126:
+    not
+L127:
+    iftrue              L139
+
+    getlocal3
+    dup
+    iffalse             L134
+
+    pop
+    getlocal0
+    convert_b
+L134:
+    iftrue              L139
+
+L135:
+    findproperty        QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-5t")
+    findpropstrict      QName(PackageNamespace("flash.net"), "URLVariables")
+    constructprop       QName(PackageNamespace("flash.net"), "URLVariables"), 0
+    setproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-5t")
+
+L139:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait slot QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5") slotid 3 type QName(PackageNamespace("flash.net"), "URLLoader") end
+ trait method QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"") flag FINAL dispid 5
+  method
+   refid "_-RP:_-OP/class/_-RP:_-OP/class/\""
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 10
+    localcount 7
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L15
+
+     ; 0x92
+     ; 0x05
+     ; 0xC3
+     ; 0x05
+     ; 0x08
+     ; 0x05
+     ; 0x92
+     ; 0x04
+     ; 0xD7
+     ; 0x08
+     ; 0x04
+L15:
+     setlocal            5
+
+     setlocal            6
+
+     pushfalse
+     pushtrue
+     getlocal            5
+     iftrue              L29
+
+     swap
+     getlocal            5
+     dup
+     iffalse             L28
+
+     pop
+     getlocal2
+     convert_b
+L28:
+     iftrue              L31
+
+L29:
+     newfunction         "_-RP:_-OP/class/_-RP:_-OP/class/\"/inline_method"
+     pop
+L31:
+     jump                L40
+
+     ; 0xD2
+     ; 0xD7
+     ; 0xC2
+     ; 0x02
+     ; 0xD6
+     ; 0xD2
+     ; 0xC2
+     ; 0x03
+L40:
+     setlocal3
+
+     setlocal            4
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     getproperty         QName(PackageNamespace(""), "target")
+     getlex              QName(PackageNamespace("flash.net"), "URLLoader")
+     astypelate
+     coerce              QName(PackageNamespace("flash.net"), "URLLoader")
+     setlocal2
+
+     getlocal3
+     getlocal            5
+     dup
+     iffalse             L57
+
+     pop
+     getlocal2
+     convert_b
+L57:
+     iftrue              L123
+
+     iftrue              L147
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushtrue
+     setproperty         QName(PackageInternalNs("_-RP"), "_-Sl")
+
+     getlocal            4
+     getlocal            6
+     dup
+     iftrue              L69
+
+     pop
+     getlocal2
+     convert_b
+L69:
+     iffalse             L146
+
+     not
+     getlocal            6
+     dup
+     iftrue              L77
+
+     pop
+     getlocal2
+     convert_b
+L77:
+     iffalse             L146
+
+     iftrue              L147
+
+     getlocal            5
+     iftrue              L147
+
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     callproperty        QName(PackageInternalNs("_-RP"), "8!"), 0
+     getlocal3
+     iftrue              L134
+
+     jump                L106
+
+     ; 0xA7
+     ; 0xA8
+     ; 0x92
+     ; 0x03
+     ; 0xA6
+     ; 0x78
+     ; 0xC2
+     ; 0x02
+     ; 0x10
+     ; 0x08
+     ; 0x00
+     ; 0x00
+     ; 0xD2
+     ; 0x63
+     ; 0x05
+     ; 0x94
+     ; 0x05
+     ; 0x70
+     ; 0xD0
+     ; 0xD6
+L106:
+     pop
+     getlocal            6
+     iffalse             L113
+
+     getlocal            4
+     getlocal            5
+     iftrue              L146
+
+     iffalse             L199
+
+L113:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     callproperty        QName(PackageInternalNs("_-RP"), "Visit"), 0
+     getlocal3
+     iftrue              L198
+
+     pop
+     getlocal            5
+     iftrue              L137
+
+     getlocal3
+     getlocal            5
+     iftrue              L146
+
+L123:
+     iftrue              L199
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     callproperty        QName(PackageInternalNs("_-RP"), "super"), 1
+     pushbyte            1
+     add
+     callproperty        QName(PackageInternalNs("_-RP"), "5"), 2
+     getlocal            4
+     iffalse             L198
+
+L134:
+     pop
+     getlocal            5
+     iftrue              L199
+
+L137:
+     jump                L145
+
+     ; 0x23
+     ; 0x29
+     ; 0xD3
+     ; 0xD6
+     ; 0xC3
+     ; 0x02
+     ; 0x30
+L145:
+     getlocal            4
+L146:
+     iffalse             L199
+
+L147:
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "Fail: "
+     getlocal            5
+     iftrue              L184
+
+     getlocal            4
+     getlocal            5
+     dup
+     iffalse             L158
+
+     pop
+     getlocal3
+     convert_b
+L158:
+     iftrue              L191
+
+     not
+     getlocal            6
+     dup
+     iftrue              L166
+
+     pop
+     getlocal2
+     convert_b
+L166:
+     iffalse             L187
+
+     iftrue              L197
+
+     getlocal1
+     jump                L176
+
+     ; 0xA9
+     ; 0x95
+     ; 0xD3
+     ; 0x70
+     ; 0xD2
+     ; 0x23
+L176:
+     add
+     getlocal            6
+     dup
+     iftrue              L183
+
+     pop
+     getlocal3
+     convert_b
+L183:
+     iffalse             L188
+
+L184:
+     getlocal            4
+     getlocal            5
+     iftrue              L191
+
+L187:
+     iffalse             L194
+
+L188:
+     pushstring          " : "
+     add
+     getlocal            4
+L191:
+     iffalse             L197
+
+     getlocal            5
+     iftrue              L197
+
+L194:
+     getlocal2
+     getproperty         QName(PackageNamespace(""), "data")
+     add
+L197:
+     callproperty        QName(PackageInternalNs("_-RP"), "4"), 1
+L198:
+     pop
+L199:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PrivateNamespace("*", "_-RP:_-OP/class"), "5!") flag FINAL dispid 6
+  method
+   refid "_-RP:_-OP/class/_-RP:_-OP/class/5!"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xB1
+     ; 0x27
+     ; 0xD7
+     ; 0x30
+     ; 0x91
+     ; 0xC4
+L10:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     getlocal3
+     iffalse             L17
+
+     newfunction         "_-RP:_-OP/class/_-RP:_-OP/class/5!/inline_method"
+     pop
+L17:
+     jump                L24
+
+     ; 0x57
+     ; 0x93
+     ; 0xC0
+     ; 0xB3
+     ; 0x93
+     ; 0xAC
+L24:
+     pushscope
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh") slotid 4 type QName(PackageNamespace("flash.net"), "URLRequest") end
+ trait method QName(PackageInternalNs("_-RP"), "_-5c") flag FINAL dispid 3
+  method
+   refid "_-RP:_-OP/class/_-RP:_-5c"
+   returns QName(PackageNamespace(""), "void")
+   body
+    maxstack 9
+    localcount 5
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     setlocal3
+
+     jump                L14
+
+     ; 0x1D
+     ; 0xC2
+     ; 0x02
+     ; 0xA2
+     ; 0x92
+     ; 0x03
+     ; 0xC2
+     ; 0x03
+     ; 0xC2
+     ; 0x03
+L14:
+     setlocal            4
+
+     pushfalse
+     pushtrue
+     getlocal            4
+     iftrue              L24
+
+     swap
+     getlocal3
+     iffalse             L24
+
+     newfunction         "_-RP:_-OP/class/_-RP:_-5c/inline_method"
+     pop
+L24:
+     jump                L31
+
+     ; 0xC7
+     ; 0x30
+     ; 0x1C
+     ; 0xA5
+     ; 0xC1
+     ; 0x30
+L31:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     iffalse             L170
+
+     findproperty        QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Iw")
+     getlocal3
+     iffalse             L46
+
+     getlocal2
+     getlocal3
+     iffalse             L48
+
+     iffalse             L49
+
+     getlocal            4
+     iftrue              L49
+
+L46:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     getproperty         QName(PackageInternalNs("_-RP"), "_-A7")
+L48:
+     iffalse             L71
+
+L49:
+     pushstring          "https://"
+     getlocal            4
+     dup
+     iffalse             L56
+
+     pop
+     getlocal3
+     convert_b
+L56:
+     iftrue              L72
+
+     getlocal2
+     getlocal            4
+     dup
+     iffalse             L64
+
+     pop
+     getlocal2
+     convert_b
+L64:
+     iftrue              L66
+
+     not
+L66:
+     iftrue              L72
+
+     getlocal3
+     iffalse             L72
+
+     coerce_a
+     jump                L73
+
+L71:
+     pushstring          "http://"
+L72:
+     coerce_a
+L73:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-P3")
+     add
+     setproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Iw")
+
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "ioError"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal1
+     getlocal3
+     dup
+     iftrue              L87
+
+     pop
+     getlocal3
+     convert_b
+L87:
+     iffalse             L115
+
+     iftrue              L143
+
+     getlocal            4
+     dup
+     iffalse             L95
+
+     pop
+     getlocal1
+     convert_b
+L95:
+     iftrue              L153
+
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "networkError"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal2
+     getlocal3
+     dup
+     jump                L110
+
+     ; 0xD7
+     ; 0xA1
+     ; 0xD3
+     ; 0xD6
+     ; 0xD2
+     ; 0x85
+L110:
+     iftrue              L114
+
+     pop
+     getlocal3
+     convert_b
+L114:
+     iffalse             L162
+
+L115:
+     not
+     getlocal            4
+     dup
+     iffalse             L122
+
+     pop
+     getlocal1
+     convert_b
+L122:
+     iftrue              L150
+
+     iftrue              L170
+
+     getlocal3
+     dup
+     iftrue              L130
+
+     pop
+     getlocal0
+     convert_b
+L130:
+     iffalse             L185
+
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "verifyError"
+     findpropstrict      QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     jump                L141
+
+     ; 0x77
+     ; 0xA1
+     ; 0xB0
+     ; 0xB0
+     ; 0x87
+     ; 0xA6
+L141:
+     getproperty         QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+L143:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "diskError"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal1
+     getlocal            4
+     iftrue              L177
+
+L150:
+     iftrue              L185
+
+     getlocal            4
+     iftrue              L159
+
+L153:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "securityError"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "\"")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal            4
+     iftrue              L226
+
+L159:
+     getlocal1
+     getlocal3
+     iffalse             L177
+
+L162:
+     iftrue              L226
+
+     getlocal            4
+     dup
+     iffalse             L169
+
+     pop
+     getlocal0
+     convert_b
+L169:
+     iftrue              L176
+
+L170:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "httpStatus"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "5!")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlocal            4
+     iftrue              L222
+
+L176:
+     getlocal2
+L177:
+     iffalse             L222
+
+     getlocal3
+     dup
+     iftrue              L184
+
+     pop
+     getlocal1
+     convert_b
+L184:
+     iffalse             L222
+
+L185:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     pushstring          "complete"
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dc")
+     callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+     jump                L210
+
+     ; 0x74
+     ; 0xA6
+     ; 0x26
+     ; 0x75
+     ; 0xC5
+     ; 0xD7
+     ; 0x10
+     ; 0x09
+     ; 0x00
+     ; 0x00
+     ; 0x82
+     ; 0xC3
+     ; 0x02
+     ; 0xA4
+     ; 0xC2
+     ; 0x03
+     ; 0x2A
+     ; 0xC3
+     ; 0x02
+L210:
+     pushstring          "application/x-www-form-urlencoded"
+     setproperty         QName(PackageNamespace(""), "contentType")
+
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Iw")
+     setproperty         QName(PackageNamespace(""), "url")
+
+     getlocal3
+     dup
+     iftrue              L221
+
+     pop
+     getlocal0
+     convert_b
+L221:
+     iffalse             L229
+
+L222:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+     getlex              QName(PackageNamespace("flash.net"), "URLRequestMethod")
+     getproperty         QName(PackageNamespace(""), "GET")
+     setproperty         QName(PackageNamespace(""), "method")
+
+L226:
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-H5")
+     getlex              QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dh")
+     callpropvoid        QName(PackageNamespace(""), "load"), 1
+
+L229:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-P3") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("vcheck.submityourgame.com") end
+ trait slot QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Iw") slotid 2 type QName(PackageNamespace(""), "String") end
+ trait method QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-Dc") flag FINAL dispid 4
+  method
+   refid "_-RP:_-OP/class/_-RP:_-OP/class/_-Dc"
+   param QName(PackageNamespace("flash.events"), "Event")
+   returns QName(PackageNamespace(""), "void")
+   flag NEED_ACTIVATION
+   body
+    maxstack 10
+    localcount 8
+    initscopedepth 4
+    maxscopedepth 9
+    code
+     pushfalse
+     pushtrue
+     setlocal            6
+
+     jump                L11
+
+     ; 0xC2
+     ; 0x04
+     ; 0xAC
+     ; 0xC4
+     ; 0x21
+     ; 0xAE
+     ; 0xAB
+L11:
+     setlocal            7
+
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     getlocal            7
+     dup
+     iffalse             L21
+
+     pop
+     getlocal1
+     convert_b
+L21:
+     iftrue              L24
+
+     newfunction         "_-RP:_-OP/class/_-RP:_-OP/class/_-Dc/inline_method"
+     pop
+L24:
+     jump                L34
+
+     ; 0x1D
+     ; 0x94
+     ; 0x02
+     ; 0x91
+     ; 0x94
+     ; 0x02
+     ; 0x62
+     ; 0x04
+     ; 0xD2
+L34:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     newactivation
+     dup
+     setlocal2
+
+     pushscope
+
+     getlocal            6
+     dup
+     iftrue              L47
+
+     pop
+     getlocal3
+     convert_b
+L47:
+     iffalse             L50
+
+     getlocal            5
+     iftrue              L96
+
+L50:
+     getscopeobject      1
+     getlocal            6
+     dup
+     iftrue              L57
+
+     pop
+     getlocal1
+     convert_b
+L57:
+     iffalse             L82
+
+     pushnull
+     coerce              QName(PackageNamespace(""), "Object")
+     setslot             3
+
+     getlocal            6
+     iffalse             L74
+
+     getlocal            5
+     getlocal            6
+     iffalse             L95
+
+     iftrue              L96
+
+     getlocal            7
+     dup
+     iffalse             L73
+
+     pop
+     getlocal3
+     convert_b
+L73:
+     iftrue              L84
+
+L74:
+     getscopeobject      1
+     getlocal            6
+     dup
+     iftrue              L81
+
+     pop
+     getlocal0
+     convert_b
+L81:
+     iffalse             L97
+
+L82:
+     getlocal1
+     setslot             1
+
+L84:
+     getlocal            4
+     getlocal            6
+     iffalse             L113
+
+     not
+     getlocal            7
+     dup
+     iffalse             L94
+
+     pop
+     getlocal1
+     convert_b
+L94:
+     iftrue              L112
+
+L95:
+     iftrue              L127
+
+L96:
+     getscopeobject      1
+L97:
+     getscopeobject      1
+     getslot             1
+     getproperty         QName(PackageNamespace(""), "target")
+     getlex              QName(PackageNamespace("flash.net"), "URLLoader")
+     astypelate
+     coerce              QName(PackageNamespace("flash.net"), "URLLoader")
+     setslot             2
+
+     getlocal            4
+     getlocal            6
+     dup
+     iftrue              L111
+
+     pop
+     getlocal2
+     convert_b
+L111:
+     iffalse             L113
+
+L112:
+     not
+L113:
+     iftrue              L127
+
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "Response: "
+     getlocal            6
+     iffalse             L126
+
+     getlocal            5
+     iftrue              L126
+
+     getlocal            6
+     iffalse             L126
+
+     getscopeobject      1
+     getslot             2
+     getproperty         QName(PackageNamespace(""), "data")
+     add
+L126:
+     callpropvoid        QName(PackageInternalNs("_-RP"), "4"), 1
+
+L127:
+     jump                L481
+
+L128:
+     label
+     getscopeobject      1
+     getlocal            7
+     dup
+     iffalse             L136
+
+     pop
+     getlocal0
+     convert_b
+L136:
+     iftrue              L206
+
+     getslot             2
+     getproperty         QName(PackageNamespace(""), "data")
+     pushnull
+     equals
+     not
+     getlocal            4
+     getlocal            7
+     iftrue              L171
+
+     not
+     getlocal            7
+     dup
+     iffalse             L152
+
+     pop
+     getlocal1
+     convert_b
+L152:
+     iftrue              L171
+
+     iftrue              L219
+
+     getlocal            6
+     iffalse             L179
+
+     dup
+     getlocal            7
+     dup
+     iffalse             L163
+
+     pop
+     getlocal0
+     convert_b
+L163:
+     iftrue              L171
+
+     getlocal            4
+     iffalse             L171
+
+     getlocal            7
+     iftrue              L211
+
+     convert_b
+     getlocal            6
+     iffalse             L211
+
+L171:
+     iffalse             L220
+
+     getlocal            7
+     dup
+     iffalse             L178
+
+     pop
+     getlocal1
+     convert_b
+L178:
+     iftrue              L219
+
+L179:
+     pop
+     getlocal            7
+     dup
+     iffalse             L186
+
+     pop
+     getlocal2
+     convert_b
+L186:
+     iftrue              L254
+
+     getlocal            4
+     getlocal            6
+     dup
+     iftrue              L194
+
+     pop
+     getlocal2
+     convert_b
+L194:
+     iffalse             L210
+
+     iffalse             L228
+
+     getlocal            6
+     iffalse             L366
+
+     getscopeobject      1
+     getlocal            7
+     dup
+     iffalse             L205
+
+     pop
+     getlocal3
+     convert_b
+L205:
+     iftrue              L482
+
+L206:
+     getslot             2
+     getproperty         QName(PackageNamespace(""), "data")
+     pushstring          ""
+     equals
+L210:
+     getlocal            5
+L211:
+     iftrue              L220
+
+     getlocal            7
+     dup
+     iffalse             L218
+
+     pop
+     getlocal2
+     convert_b
+L218:
+     iftrue              L283
+
+L219:
+     not
+L220:
+     iffalse             L478
+
+     getlocal            6
+     dup
+     iftrue              L227
+
+     pop
+     getlocal1
+     convert_b
+L227:
+     iffalse             L344
+
+L228:
+     getscopeobject      1
+     getlocal            6
+     dup
+     iftrue              L235
+
+     pop
+     getlocal3
+     convert_b
+L235:
+     iffalse             L482
+
+     findpropstrict      QName(PackageNamespace("_-RP"), "_-Qo")
+     getscopeobject      1
+     getslot             2
+     getproperty         QName(PackageNamespace(""), "data")
+     pushtrue
+     constructprop       QName(PackageNamespace("_-RP"), "_-Qo"), 2
+     callproperty        QName(PackageNamespace(""), "getValue"), 0
+     coerce              QName(PackageNamespace(""), "Object")
+     setslot             3
+
+     getlocal            4
+     iffalse             L276
+
+     getlocal            7
+     dup
+     iffalse             L253
+
+     pop
+     getlocal0
+     convert_b
+L253:
+     iftrue              L301
+
+L254:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushtrue
+     setproperty         QName(PackageInternalNs("_-RP"), "set ")
+
+     getlocal            6
+     dup
+     iftrue              L263
+
+     pop
+     getlocal3
+     convert_b
+L263:
+     iffalse             L366
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     getscopeobject      1
+     getslot             3
+     getproperty         Multiname("vcheck", [PrivateNamespace("*", "_-RP:_-OP/class"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-OP/class/_-RP:_-OP/class/_-Dc"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-M0"), StaticProtectedNs("_-M0"), StaticProtectedNs("Object")])
+     jump                L275
+
+     ; 0xD0
+     ; 0x1F
+     ; 0xC6
+     ; 0xC6
+     ; 0xD2
+     ; 0xB3
+L275:
+     setproperty         QName(PackageInternalNs("_-RP"), "_-6c")
+
+L276:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     getproperty         QName(PackageInternalNs("_-RP"), "_-6c")
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     getproperty         QName(PackageInternalNs("_-RP"), "_-K4")
+     ifne                L360
+
+     getlocal            4
+     not
+L283:
+     iftrue              L301
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushtrue
+     setproperty         QName(PackageInternalNs("_-RP"), "_-Sl")
+
+     getlocal            6
+     iffalse             L344
+
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     callproperty        QName(PackageInternalNs("_-RP"), "8!"), 0
+     getlocal            4
+     iffalse             L371
+
+     pop
+     getlocal            7
+     dup
+     iffalse             L300
+
+     pop
+     getlocal3
+     convert_b
+L300:
+     iftrue              L344
+
+L301:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     callproperty        QName(PackageInternalNs("_-RP"), "Visit"), 0
+     getlocal            4
+     iffalse             L365
+
+     pop
+     getlocal            6
+     dup
+     iftrue              L312
+
+     pop
+     getlocal1
+     convert_b
+L312:
+     iffalse             L359
+
+     jump                L324
+
+     ; 0x62
+     ; 0x04
+     ; 0xD7
+     ; 0x92
+     ; 0x04
+     ; 0xD7
+     ; 0x08
+     ; 0x03
+     ; 0xC3
+     ; 0x02
+L324:
+     getlocal            4
+     iffalse             L372
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     callproperty        QName(PackageInternalNs("_-RP"), "super"), 1
+     pushbyte            1
+     add
+     callproperty        QName(PackageInternalNs("_-RP"), "5"), 2
+     getlocal            5
+     iftrue              L371
+
+     pop
+     getlocal            6
+     dup
+     iftrue              L343
+
+     pop
+     getlocal1
+     convert_b
+L343:
+     iffalse             L353
+
+L344:
+     getlocal            5
+     iftrue              L372
+
+     getlocal            6
+     dup
+     iftrue              L352
+
+     pop
+     getlocal3
+     convert_b
+L352:
+     iffalse             L372
+
+L353:
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "You have new version. Using existing FGSAPI."
+     callproperty        QName(PackageInternalNs("_-RP"), "4"), 1
+     getlocal            4
+     iffalse             L371
+
+     pop
+L359:
+     jump                L372
+
+L360:
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "You are using old FGSAPI, loading new version... Please download new version of the FGSAPI from www.flashgamesubmitter.com"
+     callproperty        QName(PackageInternalNs("_-RP"), "4"), 1
+     getlocal            4
+     iffalse             L371
+
+L365:
+     pop
+L366:
+     getlex              QName(PackageInternalNs("_-RP"), "_-1Y")
+     getscopeobject      1
+     getslot             3
+     getproperty         Multiname("url", [PrivateNamespace("*", "_-RP:_-OP/class"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-OP/class/_-RP:_-OP/class/_-Dc"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-M0"), StaticProtectedNs("_-M0"), StaticProtectedNs("Object")])
+     callproperty        QName(PackageInternalNs("_-RP"), "_-SZ"), 1
+L371:
+     pop
+L372:
+     jump                L478
+
+L373:
+     getlocal0
+     pushscope
+
+     getlocal2
+     pushscope
+
+     newcatch            0
+     dup
+     setlocal3
+
+     dup
+     pushscope
+
+     swap
+     setslot             1
+
+     getlocal            6
+     dup
+     iftrue              L390
+
+     pop
+     getlocal0
+     convert_b
+L390:
+     iffalse             L405
+
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "FGSAPI is not loaded! If you are in sandbox, please try to run on your site."
+     callproperty        QName(PackageInternalNs("_-RP"), "4"), 1
+     getlocal            4
+     not
+     iftrue              L438
+
+     pop
+     getlocal            7
+     dup
+     iffalse             L404
+
+     pop
+     getlocal3
+     convert_b
+L404:
+     iftrue              L407
+
+L405:
+     getlocal            4
+     iffalse             L467
+
+L407:
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     pushstring          "Error: "
+     getlocal            6
+     iffalse             L413
+
+     getlocal            5
+     iftrue              L417
+
+L413:
+     getscopeobject      2
+     getslot             1
+     getproperty         QName(PackageNamespace(""), "message")
+     add
+L417:
+     callproperty        QName(PackageInternalNs("_-RP"), "4"), 1
+     getlocal            4
+     not
+     iftrue              L459
+
+     pop
+     getlocal            6
+     dup
+     iftrue              L428
+
+     pop
+     getlocal1
+     convert_b
+L428:
+     iffalse             L446
+
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushtrue
+     setproperty         QName(PackageInternalNs("_-RP"), "_-Sl")
+
+     getlocal            6
+     iffalse             L455
+
+     getlex              QName(PackageInternalNs("_-RP"), "use ")
+     callproperty        QName(PackageInternalNs("_-RP"), "8!"), 0
+     getlocal            5
+     iftrue              L459
+
+L438:
+     pop
+     getlocal            7
+     dup
+     iffalse             L445
+
+     pop
+     getlocal2
+     convert_b
+L445:
+     iftrue              L455
+
+L446:
+     getlocal            5
+     iftrue              L476
+
+     getlocal            6
+     dup
+     iftrue              L454
+
+     pop
+     getlocal3
+     convert_b
+L454:
+     iffalse             L467
+
+L455:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     callproperty        QName(PackageInternalNs("_-RP"), "Visit"), 0
+     getlocal            5
+     iftrue              L475
+
+L459:
+     pop
+     getlocal            6
+     dup
+     iftrue              L466
+
+     pop
+     getlocal0
+     convert_b
+L466:
+     iffalse             L476
+
+L467:
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     getlex              QName(PackageNamespace("_-RP"), "FGSLogger")
+     pushstring          "visit"
+     callproperty        QName(PackageInternalNs("_-RP"), "super"), 1
+     pushbyte            1
+     add
+     callproperty        QName(PackageInternalNs("_-RP"), "5"), 2
+L475:
+     pop
+L476:
+     popscope
+     kill                3
+L478:
+     jump                L563
+
+L479:
+     label
+     jump                L563
+
+L481:
+     getscopeobject      1
+L482:
+     getslot             1
+     getproperty         QName(PackageNamespace(""), "type")
+     setlocal3
+
+     getlocal            7
+     iftrue              L510
+
+     getlocal            5
+     getlocal            7
+     iftrue              L511
+
+     iftrue              L547
+
+     getlocal            7
+     iftrue              L512
+
+     jump                L504
+
+     ; 0xC2
+     ; 0x04
+     ; 0xA0
+     ; 0x92
+     ; 0x03
+     ; 0x92
+     ; 0x03
+     ; 0x27
+     ; 0xC3
+     ; 0x04
+L504:
+     getlex              QName(PackageNamespace("flash.events"), "Event")
+     getproperty         QName(PackageNamespace(""), "COMPLETE")
+     getlocal3
+     ifstrictne          L546
+
+     getlocal            7
+     iftrue              L512
+
+L510:
+     getlocal            4
+L511:
+     iffalse             L547
+
+L512:
+     pushbyte            0
+     getlocal            6
+     dup
+     iftrue              L519
+
+     pop
+     getlocal1
+     convert_b
+L519:
+     iffalse             L561
+
+     getlocal            5
+     getlocal            6
+     dup
+     iftrue              L527
+
+     pop
+     getlocal1
+     convert_b
+L527:
+     iffalse             L551
+
+     iftrue              L559
+
+     getlocal            6
+     dup
+     jump                L540
+
+     ; 0xD0
+     ; 0xC2
+     ; 0x03
+     ; 0xD3
+     ; 0xAF
+     ; 0x94
+     ; 0x03
+     ; 0x75
+L540:
+     iftrue              L544
+
+     pop
+     getlocal1
+     convert_b
+L544:
+     iffalse             L559
+
+     jump                L561
+
+L546:
+     jump                L560
+
+L547:
+     pushbyte            1
+     getlocal            7
+     iftrue              L559
+
+     getlocal            5
+L551:
+     iftrue              L561
+
+     getlocal            7
+     dup
+     iffalse             L558
+
+     pop
+     getlocal2
+     convert_b
+L558:
+     iftrue              L561
+
+L559:
+     jump                L561
+
+L560:
+     pushbyte            1
+L561:
+     kill                3
+     lookupswitch        L479, [L128, L479]
+
+L563:
+     returnvoid
+    end ; code
+    try from L228 to L372 target L373 type QName(PackageNamespace(""), "Error") name QName(PackageNamespace(""), "e") end
+    trait slot QName(PackageInternalNs("_-RP"), "vars") slotid 3 type QName(PackageNamespace(""), "Object") end
+    trait slot QName(PackageInternalNs("_-RP"), "e") slotid 1 type QName(PackageNamespace("flash.events"), "Event") end
+    trait slot QName(PackageInternalNs("_-RP"), "request") slotid 2 type QName(PackageNamespace("flash.net"), "URLLoader") end
+   end ; body
+  end ; method
+ end ; trait
+ trait slot QName(PrivateNamespace("*", "_-RP:_-OP/class"), "_-5t") slotid 5 type QName(PackageNamespace("flash.net"), "URLVariables") end
+end ; class

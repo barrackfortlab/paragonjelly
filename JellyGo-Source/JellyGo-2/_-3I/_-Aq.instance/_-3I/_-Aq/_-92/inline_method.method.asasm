@@ -1,0 +1,19 @@
+method
+ refid "_-3I:_-Aq/instance/_-3I:_-Aq/_-92/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 1
+  localcount 1
+  initscopedepth 12
+  maxscopedepth 12
+  code
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-Aq"), "afterStateChanged")
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-Aq"), "afterStateChanged"), 0
+
+   findpropstrict      QName(PackageNamespace(""), "unloadLabWeapon")
+   callpropvoid        QName(PackageNamespace(""), "unloadLabWeapon"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

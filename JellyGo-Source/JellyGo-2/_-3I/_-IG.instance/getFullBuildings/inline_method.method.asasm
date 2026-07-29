@@ -1,0 +1,23 @@
+method
+ refid "_-3I:_-IG/instance/getFullBuildings/inline_method"
+ param QName(PackageNamespace("_-3I"), "_-Aq")
+ param QName(PackageNamespace(""), "int")
+ param TypeName(QName(PackageNamespace("__AS3__.vec"), "Vector")<QName(PackageNamespace("_-3I"), "_-Aq")>)
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 3
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "n")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "capacity")
+   getlex              QName(PackageInternalNs("_-3I"), "fillRatio")
+   multiply
+   greaterequals
+   returnvalue
+  end ; code
+ end ; body
+end ; method

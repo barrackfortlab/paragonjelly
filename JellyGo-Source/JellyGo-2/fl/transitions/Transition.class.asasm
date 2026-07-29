@@ -1,0 +1,1081 @@
+class
+ refid "fl.transitions:Transition"
+ instance QName(PackageNamespace("fl.transitions"), "Transition")
+  extends QName(PackageNamespace("flash.events"), "EventDispatcher")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("fl.transitions:Transition")
+  iinit
+   refid "fl.transitions:Transition/instance/init"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Object")
+   param QName(PackageNamespace("fl.transitions"), "TransitionManager")
+   body
+    maxstack 2
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     getlocal0
+     pushscope
+
+     getlocal0
+     constructsuper      0
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PackageNamespace(""), "content")
+
+     getlocal0
+     getlocal2
+     getproperty         Multiname("direction", [PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), PackageNamespace(""), PackageNamespace("fl.transitions"), ProtectedNamespace("fl.transitions:Transition"), PackageInternalNs("fl.transitions"), PackageNamespace("flash.display"), PrivateNamespace("*", "fl.transitions:Transition/instance/init#1"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(PackageNamespace(""), "direction")
+
+     getlocal0
+     getlocal2
+     getproperty         Multiname("duration", [PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), PackageNamespace(""), PackageNamespace("fl.transitions"), ProtectedNamespace("fl.transitions:Transition"), PackageInternalNs("fl.transitions"), PackageNamespace("flash.display"), PrivateNamespace("*", "fl.transitions:Transition/instance/init#1"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(PackageNamespace(""), "duration")
+
+     getlocal0
+     getlocal2
+     getproperty         Multiname("easing", [PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), PackageNamespace(""), PackageNamespace("fl.transitions"), ProtectedNamespace("fl.transitions:Transition"), PackageInternalNs("fl.transitions"), PackageNamespace("flash.display"), PrivateNamespace("*", "fl.transitions:Transition/instance/init#1"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("flash.geom"), StaticProtectedNs("fl.transitions:Transition"), StaticProtectedNs("flash.events:EventDispatcher")])
+     initproperty        QName(PackageNamespace(""), "easing")
+
+     getlocal0
+     getlocal3
+     initproperty        QName(PackageNamespace(""), "manager")
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "manager")
+     getproperty         QName(PackageNamespace(""), "_innerBounds")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Transition"), "_innerBounds")
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "manager")
+     getproperty         QName(PackageNamespace(""), "_width")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Transition"), "_width")
+
+     getlocal0
+     getlocal0
+     getproperty         QName(PackageNamespace(""), "manager")
+     getproperty         QName(PackageNamespace(""), "_height")
+     initproperty        QName(ProtectedNamespace("fl.transitions:Transition"), "_height")
+
+     getlocal0
+     callpropvoid        QName(PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), "_resetTween"), 0
+
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait getter QName(PackageNamespace(""), "type")
+   method
+    refid "fl.transitions:Transition/instance/type/getter"
+    returns QName(PackageNamespace(""), "Class")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PackageNamespace(""), "ID") type QName(PackageNamespace(""), "int") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_content") type QName(PackageNamespace("flash.display"), "MovieClip") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_manager") type QName(PackageNamespace("fl.transitions"), "TransitionManager") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_direction") type QName(PackageNamespace(""), "uint") value Integer(0) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_duration") type QName(PackageNamespace(""), "Number") value Integer(2) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_easing") type QName(PackageNamespace(""), "Function") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_progress") type QName(PackageNamespace(""), "Number") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_innerBounds") type QName(PackageNamespace("flash.geom"), "Rectangle") end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_width") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_height") type QName(PackageNamespace(""), "Number") value Double(nan) end
+  trait slot QName(ProtectedNamespace("fl.transitions:Transition"), "_twn") type QName(PackageNamespace("fl.transitions"), "Tween") end
+  trait setter QName(PackageNamespace(""), "manager")
+   method
+    refid "fl.transitions:Transition/instance/manager/setter"
+    param QName(PackageNamespace("fl.transitions"), "TransitionManager")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      iffalse             L17
+
+      getlocal0
+      pushstring          "transitionInDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionInDone")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal0
+      pushstring          "transitionOutDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionOutDone")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+L17:
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+
+      getlocal0
+      pushstring          "transitionInDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionInDone")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      getlocal0
+      pushstring          "transitionOutDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionOutDone")
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "manager")
+   method
+    refid "fl.transitions:Transition/instance/manager/getter"
+    returns QName(PackageNamespace("fl.transitions"), "TransitionManager")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "content")
+   method
+    refid "fl.transitions:Transition/instance/content/setter"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      iffalse             L14
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      iffalse             L14
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "obj")
+
+L14:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "content")
+   method
+    refid "fl.transitions:Transition/instance/content/getter"
+    returns QName(PackageNamespace("flash.display"), "MovieClip")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_content")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "direction")
+   method
+    refid "fl.transitions:Transition/instance/direction/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      iffalse             L8
+
+      pushbyte            1
+      convert_u
+      jump                L10
+
+L8:
+      pushbyte            0
+      convert_u
+L10:
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_direction")
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "direction")
+   method
+    refid "fl.transitions:Transition/instance/direction/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_direction")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "duration")
+   method
+    refid "fl.transitions:Transition/instance/duration/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      iffalse             L14
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_duration")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      iffalse             L14
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "duration")
+
+L14:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "duration")
+   method
+    refid "fl.transitions:Transition/instance/duration/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_duration")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "easing")
+   method
+    refid "fl.transitions:Transition/instance/easing/setter"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_easing")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      iffalse             L12
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      getlocal1
+      setproperty         QName(PackageNamespace(""), "func")
+
+L12:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "easing")
+   method
+    refid "fl.transitions:Transition/instance/easing/getter"
+    returns QName(PackageNamespace(""), "Function")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_easing")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "progress")
+   method
+    refid "fl.transitions:Transition/instance/progress/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_progress")
+      getlocal1
+      ifne                L7
+
+      returnvoid
+
+L7:
+      getlocal0
+      getlocal1
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_progress")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_direction")
+      iffalse             L19
+
+      getlocal0
+      pushbyte            1
+      getlocal1
+      subtract
+      callpropvoid        QName(ProtectedNamespace("fl.transitions:Transition"), "_render"), 1
+
+      jump                L22
+
+L19:
+      getlocal0
+      getlocal1
+      callpropvoid        QName(ProtectedNamespace("fl.transitions:Transition"), "_render"), 1
+
+L22:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "Event")
+      pushstring          "transitionProgress"
+      constructprop       QName(PackageNamespace("flash.events"), "Event"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "progress")
+   method
+    refid "fl.transitions:Transition/instance/progress/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_progress")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "start")
+   method
+    refid "fl.transitions:Transition/instance/start"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 2
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "content")
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "visible")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      callpropvoid        QName(PackageNamespace(""), "start"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "stop")
+   method
+    refid "fl.transitions:Transition/instance/stop"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 1
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      callpropvoid        QName(PackageNamespace(""), "fforward"), 0
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "cleanUp")
+   method
+    refid "fl.transitions:Transition/instance/cleanUp"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      pushstring          "transitionInDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionInDone")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal0
+      pushstring          "transitionOutDone"
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_manager")
+      getproperty         QName(PackageInternalNs("fl.transitions"), "transitionOutDone")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "drawBox")
+   method
+    refid "fl.transitions:Transition/instance/drawBox"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "moveTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal            4
+      add
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal            4
+      add
+      getlocal3
+      getlocal            5
+      add
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      getlocal            5
+      add
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "lineTo"), 2
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "drawCircle")
+   method
+    refid "fl.transitions:Transition/instance/drawCircle"
+    param QName(PackageNamespace("flash.display"), "MovieClip")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal2
+      getlocal            4
+      add
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "moveTo"), 2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal            4
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlocal            4
+      getlocal3
+      add
+      getlocal2
+      getlocal            4
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlocal            4
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal            4
+      negate
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      getlocal            4
+      negate
+      getlocal2
+      add
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal            4
+      negate
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlocal            4
+      negate
+      getlocal3
+      add
+      getlocal2
+      getlocal            4
+      negate
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlocal            4
+      negate
+      getlocal3
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      getlocal            4
+      multiply
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            4
+      divide
+      callproperty        QName(PackageNamespace(""), "sin"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "graphics")
+      getlocal            4
+      getlocal2
+      add
+      getlex              QName(PackageNamespace(""), "Math")
+      getlex              QName(PackageNamespace(""), "Math")
+      getproperty         QName(PackageNamespace(""), "PI")
+      pushbyte            8
+      divide
+      callproperty        QName(PackageNamespace(""), "tan"), 1
+      negate
+      getlocal            4
+      multiply
+      getlocal3
+      add
+      getlocal            4
+      getlocal2
+      add
+      getlocal3
+      callpropvoid        QName(PackageNamespace(""), "curveTo"), 4
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("fl.transitions:Transition"), "_render")
+   method
+    refid "fl.transitions:Transition/instance/fl.transitions:Transition:_render"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 1
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), "_resetTween")
+   method
+    refid "fl.transitions:Transition/instance/fl.transitions:Transition/instance/init/_resetTween"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 9
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      iffalse             L15
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      getlex              QName(PackageNamespace("fl.transitions"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "MOTION_FINISH")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "onMotionFinished")
+      callpropvoid        QName(PackageNamespace(""), "removeEventListener"), 2
+
+L15:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("fl.transitions"), "Tween")
+      getlocal0
+      pushstring          ""
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "easing")
+      pushbyte            0
+      pushbyte            1
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "duration")
+      pushtrue
+      constructprop       QName(PackageNamespace("fl.transitions"), "Tween"), 7
+      setproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      callpropvoid        QName(PackageNamespace(""), "stop"), 0
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      pushstring          "progress"
+      setproperty         QName(PackageNamespace(""), "prop")
+
+      getlocal0
+      getproperty         QName(ProtectedNamespace("fl.transitions:Transition"), "_twn")
+      getlex              QName(PackageNamespace("fl.transitions"), "TweenEvent")
+      getproperty         QName(PackageNamespace(""), "MOTION_FINISH")
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "onMotionFinished")
+      pushfalse
+      pushbyte            0
+      pushtrue
+      callpropvoid        QName(PackageNamespace(""), "addEventListener"), 5
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "fl.transitions:Transition/instance/init#0"), "_noEase")
+   method
+    refid "fl.transitions:Transition/instance/fl.transitions:Transition/instance/init/_noEase"
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 2
+     localcount 5
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal3
+      getlocal1
+      multiply
+      getlocal            4
+      divide
+      getlocal2
+      add
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "onMotionFinished")
+   method
+    refid "fl.transitions:Transition/instance/onMotionFinished"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 2
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "direction")
+      getlex              QName(PackageNamespace("fl.transitions"), "Transition")
+      getproperty         QName(PackageNamespace(""), "OUT")
+      ifne                L13
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "Event")
+      pushstring          "transitionOutDone"
+      constructprop       QName(PackageNamespace("flash.events"), "Event"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+      jump                L18
+
+L13:
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.events"), "Event")
+      pushstring          "transitionInDone"
+      constructprop       QName(PackageNamespace("flash.events"), "Event"), 1
+      callpropvoid        QName(PackageNamespace(""), "dispatchEvent"), 1
+
+L18:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "fl.transitions:Transition/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "IN")
+    pushbyte            0
+    initproperty        QName(PackageNamespace(""), "IN")
+
+    findproperty        QName(PackageNamespace(""), "OUT")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "OUT")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "IN") slotid 1 type QName(PackageNamespace(""), "uint") value Integer(0) end
+ trait const QName(PackageNamespace(""), "OUT") slotid 2 type QName(PackageNamespace(""), "uint") value Integer(1) end
+end ; class

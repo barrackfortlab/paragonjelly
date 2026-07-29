@@ -1,0 +1,322 @@
+class
+ refid "_-E9:_-FB"
+ instance QName(PackageNamespace("_-E9"), "_-FB")
+  extends QName(PackageNamespace(""), "Object")
+  implements Multiname("_-OO", [PackageNamespace("_-E9")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-0A")
+  iinit
+   refid "_-E9:_-FB/instance/init"
+   param QName(PackageNamespace(""), "uint")
+   flag HAS_OPTIONAL
+   optional Integer(0)
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal2
+
+     jump                L10
+
+     ; 0xD2
+     ; 0x1E
+     ; 0xA2
+     ; 0xA6
+     ; 0xD6
+     ; 0xD6
+L10:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     jump                L23
+
+     ; 0xC3
+     ; 0x02
+     ; 0xA1
+     ; 0xA8
+     ; 0xAE
+     ; 0xC2
+     ; 0x02
+     ; 0x08
+     ; 0x02
+L23:
+     getlocal3
+     dup
+     iffalse             L29
+
+     pop
+     getlocal1
+     convert_b
+L29:
+     iftrue              L42
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iftrue              L38
+
+     pop
+     getlocal3
+     convert_b
+L38:
+     iffalse             L42
+
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-5U")
+
+L42:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-5U") type QName(PackageNamespace(""), "uint") end
+  trait slot QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-Cm") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait getter QName(PackageNamespace(""), "_-KX")
+   method
+    refid "_-E9:_-FB/instance/_-KX/getter"
+    returns QName(PackageNamespace(""), "Number")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-5U")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "_-KX")
+   method
+    refid "_-E9:_-FB/instance/_-KX/setter"
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L13
+
+      ; 0x75
+      ; 0xC2
+      ; 0x02
+      ; 0xA3
+      ; 0xC3
+      ; 0x02
+      ; 0x1C
+      ; 0x92
+      ; 0x02
+L13:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iftrue              L22
+
+      pop
+      getlocal2
+      convert_b
+L22:
+      iffalse             L26
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-5U")
+
+L26:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "stop")
+   method
+    refid "_-E9:_-FB/instance/stop"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "resume")
+   method
+    refid "_-E9:_-FB/instance/resume"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-9E")
+   method
+    refid "_-E9:_-FB/instance/_-9E"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "uint")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L13
+
+      ; 0xC7
+      ; 0xA0
+      ; 0x94
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0x94
+      ; 0x02
+      ; 0xD2
+L13:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal3
+      iffalse             L26
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-Cm")
+
+      getlocal3
+      iffalse             L26
+
+      getlocal1
+      callpropvoid        QName(PackageNamespace(""), "_-9l"), 0
+
+L26:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-5U")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-5Q")
+   method
+    refid "_-E9:_-FB/instance/_-5Q"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "uint")
+    body
+     maxstack 3
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushbyte            0
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "complete")
+   method
+    refid "_-E9:_-FB/instance/complete/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-E9:_-FB/instance"), "_-Cm")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait getter QName(PackageNamespace(""), "running")
+   method
+    refid "_-E9:_-FB/instance/running/getter"
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      getlocal0
+      pushscope
+
+      pushfalse
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-E9:_-FB/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

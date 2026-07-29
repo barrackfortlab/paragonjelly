@@ -1,0 +1,264 @@
+class
+ refid "_-PO:_-6y"
+ instance QName(PackageNamespace("_-PO"), "_-6y")
+  extends QName(PackageNamespace("_-PO"), "_-AL")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Hm")
+  iinit
+   refid "_-PO:_-6y/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x95
+     ; 0x21
+     ; 0xA8
+     ; 0x90
+     ; 0x77
+     ; 0xD7
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     jump                L20
+
+     ; 0xA8
+     ; 0x85
+     ; 0x2A
+     ; 0xAD
+     ; 0x21
+     ; 0x1E
+L20:
+     getlocal1
+     dup
+     iftrue              L26
+
+     pop
+     getlocal0
+     convert_b
+L26:
+     iffalse             L40
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     iftrue              L40
+
+     getlocal0
+     pushstring          "bevelFilter"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+     getlocal2
+     iftrue              L40
+
+     getlocal0
+     pushstring          "bevelFilter"
+     newarray            1
+     initproperty        QName(PackageNamespace(""), "overwriteProps")
+
+L40:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PackageNamespace(""), "onInitTween") flag OVERRIDE
+   method
+    refid "_-PO:_-6y/instance/onInitTween"
+    param QName(PackageNamespace(""), "Object")
+    param null
+    param QName(PackageNamespace("_-3z"), "_-5A")
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 16
+     localcount 6
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L12
+
+      ; 0xAA
+      ; 0xC6
+      ; 0xD7
+      ; 0xC2
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0xD3
+L12:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            4
+      dup
+      iftrue              L21
+
+      pop
+      getlocal2
+      convert_b
+L21:
+      iffalse             L27
+
+      findproperty        QName(ProtectedNamespace("_-0k"), "_-Q-")
+      getlocal1
+      initproperty        QName(ProtectedNamespace("_-0k"), "_-Q-")
+
+      getlocal            4
+      iffalse             L57
+
+L27:
+      findproperty        QName(ProtectedNamespace("_-0k"), "_type")
+      jump                L37
+
+      ; 0xAA
+      ; 0x87
+      ; 0x97
+      ; 0xC2
+      ; 0x03
+      ; 0x08
+      ; 0x03
+      ; 0x29
+L37:
+      getlex              QName(PackageNamespace("flash.filters"), "BevelFilter")
+      initproperty        QName(ProtectedNamespace("_-0k"), "_type")
+
+      getlocal            5
+      dup
+      iffalse             L45
+
+      pop
+      getlocal3
+      convert_b
+L45:
+      iftrue              L79
+
+      jump                L57
+
+      ; 0xC7
+      ; 0x92
+      ; 0x03
+      ; 0x94
+      ; 0x02
+      ; 0x92
+      ; 0x04
+      ; 0xD3
+      ; 0xC3
+      ; 0x03
+L57:
+      findpropstrict      QName(ProtectedNamespace("_-0k"), "_-Kb")
+      getlocal2
+      findpropstrict      QName(PackageNamespace("flash.filters"), "BevelFilter")
+      pushbyte            0
+      dup
+      pushint             16777215
+      pushdouble          0.5
+      pushbyte            0
+      pushdouble          0.5
+      pushbyte            2
+      dup
+      pushbyte            0
+      getlocal2
+      getproperty         Multiname("quality", [PrivateNamespace("*", "_-PO:_-6y"), PackageNamespace(""), PrivateNamespace("*", "_-PO:_-6y/instance/onInitTween"), PackageNamespace("_-PO"), PackageInternalNs("_-PO"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace("_-3z"), ProtectedNamespace("_-Hm"), StaticProtectedNs("_-Hm"), StaticProtectedNs("_-0k"), StaticProtectedNs("_-4r")])
+      convert_i
+      dup
+      iftrue              L76
+
+      pop
+      pushbyte            2
+L76:
+      constructprop       QName(PackageNamespace("flash.filters"), "BevelFilter"), 10
+      getlex              QName(PrivateNamespace("*", "_-PO:_-6y"), "_-G1")
+      callpropvoid        QName(ProtectedNamespace("_-0k"), "_-Kb"), 3
+
+L79:
+      pushtrue
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-PO:_-6y/class/init"
+  body
+   maxstack 13
+   localcount 3
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x78
+    ; 0x28
+    ; 0xA4
+    ; 0x78
+    ; 0x23
+    ; 0xAB
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    jump                L20
+
+    ; 0x93
+    ; 0xAE
+    ; 0x75
+    ; 0x90
+    ; 0xAF
+    ; 0x21
+L20:
+    getlocal2
+    iftrue              L40
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+    getlocal2
+    iftrue              L40
+
+    findproperty        QName(PrivateNamespace("*", "_-PO:_-6y"), "_-G1")
+    pushstring          "distance"
+    pushstring          "angle"
+    pushstring          "highlightColor"
+    pushstring          "highlightAlpha"
+    pushstring          "shadowColor"
+    pushstring          "shadowAlpha"
+    pushstring          "blurX"
+    pushstring          "blurY"
+    pushstring          "strength"
+    pushstring          "quality"
+    newarray            10
+    setproperty         QName(PrivateNamespace("*", "_-PO:_-6y"), "_-G1")
+
+L40:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+ trait slot QName(PrivateNamespace("*", "_-PO:_-6y"), "_-G1") slotid 2 type QName(PackageNamespace(""), "Array") end
+end ; class

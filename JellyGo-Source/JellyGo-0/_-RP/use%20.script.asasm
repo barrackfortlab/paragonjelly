@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-RP:use /init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("use ", [PackageInternalNs("_-RP")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-RP:use "
+    popscope
+    initproperty        QName(PackageInternalNs("_-RP"), "use ")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageInternalNs("_-RP"), "use ")
+  #include "use%20.class.asasm"
+ end ; trait
+end ; script

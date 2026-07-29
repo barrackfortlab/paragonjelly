@@ -1,0 +1,30 @@
+class
+ refid "_-LW:implements"
+ instance QName(PackageNamespace("_-LW"), "implements")
+  implements Multiname("_-S4", [PackageNamespace("_-LW")])
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-LW:implements/instance/init"
+  end ; method
+  trait method QName(Namespace("_-IQ"), "add")
+   method
+    refid "_-LW:implements/instance/_-IQ:add"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace("_-LW"), "_-17")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-LW:implements/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 4
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-o:_-NU/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-NU", [PackageNamespace("_-o")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-o:_-NU"
+    popscope
+    initproperty        QName(PackageNamespace("_-o"), "_-NU")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-o"), "_-NU")
+  #include "_-NU.class.asasm"
+ end ; trait
+end ; script

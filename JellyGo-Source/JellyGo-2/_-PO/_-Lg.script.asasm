@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-PO:_-Lg/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Lg", [PackageNamespace("_-PO")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-PO:_-Lg"
+    popscope
+    initproperty        QName(PackageNamespace("_-PO"), "_-Lg")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-PO"), "_-Lg")
+  #include "_-Lg.class.asasm"
+ end ; trait
+end ; script

@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-Bw:SoundManagerEvent/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("SoundManagerEvent", [PackageNamespace("_-Bw")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "Event")
+    pushscope
+
+    getlex              QName(PackageNamespace("flash.events"), "Event")
+    newclass            "_-Bw:SoundManagerEvent"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-Bw"), "SoundManagerEvent")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-Bw"), "SoundManagerEvent")
+  #include "SoundManagerEvent.class.asasm"
+ end ; trait
+end ; script

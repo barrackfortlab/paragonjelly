@@ -1,0 +1,37 @@
+method
+ refid "_-Db:_-9B/instance/_-Db:_-9B/instance/_-45/inline_method"
+ param QName(PackageNamespace("flash.events"), "Event")
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 2
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   findproperty        QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "api")
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "target")
+   getproperty         Multiname("content", [PrivateNamespace("*", "_-Db:_-9B/instance#0"), PackageNamespace(""), PrivateNamespace("*", "_-Db:_-9B/instance#1"), PackageNamespace("_-Db"), PackageInternalNs("_-Db"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7P"), StaticProtectedNs("_-7P")])
+   initproperty        QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "api")
+
+   getlex              QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "api")
+   getproperty         Multiname("services", [PrivateNamespace("*", "_-Db:_-9B/instance#0"), PackageNamespace(""), PrivateNamespace("*", "_-Db:_-9B/instance#1"), PackageNamespace("_-Db"), PackageInternalNs("_-Db"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7P"), StaticProtectedNs("_-7P")])
+   callpropvoid        Multiname("connect", [PrivateNamespace("*", "_-Db:_-9B/instance#0"), PackageNamespace(""), PrivateNamespace("*", "_-Db:_-9B/instance#1"), PackageNamespace("_-Db"), PackageInternalNs("_-Db"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7P"), StaticProtectedNs("_-7P")]), 0
+
+   findproperty        QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "apiLoaded")
+   pushtrue
+   initproperty        QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "apiLoaded")
+
+   getlex              QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "apiQueue")
+   getproperty         QName(PackageNamespace(""), "length")
+   pushbyte            0
+   ifngt               L17
+
+   findpropstrict      QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "resendStats")
+   callpropvoid        QName(PrivateNamespace("*", "_-Db:_-9B/instance#0"), "resendStats"), 0
+
+L17:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

@@ -1,0 +1,125 @@
+class
+ refid "_-PO:_-Dr"
+ instance QName(PackageNamespace("_-PO"), "_-Dr")
+  extends QName(PackageNamespace("_-PO"), "_-Hb")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Ep")
+  iinit
+   refid "_-PO:_-Dr/instance/init"
+   body
+    maxstack 4
+    localcount 3
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x26
+     ; 0xAA
+     ; 0xC0
+     ; 0x21
+     ; 0xC6
+     ; 0x27
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     jump                L20
+
+     ; 0xAC
+     ; 0xC7
+     ; 0x87
+     ; 0xAC
+     ; 0xC6
+     ; 0xA1
+L20:
+     pushscope
+
+     getlocal1
+     dup
+     iffalse             L27
+
+     pop
+     getlocal1
+     convert_b
+L27:
+     iftrue              L37
+
+     getlocal0
+     constructsuper      0
+
+     getlocal2
+     dup
+     iftrue              L36
+
+     pop
+     getlocal2
+     convert_b
+L36:
+     iffalse             L40
+
+L37:
+     getlocal0
+     pushstring          "removeTint"
+     initproperty        QName(PackageNamespace(""), "propName")
+
+L40:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-PO:_-Dr/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x1F
+    ; 0x20
+    ; 0x1E
+    ; 0xB0
+    ; 0xA9
+    ; 0x76
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal1
+    dup
+    iffalse             L20
+
+    pop
+    getlocal1
+    convert_b
+L20:
+    iftrue              L24
+
+    findproperty        QName(PackageNamespace(""), "API")
+    pushbyte            1
+    initproperty        QName(PackageNamespace(""), "API")
+
+L24:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "API") slotid 1 type QName(PackageNamespace(""), "Number") value Double(1) end
+end ; class

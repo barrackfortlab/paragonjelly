@@ -1,0 +1,360 @@
+method
+ refid "_-2n:construct"
+ param QName(PackageNamespace(""), "Class")
+ param QName(PackageNamespace(""), "Array")
+ body
+  maxstack 12
+  localcount 4
+  initscopedepth 1
+  maxscopedepth 2
+  code
+   getlocal0
+   pushscope
+
+   jump                L215
+
+L3:
+   label
+   getlocal1
+   construct           0
+   returnvalue
+
+L7:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           1
+   returnvalue
+
+L14:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           2
+   returnvalue
+
+L24:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           3
+   returnvalue
+
+L37:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           4
+   returnvalue
+
+L53:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           5
+   returnvalue
+
+L72:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            5
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           6
+   returnvalue
+
+L94:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            5
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            6
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           7
+   returnvalue
+
+L119:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            5
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            6
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            7
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           8
+   returnvalue
+
+L147:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            5
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            6
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            7
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            8
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           9
+   returnvalue
+
+L178:
+   label
+   getlocal1
+   getlocal2
+   pushbyte            0
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            1
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            2
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            3
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            4
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            5
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            6
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            7
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            8
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   getlocal2
+   pushbyte            9
+   getproperty         MultinameL([PrivateNamespace("*", "_-2n:construct"), PackageNamespace(""), PackageNamespace("_-2n"), PackageInternalNs("_-2n"), Namespace("http://adobe.com/AS3/2006/builtin")])
+   construct           10
+   returnvalue
+
+L212:
+   label
+   pushnull
+   returnvalue
+
+L215:
+   getlocal2
+   getproperty         QName(PackageNamespace(""), "length")
+   setlocal3
+
+   pushbyte            0
+   getlocal3
+   ifstrictne          L223
+
+   pushbyte            0
+   jump                L281
+
+L223:
+   pushbyte            1
+   getlocal3
+   ifstrictne          L228
+
+   pushbyte            1
+   jump                L281
+
+L228:
+   pushbyte            2
+   getlocal3
+   ifstrictne          L233
+
+   pushbyte            2
+   jump                L281
+
+L233:
+   pushbyte            3
+   getlocal3
+   ifstrictne          L238
+
+   pushbyte            3
+   jump                L281
+
+L238:
+   pushbyte            4
+   getlocal3
+   ifstrictne          L243
+
+   pushbyte            4
+   jump                L281
+
+L243:
+   pushbyte            5
+   getlocal3
+   ifstrictne          L248
+
+   pushbyte            5
+   jump                L281
+
+L248:
+   pushbyte            6
+   getlocal3
+   ifstrictne          L253
+
+   pushbyte            6
+   jump                L281
+
+L253:
+   pushbyte            7
+   getlocal3
+   ifstrictne          L258
+
+   pushbyte            7
+   jump                L281
+
+L258:
+   pushbyte            8
+   getlocal3
+   ifstrictne          L263
+
+   pushbyte            8
+   jump                L281
+
+L263:
+   pushbyte            9
+   getlocal3
+   ifstrictne          L268
+
+   pushbyte            9
+   jump                L281
+
+L268:
+   pushbyte            10
+   getlocal3
+   ifstrictne          L273
+
+   pushbyte            10
+   jump                L281
+
+L273:
+   jump                L280
+
+   ; 0x24
+   ; 0x0B
+   ; 0x10
+   ; 0x02
+   ; 0x00
+   ; 0x00
+L280:
+   pushbyte            11
+L281:
+   kill                3
+   lookupswitch        L212, [L3, L7, L14, L24, L37, L53, L72, L94, L119, L147, L178, L212]
+  end ; code
+ end ; body
+end ; method

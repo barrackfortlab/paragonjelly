@@ -1,0 +1,449 @@
+class
+ refid "_-o:_-NU"
+ instance QName(PackageNamespace("_-o"), "_-NU")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Gp")
+  iinit
+   refid "_-o:_-NU/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x91
+     ; 0xD3
+     ; 0x93
+     ; 0x23
+     ; 0x57
+     ; 0x97
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal1
+     iftrue              L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-o:_-NU/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait method QName(PackageNamespace(""), "easeIn") flag FINAL dispid 3
+  method
+   refid "_-o:_-NU/class/easeIn"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 7
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L13
+
+     ; 0xC5
+     ; 0xC3
+     ; 0x02
+     ; 0x82
+     ; 0x08
+     ; 0x06
+     ; 0x62
+     ; 0x06
+     ; 0x93
+L13:
+     setlocal            6
+
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            7
+     iffalse             L55
+
+     negate
+     jump                L32
+
+     ; 0x94
+     ; 0x05
+     ; 0x08
+     ; 0x03
+     ; 0xC4
+     ; 0xC3
+     ; 0x03
+     ; 0x91
+     ; 0x94
+     ; 0x02
+L32:
+     getlocal            6
+     iftrue              L55
+
+     getlex              QName(PackageNamespace(""), "Math")
+     pushbyte            1
+     getlocal1
+     getlocal            4
+     divide
+     dup
+     setlocal            5
+
+     convert_d
+     setlocal1
+
+     getlocal            5
+     kill                5
+     getlocal1
+     multiply
+     subtract
+     callproperty        QName(PackageNamespace(""), "sqrt"), 1
+     decrement
+     getlocal            6
+     iftrue              L56
+
+     multiply
+     getlocal            6
+     iftrue              L57
+
+L55:
+     getlocal2
+L56:
+     add
+L57:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeOut") flag FINAL dispid 4
+  method
+   refid "_-o:_-NU/class/easeOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 7
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L14
+
+     ; 0x08
+     ; 0x03
+     ; 0xA5
+     ; 0xC3
+     ; 0x06
+     ; 0x94
+     ; 0x05
+     ; 0xC3
+     ; 0x06
+     ; 0xD7
+L14:
+     setlocal            6
+
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     getlocal            6
+     dup
+     iffalse             L35
+
+     pop
+     getlocal0
+     convert_b
+     jump                L35
+
+     ; 0x92
+     ; 0x06
+     ; 0xC2
+     ; 0x03
+     ; 0xA5
+     ; 0x92
+     ; 0x02
+     ; 0xA2
+     ; 0x93
+L35:
+     iftrue              L70
+
+     getlex              QName(PackageNamespace(""), "Math")
+     pushbyte            1
+     getlocal1
+     jump                L49
+
+     ; 0xB3
+     ; 0x95
+     ; 0x94
+     ; 0x06
+     ; 0x08
+     ; 0x06
+     ; 0xAF
+     ; 0x94
+     ; 0x05
+L49:
+     getlocal            4
+     divide
+     decrement
+     dup
+     setlocal            5
+
+     convert_d
+     setlocal1
+
+     getlocal            5
+     kill                5
+     getlocal1
+     multiply
+     subtract
+     callproperty        QName(PackageNamespace(""), "sqrt"), 1
+     multiply
+     getlocal            7
+     dup
+     iftrue              L69
+
+     pop
+     getlocal0
+     convert_b
+L69:
+     iffalse             L72
+
+L70:
+     getlocal2
+     add
+L72:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "easeInOut") flag FINAL dispid 5
+  method
+   refid "_-o:_-NU/class/easeInOut"
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   param QName(PackageNamespace(""), "Number")
+   returns QName(PackageNamespace(""), "Number")
+   body
+    maxstack 7
+    localcount 8
+    initscopedepth 3
+    maxscopedepth 4
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0xC2
+     ; 0x04
+     ; 0xD6
+     ; 0xA7
+     ; 0xA0
+     ; 0xC2
+     ; 0x05
+     ; 0x97
+L12:
+     setlocal            6
+
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal            7
+     dup
+     iftrue              L22
+
+     pop
+     getlocal1
+     convert_b
+L22:
+     iffalse             L68
+
+     getlocal1
+     getlocal            4
+     pushdouble          0.5
+     multiply
+     getlocal            6
+     dup
+     iffalse             L33
+
+     pop
+     getlocal3
+     convert_b
+L33:
+     iftrue              L127
+
+     divide
+     dup
+     setlocal            5
+
+     getlocal            6
+     iftrue              L49
+
+     convert_d
+     getlocal            7
+     dup
+     iftrue              L46
+
+     pop
+     getlocal1
+     convert_b
+L46:
+     iffalse             L49
+
+     setlocal1
+
+     getlocal            5
+L49:
+     kill                5
+     jump                L62
+
+     ; 0x62
+     ; 0x06
+     ; 0x94
+     ; 0x03
+     ; 0x92
+     ; 0x06
+     ; 0xC3
+     ; 0x06
+     ; 0xC0
+     ; 0x94
+     ; 0x03
+L62:
+     getlocal            6
+     iftrue              L91
+
+     pushbyte            1
+     ifnlt               L92
+
+     getlocal            6
+     iftrue              L92
+
+L68:
+     getlocal3
+     negate
+     getlocal            6
+     iftrue              L128
+
+     pushdouble          0.5
+     getlocal            6
+     iftrue              L90
+
+     multiply
+     getlex              QName(PackageNamespace(""), "Math")
+     pushbyte            1
+     getlocal1
+     getlocal1
+     multiply
+     subtract
+     callproperty        QName(PackageNamespace(""), "sqrt"), 1
+     decrement
+     getlocal            7
+     iffalse             L127
+
+     multiply
+     getlocal2
+     getlocal            6
+     iftrue              L127
+
+L90:
+     add
+L91:
+     returnvalue
+
+L92:
+     getlocal3
+     pushdouble          0.5
+     jump                L105
+
+     ; 0xA0
+     ; 0x1F
+     ; 0xC3
+     ; 0x05
+     ; 0x63
+     ; 0x06
+     ; 0x92
+     ; 0x04
+     ; 0xC2
+     ; 0x06
+L105:
+     multiply
+     getlex              QName(PackageNamespace(""), "Math")
+     pushbyte            1
+     getlocal1
+     pushbyte            2
+     subtract
+     dup
+     setlocal            5
+
+     convert_d
+     setlocal1
+
+     getlocal            5
+     kill                5
+     getlocal1
+     multiply
+     subtract
+     callproperty        QName(PackageNamespace(""), "sqrt"), 1
+     pushbyte            1
+     add
+     multiply
+     getlocal            6
+     iftrue              L128
+
+     getlocal2
+L127:
+     add
+L128:
+     returnvalue
+    end ; code
+   end ; body
+  end ; method
+ end ; trait
+end ; class

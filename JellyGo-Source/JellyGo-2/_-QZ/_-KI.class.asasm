@@ -1,0 +1,329 @@
+class
+ refid "_-QZ:_-KI"
+ instance QName(PackageNamespace("_-QZ"), "_-KI")
+  extends QName(PackageNamespace("_-QZ"), "_-6K")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Fr")
+  iinit
+   refid "_-QZ:_-KI/instance/init"
+   param QName(PackageNamespace(""), "Function")
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 4
+    localcount 4
+    initscopedepth 5
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L12
+
+     ; 0x92
+     ; 0x02
+     ; 0xD2
+     ; 0x92
+     ; 0x02
+     ; 0xD2
+     ; 0x75
+     ; 0x75
+L12:
+     setlocal2
+
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal3
+     dup
+     iftrue              L33
+
+     pop
+     getlocal2
+     jump                L32
+
+     ; 0x96
+     ; 0x08
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0x76
+     ; 0x92
+     ; 0x02
+     ; 0x92
+     ; 0x02
+L32:
+     convert_b
+L33:
+     iffalse             L58
+
+     getlocal0
+     constructsuper      0
+
+     getlocal3
+     iffalse             L58
+
+     getlocal1
+     pushnull
+     ifne                L55
+
+     getlocal3
+     dup
+     iftrue              L47
+
+     pop
+     getlocal3
+     convert_b
+L47:
+     iffalse             L54
+
+     getlocal0
+     getlex              QName(PackageNamespace("_-JE"), "Linear")
+     getproperty         QName(PackageNamespace(""), "easeNone")
+     initproperty        QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing")
+
+     getlocal2
+     iftrue              L58
+
+L54:
+     jump                L58
+
+L55:
+     getlocal0
+     getlocal1
+     initproperty        QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing")
+
+L58:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing") type QName(PackageNamespace(""), "Function") end
+  trait getter QName(PackageNamespace(""), "easing")
+   method
+    refid "_-QZ:_-KI/instance/easing/getter"
+    returns QName(PackageNamespace(""), "Function")
+    body
+     maxstack 3
+     localcount 1
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait setter QName(PackageNamespace(""), "easing")
+   method
+    refid "_-QZ:_-KI/instance/easing/setter"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0xC2
+      ; 0x02
+      ; 0xD6
+      ; 0xC3
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0x90
+      ; 0x92
+      ; 0x02
+L14:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      iffalse             L24
+
+      pop
+      getlocal0
+      convert_b
+L24:
+      iftrue              L28
+
+      getlocal0
+      getlocal1
+      initproperty        QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing")
+
+L28:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "update") flag OVERRIDE
+   method
+    refid "_-QZ:_-KI/instance/update"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    param QName(PackageNamespace("_-OC"), "_-6w")
+    param QName(PackageNamespace(""), "Number")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 6
+     initscopedepth 5
+     maxscopedepth 6
+     code
+      pushfalse
+      pushtrue
+      setlocal            4
+
+      jump                L13
+
+      ; 0xA4
+      ; 0xA1
+      ; 0x94
+      ; 0x04
+      ; 0x08
+      ; 0x03
+      ; 0xB3
+      ; 0xC2
+      ; 0x03
+L13:
+      setlocal            5
+
+      getlocal0
+      pushscope
+
+      getlocal            5
+      iftrue              L42
+
+      getlocal2
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-LO")
+      getlocal            5
+      iftrue              L25
+
+      getlocal3
+      add
+L25:
+      setproperty         QName(PackageNamespace(""), "_-LO")
+
+      getlocal            4
+      dup
+      iftrue              L41
+
+      pop
+      getlocal2
+      jump                L40
+
+      ; 0xA4
+      ; 0x91
+      ; 0xD6
+      ; 0x63
+      ; 0x04
+      ; 0x92
+      ; 0x04
+      ; 0xD3
+L40:
+      convert_b
+L41:
+      iffalse             L75
+
+L42:
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-LO")
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Is")
+      ifnge               L76
+
+      getlocal            5
+      dup
+      iffalse             L64
+
+      pop
+      getlocal2
+      jump                L63
+
+      ; 0x73
+      ; 0x08
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0x21
+      ; 0x92
+      ; 0x04
+      ; 0x92
+      ; 0x02
+L63:
+      convert_b
+L64:
+      iftrue              L86
+
+      getlocal2
+      pushbyte            0
+      setproperty         QName(PackageNamespace(""), "_-2c")
+
+      getlocal            4
+      iffalse             L86
+
+      getlocal2
+      pushtrue
+      setproperty         QName(PackageNamespace(""), "_-2o")
+
+      getlocal            5
+      iftrue              L86
+
+L75:
+      jump                L86
+
+L76:
+      getlocal2
+      getlocal0
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-LO")
+      pushbyte            1
+      pushbyte            -1
+      getlocal2
+      getproperty         QName(PackageNamespace(""), "_-Is")
+      callproperty        QName(PrivateNamespace("*", "_-QZ:_-KI/instance"), "_easing"), 4
+      setproperty         QName(PackageNamespace(""), "_-2c")
+
+L86:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-QZ:_-KI/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 4
+   maxscopedepth 5
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

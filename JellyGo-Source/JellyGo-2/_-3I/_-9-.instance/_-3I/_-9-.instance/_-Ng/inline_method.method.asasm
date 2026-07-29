@@ -1,0 +1,47 @@
+method
+ refid "_-3I:_-9-/instance/_-3I:_-9-/instance/_-Ng/inline_method"
+ param QName(PackageNamespace("flash.events"), "MouseEvent")
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ARGUMENTS
+ body
+  maxstack 4
+  localcount 3
+  initscopedepth 13
+  maxscopedepth 13
+  code
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "target")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-9-/instance#0"), "screen")
+   getproperty         QName(PackageNamespace(""), "quick_restart_btn")
+   equals
+   not
+   dup
+   iffalse             L15
+
+   pop
+   getlocal1
+   getproperty         QName(PackageNamespace(""), "target")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-9-/instance#0"), "restartConfirm")
+   getproperty         QName(PackageNamespace(""), "yes_btn")
+   equals
+   not
+L15:
+   iffalse             L26
+
+   findpropstrict      QName(PackageNamespace(""), "removeChild")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-9-/instance#0"), "restartConfirm")
+   callpropvoid        QName(PackageNamespace(""), "removeChild"), 1
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-9-/instance#0"), "UIEvents")
+   getlex              QName(PackageInternalNs("_-3I"), "$this")
+   getlex              QName(PackageNamespace("flash.events"), "MouseEvent")
+   getproperty         QName(PackageNamespace(""), "CLICK")
+   getlocal2
+   getproperty         Multiname("callee", [PrivateNamespace("*", "_-3I:_-9-/instance#0"), PackageNamespace(""), PackageNamespace("_-3I"), PrivateNamespace("*", "_-3I:_-9-/instance#1"), PackageInternalNs("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-7B"), StaticProtectedNs("_-7B"), StaticProtectedNs("_-0H"), StaticProtectedNs("_-Nf"), StaticProtectedNs("flash.display:MovieClip"), StaticProtectedNs("flash.display:Sprite"), StaticProtectedNs("flash.display:DisplayObjectContainer"), StaticProtectedNs("flash.display:InteractiveObject"), StaticProtectedNs("flash.display:DisplayObject"), StaticProtectedNs("flash.events:EventDispatcher")])
+   callpropvoid        QName(PackageNamespace(""), "remove"), 3
+
+L26:
+   returnvoid
+  end ; code
+ end ; body
+end ; method

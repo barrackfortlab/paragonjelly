@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-HA:_-MB/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-MB", [PackageNamespace("_-HA")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-HA:_-MB"
+    popscope
+    initproperty        QName(PackageNamespace("_-HA"), "_-MB")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-HA"), "_-MB")
+  #include "_-MB.class.asasm"
+ end ; trait
+end ; script

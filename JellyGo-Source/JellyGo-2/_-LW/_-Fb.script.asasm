@@ -1,0 +1,33 @@
+script
+ sinit
+  refid "_-LW:_-Fb/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 4
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Fb", [PackageNamespace("_-LW")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-LW"), "_-JW")
+    pushscope
+
+    getlex              QName(PackageNamespace("_-LW"), "_-JW")
+    newclass            "_-LW:_-Fb"
+    popscope
+    popscope
+    initproperty        QName(PackageNamespace("_-LW"), "_-Fb")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-LW"), "_-Fb")
+  #include "_-Fb.class.asasm"
+ end ; trait
+end ; script

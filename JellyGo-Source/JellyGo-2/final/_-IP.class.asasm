@@ -1,0 +1,178 @@
+class
+ refid "final:_-IP"
+ instance QName(PackageNamespace("final"), "_-IP")
+  extends QName(PackageNamespace("flash.display"), "Sprite")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-6f")
+  iinit
+   refid "final:_-IP/instance/init"
+   param QName(PackageNamespace("flash.display"), "Stage")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace(""), "Function")
+   returns QName(PackageNamespace(""), "void")
+   flag NEED_ACTIVATION
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 5
+    localcount 7
+    initscopedepth 10
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L11
+
+     ; 0x08
+     ; 0x05
+     ; 0xA8
+     ; 0xC0
+     ; 0xA4
+     ; 0x21
+     ; 0x75
+L11:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     newactivation
+     dup
+     setlocal            4
+
+     pushscope
+
+     getscopeobject      1
+     getlocal            5
+     dup
+     iftrue              L25
+
+     pop
+     getlocal2
+     convert_b
+L25:
+     iffalse             L48
+
+     getlocal1
+     setslot             1
+
+     getlocal            6
+     iftrue              L95
+
+     getscopeobject      1
+     getlocal            6
+     dup
+     iffalse             L47
+
+     pop
+     jump                L45
+
+     ; 0x63
+     ; 0x04
+     ; 0x62
+     ; 0x04
+     ; 0xA3
+     ; 0xA9
+     ; 0x63
+     ; 0x05
+     ; 0xB1
+L45:
+     getlocal2
+     convert_b
+L47:
+     iftrue              L53
+
+L48:
+     getlocal2
+     setslot             2
+
+     getscopeobject      1
+     getlocal            6
+     iftrue              L92
+
+L53:
+     getlocal3
+     setslot             3
+
+     getlocal            6
+     dup
+     iffalse             L61
+
+     pop
+     getlocal2
+     convert_b
+L61:
+     iftrue              L95
+
+     getlocal0
+     jump                L72
+
+     ; 0x70
+     ; 0x94
+     ; 0x05
+     ; 0xC3
+     ; 0x02
+     ; 0xB1
+     ; 0xC0
+     ; 0xB3
+L72:
+     constructsuper      0
+
+     getlex              QName(PackageNamespace("_-2P"), "_-8U")
+     getscopeobject      1
+     getslot             1
+     callpropvoid        QName(PackageNamespace(""), "_-7o"), 1
+
+     getscopeobject      1
+     getlocal            5
+     dup
+     iftrue              L84
+
+     pop
+     getlocal2
+     convert_b
+L84:
+     iffalse             L92
+
+     findpropstrict      QName(PackageNamespace("org.kaisergames.assets"), "_-HU")
+     getscopeobject      1
+     getslot             2
+     constructprop       QName(PackageNamespace("org.kaisergames.assets"), "_-HU"), 1
+     coerce              QName(PackageNamespace("org.kaisergames.assets"), "_-HU")
+     setslot             4
+
+     getscopeobject      1
+L92:
+     getslot             4
+     newfunction         "final:_-IP/instance/init/inline_method"
+     callpropvoid        QName(PackageNamespace(""), "start"), 1
+
+L95:
+     returnvoid
+    end ; code
+    trait slot QName(PackageInternalNs("final"), "stage") slotid 1 type QName(PackageNamespace("flash.display"), "Stage") end
+    trait slot QName(PackageInternalNs("final"), "campaign") slotid 2 type QName(PackageNamespace(""), "String") end
+    trait slot QName(PackageInternalNs("final"), "onFinish") slotid 3 type QName(PackageNamespace(""), "Function") value Null() end
+    trait slot QName(PackageInternalNs("final"), "logo") slotid 4 type QName(PackageNamespace("org.kaisergames.assets"), "_-HU") end
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "final:_-IP/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 8
+   maxscopedepth 9
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

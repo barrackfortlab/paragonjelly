@@ -1,0 +1,782 @@
+class
+ refid "_-ND:_-3Q"
+ instance QName(PackageNamespace("_-ND"), "_-3Q")
+  extends QName(PackageNamespace("_-ND"), "_-48")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Ok")
+  iinit
+   refid "_-ND:_-3Q/instance/init"
+   param QName(PackageNamespace("_-3I"), "_-DN")
+   param QName(PackageNamespace(""), "uint")
+   param QName(PackageNamespace(""), "String")
+   param QName(PackageNamespace("_-3I"), "_-8V")
+   param QName(PackageNamespace("_-3I"), "_-0w")
+   body
+    maxstack 8
+    localcount 8
+    initscopedepth 6
+    maxscopedepth 7
+    code
+     pushfalse
+     pushtrue
+     setlocal            6
+
+     jump                L11
+
+     ; 0xA5
+     ; 0xD7
+     ; 0x94
+     ; 0x04
+     ; 0x76
+     ; 0xAB
+     ; 0x57
+L11:
+     setlocal            7
+
+     getlocal0
+     pushscope
+
+     getlocal            6
+     iffalse             L23
+
+     getlocal0
+     getlocal1
+     getlocal2
+     getlocal3
+     getlocal            4
+     getlocal            5
+     constructsuper      5
+
+L23:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss") type QName(PackageNamespace("_-3I"), "_-Aq") end
+  trait const QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-90") type QName(PackageNamespace(""), "uint") value Integer(15) end
+  trait slot QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-T2") type QName(PackageNamespace(""), "uint") value Integer(15) end
+  trait slot QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-6S") type QName(PackageNamespace(""), "Boolean") value False() end
+  trait method QName(ProtectedNamespace("_-Ok"), "evaluate") flag OVERRIDE
+   method
+    refid "_-ND:_-3Q/instance/_-Ok:evaluate"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 5
+     localcount 3
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xA2
+      ; 0x76
+      ; 0xA5
+      ; 0x1D
+      ; 0xD0
+      ; 0x21
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      dup
+      iffalse             L20
+
+      pop
+      getlocal1
+      convert_b
+L20:
+      iftrue              L66
+
+      getlocal0
+      getlocal2
+      iffalse             L37
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+      dup
+      iftrue              L44
+
+      jump                L36
+
+      ; 0xA9
+      ; 0xC6
+      ; 0x96
+      ; 0xAA
+      ; 0x77
+      ; 0x28
+L36:
+      pop
+L37:
+      getlex              QName(ProtectedNamespace("_-LT"), "game")
+      getproperty         QName(PackageNamespace(""), "buildings")
+      getlex              QName(PackageNamespace("_-6O"), "_-8P")
+      getproperty         QName(PackageNamespace(""), "_-Dn")
+      callproperty        QName(PackageNamespace(""), "getByType"), 1
+      callproperty        QName(PackageNamespace(""), "first"), 0
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+L44:
+      initproperty        QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+
+      getlocal1
+      iftrue              L73
+
+      getlocal0
+      jump                L55
+
+      ; 0xD0
+      ; 0x27
+      ; 0x1F
+      ; 0x21
+      ; 0xB0
+      ; 0xA9
+L55:
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "color")
+      getlex              QName(PackageNamespace(""), "color")
+      ifne                L74
+
+      getlocal1
+      dup
+      iffalse             L65
+
+      pop
+      getlocal0
+      convert_b
+L65:
+      iftrue              L73
+
+L66:
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-Ru")
+      getlocal0
+      getproperty         QName(ProtectedNamespace("_-Ok"), "think")
+      pushbyte            15
+      callpropvoid        QName(ProtectedNamespace("_-5K"), "_-Ru"), 2
+
+      getlocal2
+      iffalse             L78
+
+L73:
+      jump                L78
+
+L74:
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-Ru")
+      getlex              QName(ProtectedNamespace("_-5K"), "rage")
+      pushbyte            10
+      callpropvoid        QName(ProtectedNamespace("_-5K"), "_-Ru"), 2
+
+L78:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(ProtectedNamespace("_-Ok"), "think") flag OVERRIDE
+   method
+    refid "_-ND:_-3Q/instance/_-Ok:think"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 7
+     localcount 10
+     initscopedepth 6
+     maxscopedepth 7
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0x29
+      ; 0x21
+      ; 0x85
+      ; 0x07
+      ; 0x63
+      ; 0x05
+      ; 0x78
+L11:
+      setlocal            8
+
+      setlocal            9
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+      setlocal2
+
+      pushnull
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+      setlocal3
+
+      pushnull
+      coerce              QName(PackageNamespace(""), "Object")
+      setlocal            4
+
+      pushbyte            0
+      convert_u
+      setlocal            5
+
+      findpropstrict      QName(PackageNamespace(""), "_-Of")
+      callproperty        QName(PackageNamespace(""), "_-Of"), 0
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      callproperty        QName(PackageNamespace(""), "sortByDistanceTo"), 1
+      coerce              QName(PackageNamespace("_-3I"), "_-IG")
+      setlocal1
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-6S")
+      getlocal            8
+      iftrue              L89
+
+      iftrue              L67
+
+      getlocal            8
+      iftrue              L60
+
+      getlocal0
+      pushtrue
+      initproperty        QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-6S")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getlocal            9
+      dup
+      iftrue              L52
+
+      pop
+      getlocal1
+      convert_b
+L52:
+      iffalse             L119
+
+      getlex              QName(PackageNamespace("_-6O"), "_-Ki")
+      getproperty         QName(PackageNamespace(""), "_-5R")
+      getlocal            9
+      iffalse             L121
+
+      callpropvoid        QName(PackageNamespace(""), "_-Nu"), 1
+
+      getlocal            8
+      iftrue              L97
+
+L60:
+      returnvoid
+
+      ; 0x62
+      ; 0x08
+      ; 0x11
+      ; 0x3C
+      ; 0x00
+      ; 0x00
+L67:
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "NumBuildings")
+      getlocal            9
+      dup
+      iftrue              L75
+
+      pop
+      getlocal2
+      convert_b
+L75:
+      iffalse             L112
+
+      pushbyte            1
+      equals
+      getlocal            9
+      iffalse             L89
+
+      dup
+      iffalse             L102
+
+      getlocal            8
+      dup
+      iffalse             L88
+
+      pop
+      getlocal1
+      convert_b
+L88:
+      iftrue              L102
+
+L89:
+      pop
+      getlocal            8
+      dup
+      iffalse             L96
+
+      pop
+      getlocal2
+      convert_b
+L96:
+      iftrue              L117
+
+L97:
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "first"), 0
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      equals
+L102:
+      iffalse             L151
+
+      getlocal            8
+      dup
+      iffalse             L109
+
+      pop
+      getlocal2
+      convert_b
+L109:
+      iftrue              L129
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-T2")
+L112:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-90")
+      ifngt               L133
+
+      getlocal            9
+      iffalse             L129
+
+L117:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+L119:
+      getlex              QName(PackageNamespace("_-6O"), "_-Ki")
+      getproperty         QName(PackageNamespace(""), "_-5R")
+L121:
+      callpropvoid        QName(PackageNamespace(""), "_-Nu"), 1
+
+      getlocal            8
+      dup
+      iffalse             L128
+
+      pop
+      getlocal3
+      convert_b
+L128:
+      iftrue              L132
+
+L129:
+      getlocal0
+      pushbyte            0
+      initproperty        QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-T2")
+
+L132:
+      jump                L151
+
+L133:
+      getlocal0
+      dup
+      setlocal            6
+
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-T2")
+      increment
+      setlocal            7
+
+      getlocal            8
+      dup
+      iffalse             L145
+
+      pop
+      getlocal0
+      convert_b
+L145:
+      iftrue              L149
+
+      getlocal            6
+      getlocal            7
+      setproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "_-T2")
+
+L149:
+      kill                7
+      kill                6
+L151:
+      pushbyte            0
+      setlocal            6
+
+      getlocal1
+      getlex              QName(PackageNamespace("_-6O"), "_-8P")
+      getproperty         QName(PackageNamespace(""), "_-KZ")
+      callproperty        QName(PackageNamespace(""), "getByType"), 1
+      callproperty        QName(PackageNamespace(""), "getMembers"), 0
+      coerce_a
+      setlocal            7
+
+      jump                L172
+
+L161:
+      label
+      getlocal            7
+      getlocal            6
+      nextvalue
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+      setlocal2
+
+      getlocal            9
+      iffalse             L172
+
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-8Q")
+      getlocal2
+      callpropvoid        QName(ProtectedNamespace("_-5K"), "_-8Q"), 1
+
+L172:
+      hasnext2            7, 6
+      getlocal            8
+      dup
+      iffalse             L179
+
+      pop
+      getlocal1
+      convert_b
+L179:
+      iftrue              L348
+
+      iftrue              L161
+
+      jump                L190
+
+      ; 0xAF
+      ; 0x93
+      ; 0x94
+      ; 0x07
+      ; 0xA7
+      ; 0xA1
+      ; 0x63
+      ; 0x05
+L190:
+      getlocal            8
+      iftrue              L349
+
+      kill                7
+      getlocal            9
+      dup
+      iftrue              L199
+
+      pop
+      getlocal1
+      convert_b
+L199:
+      iffalse             L203
+
+      kill                6
+      pushbyte            0
+      setlocal            6
+
+L203:
+      getlocal1
+      callproperty        QName(PackageNamespace(""), "getMembers"), 0
+      coerce_a
+      setlocal            7
+
+      jump                L347
+
+L208:
+      label
+      getlocal            7
+      getlocal            6
+      nextvalue
+      coerce              QName(PackageNamespace("_-3I"), "_-Aq")
+      setlocal3
+
+      getlocal            8
+      dup
+      iffalse             L220
+
+      pop
+      getlocal3
+      convert_b
+L220:
+      iftrue              L263
+
+      getlocal3
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      equals
+      getlocal            9
+      iffalse             L262
+
+      dup
+      getlocal            9
+      iffalse             L250
+
+      iftrue              L249
+
+      getlocal            9
+      dup
+      iftrue              L237
+
+      pop
+      getlocal3
+      convert_b
+L237:
+      iffalse             L262
+
+      pop
+      getlocal            8
+      dup
+      iffalse             L245
+
+      pop
+      getlocal0
+      convert_b
+L245:
+      iftrue              L259
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "_-Pz")
+      convert_b
+L249:
+      dup
+L250:
+      iftrue              L262
+
+      pop
+      getlocal            8
+      dup
+      iffalse             L258
+
+      pop
+      getlocal1
+      convert_b
+L258:
+      iftrue              L263
+
+L259:
+      getlocal3
+      callproperty        QName(PackageNamespace(""), "_-Lx"), 0
+      convert_b
+L262:
+      iffalse             L264
+
+L263:
+      jump                L347
+
+L264:
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-85")
+      getlocal3
+      getlex              QName(ProtectedNamespace("_-LT"), "game")
+      getproperty         QName(PackageNamespace(""), "jellies")
+      callproperty        QName(ProtectedNamespace("_-5K"), "_-85"), 2
+      coerce              QName(PackageNamespace(""), "Object")
+      dup
+      setlocal            4
+
+      getproperty         Multiname("color", [PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), StaticProtectedNs("_-Ok"), PackageNamespace(""), ProtectedNamespace("_-Ok"), PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok:think"), PackageNamespace("_-ND"), PackageInternalNs("_-ND"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-5K"), StaticProtectedNs("_-LT")])
+      getlex              QName(PackageNamespace(""), "color")
+      equals
+      getlocal            9
+      iffalse             L289
+
+      not
+      getlocal            9
+      dup
+      iftrue              L284
+
+      pop
+      getlocal1
+      convert_b
+L284:
+      iffalse             L302
+
+      dup
+      iftrue              L302
+
+      getlocal            8
+      iftrue              L302
+
+L289:
+      pop
+      getlocal            9
+      dup
+      iftrue              L296
+
+      pop
+      getlocal0
+      convert_b
+L296:
+      iffalse             L337
+
+      getlocal            4
+      getproperty         Multiname("n", [PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), StaticProtectedNs("_-Ok"), PackageNamespace(""), ProtectedNamespace("_-Ok"), PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok:think"), PackageNamespace("_-ND"), PackageInternalNs("_-ND"), Namespace("http://adobe.com/AS3/2006/builtin"), StaticProtectedNs("_-5K"), StaticProtectedNs("_-LT")])
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "capacity")
+      lessthan
+L302:
+      iffalse             L337
+
+      getlocal            8
+      dup
+      iffalse             L309
+
+      pop
+      getlocal3
+      convert_b
+L309:
+      iftrue              L337
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "capacity")
+      getlocal            9
+      iffalse             L322
+
+      getlocal3
+      getproperty         QName(PackageNamespace(""), "n")
+      getlocal            9
+      iffalse             L343
+
+      subtract
+      convert_u
+      getlocal            8
+      iftrue              L340
+
+L322:
+      setlocal            5
+
+      getlocal            9
+      iffalse             L346
+
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-1i")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getlocal3
+      getlocal            5
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "n")
+      divide
+      callpropvoid        QName(ProtectedNamespace("_-5K"), "_-1i"), 3
+
+      getlocal            8
+      iftrue              L346
+
+L337:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "n")
+L340:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "capacity")
+L343:
+      getlex              QName(StaticProtectedNs("_-Ok"), "_-Sj")
+      multiply
+      ifnlt               L347
+
+L346:
+      jump                L349
+
+L347:
+      hasnext2            7, 6
+L348:
+      iftrue              L208
+
+L349:
+      kill                7
+      jump                L358
+
+      ; 0x93
+      ; 0x62
+      ; 0x06
+      ; 0xC1
+      ; 0x82
+      ; 0x90
+      ; 0xAA
+L358:
+      kill                6
+      getlocal            9
+      iffalse             L377
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "n")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-ND:_-3Q/instance/_-Ok"), "boss")
+      getproperty         QName(PackageNamespace(""), "capacity")
+      getlex              QName(StaticProtectedNs("_-Ok"), "_-Sj")
+      multiply
+      ifngt               L381
+
+      getlocal            9
+      dup
+      iftrue              L376
+
+      pop
+      getlocal3
+      convert_b
+L376:
+      iffalse             L381
+
+L377:
+      findpropstrict      QName(ProtectedNamespace("_-5K"), "_-Ru")
+      getlex              QName(ProtectedNamespace("_-5K"), "expand")
+      pushbyte            10
+      callpropvoid        QName(ProtectedNamespace("_-5K"), "_-Ru"), 2
+
+L381:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-ND:_-3Q/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 5
+   maxscopedepth 6
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0xA2
+    ; 0xA3
+    ; 0xD7
+    ; 0x23
+    ; 0xA3
+    ; 0x2A
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    dup
+    iffalse             L19
+
+    pop
+    getlocal2
+    convert_b
+L19:
+    iftrue              L23
+
+    findproperty        QName(StaticProtectedNs("_-Ok"), "_-Sj")
+    pushdouble          0.3
+    initproperty        QName(StaticProtectedNs("_-Ok"), "_-Sj")
+
+L23:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(StaticProtectedNs("_-Ok"), "_-Sj") slotid 1 type QName(PackageNamespace(""), "Number") value Double(0.3) end
+end ; class

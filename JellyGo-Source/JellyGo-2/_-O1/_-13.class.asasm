@@ -1,0 +1,36 @@
+class
+ refid "_-O1:_-13"
+ instance QName(PackageNamespace("_-O1"), "_-13")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "_-O1:_-13/instance/init"
+  end ; method
+  trait method QName(Namespace("_-Hl"), "_-4O")
+   method
+    refid "_-O1:_-13/instance/_-Hl:_-4O"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("_-Hl"), "_-5I")
+   method
+    refid "_-O1:_-13/instance/_-Hl:_-5I"
+    param QName(PackageNamespace("_-Dt"), "_-8E")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-O1:_-13/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

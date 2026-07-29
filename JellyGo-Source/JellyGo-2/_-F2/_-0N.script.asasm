@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-F2:_-0N/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-0N", [PackageNamespace("_-F2")])
+    pushnull
+    newclass            "_-F2:_-0N"
+    initproperty        QName(PackageNamespace("_-F2"), "_-0N")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-F2"), "_-0N")
+  #include "_-0N.class.asasm"
+ end ; trait
+end ; script

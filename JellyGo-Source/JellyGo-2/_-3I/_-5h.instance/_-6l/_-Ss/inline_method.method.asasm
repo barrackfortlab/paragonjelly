@@ -1,0 +1,16 @@
+method
+ refid "_-3I:_-5h/instance/_-6l:_-Ss/inline_method"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 1
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-3I"), "building")
+   getproperty         QName(PackageNamespace(""), "upgrade_status_mc")
+   getproperty         QName(PackageNamespace(""), "visible")
+   returnvalue
+  end ; code
+ end ; body
+end ; method

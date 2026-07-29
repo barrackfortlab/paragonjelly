@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-o:_-CF/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-o:_-CF"
+    popscope
+    initproperty        QName(PackageNamespace("_-o"), "_-CF")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-o"), "_-CF") slotid 1
+  #include "_-CF.class.asasm"
+ end ; trait
+end ; script

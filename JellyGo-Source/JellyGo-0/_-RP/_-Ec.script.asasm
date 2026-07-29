@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-RP:_-Ec/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-Ec", [PackageNamespace("_-RP")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-RP:_-Ec"
+    popscope
+    initproperty        QName(PackageNamespace("_-RP"), "_-Ec")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-RP"), "_-Ec")
+  #include "_-Ec.class.asasm"
+ end ; trait
+end ; script

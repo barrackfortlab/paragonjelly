@@ -1,0 +1,19 @@
+method
+ refid "_-3I:_-5h/instance/_-3I:_-5h/_-S7/inline_method#1"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 3
+  localcount 1
+  initscopedepth 6
+  maxscopedepth 6
+  code
+   getlex              QName(PackageNamespace("_-Ft"), "Waiters")
+   callproperty        QName(PackageNamespace(""), "getInstance"), 0
+   getlex              QName(PackageInternalNs("_-3I"), "flashUpgradeButton")
+   pushshort           2000
+   callpropvoid        QName(PackageNamespace(""), "setTimeout"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

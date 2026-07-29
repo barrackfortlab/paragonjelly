@@ -1,0 +1,629 @@
+class
+ refid "_-3I:_-R7"
+ instance QName(PackageNamespace("_-3I"), "_-R7")
+  extends QName(PackageNamespace("flash.display"), "Shape")
+  implements Multiname("_-5H", [PackageNamespace("_-Gj")])
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Cx")
+  iinit
+   refid "_-3I:_-R7/instance/init"
+   body
+    maxstack 5
+    localcount 3
+    initscopedepth 7
+    maxscopedepth 8
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x90
+     ; 0xD6
+     ; 0x97
+     ; 0xC1
+     ; 0x57
+     ; 0xC0
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     jump                L21
+
+     ; 0x1E
+     ; 0xD6
+     ; 0x30
+     ; 0x1C
+     ; 0xD0
+     ; 0xD7
+L21:
+     dup
+     iffalse             L26
+
+     pop
+     getlocal1
+     convert_b
+L26:
+     iftrue              L39
+
+     getlocal0
+     findpropstrict      QName(PackageNamespace("_-LW"), "_-Fb")
+     getlex              QName(PackageNamespace("flash.geom"), "Rectangle")
+     constructprop       QName(PackageNamespace("_-LW"), "_-Fb"), 1
+     initproperty        QName(PackageNamespace(""), "complete")
+
+     getlocal1
+     dup
+     iftrue              L38
+
+     pop
+     getlocal2
+     convert_b
+L38:
+     iffalse             L41
+
+L39:
+     getlocal0
+     constructsuper      0
+
+L41:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint") type QName(PackageNamespace("flash.geom"), "Point") end
+  trait slot QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle") type QName(PackageNamespace("flash.geom"), "Rectangle") end
+  trait slot QName(PackageNamespace(""), "complete") type QName(PackageNamespace("_-LW"), "_-Fb") end
+  trait method QName(PackageNamespace(""), "destroy")
+   method
+    refid "_-3I:_-R7/instance/destroy"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0xC5
+      ; 0xC4
+      ; 0xA7
+      ; 0xD3
+      ; 0xD3
+      ; 0xA3
+L10:
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      dup
+      iftrue              L19
+
+      pop
+      getlocal0
+      convert_b
+L19:
+      iffalse             L25
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "complete")
+      callpropvoid        QName(PackageNamespace(""), "removeAll"), 0
+
+      getlocal2
+      iftrue              L28
+
+L25:
+      getlocal0
+      pushnull
+      initproperty        QName(PackageNamespace(""), "complete")
+
+L28:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "override")
+   method
+    refid "_-3I:_-R7/instance/override"
+    returns QName(PackageNamespace(""), "Boolean")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0x95
+      ; 0xC0
+      ; 0xA3
+      ; 0x26
+      ; 0x29
+      ; 0x70
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      pushnull
+      equals
+      getlocal2
+      dup
+      iftrue              L24
+
+      pop
+      getlocal2
+      convert_b
+L24:
+      iffalse             L26
+
+      not
+L26:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "start")
+   method
+    refid "_-3I:_-R7/instance/start"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 6
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L11
+
+      ; 0xD6
+      ; 0xD2
+      ; 0x92
+      ; 0x02
+      ; 0x64
+      ; 0xD6
+      ; 0xD2
+L11:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      jump                L24
+
+      ; 0xC4
+      ; 0x78
+      ; 0x92
+      ; 0x02
+      ; 0x97
+      ; 0x08
+      ; 0x02
+      ; 0x94
+      ; 0x02
+L24:
+      getlocal3
+      dup
+      iffalse             L30
+
+      pop
+      getlocal0
+      convert_b
+L30:
+      iftrue              L44
+
+      getlocal0
+      findpropstrict      QName(PackageNamespace("flash.geom"), "Point")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageX")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageY")
+      constructprop       QName(PackageNamespace("flash.geom"), "Point"), 2
+      initproperty        QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+
+      getlocal3
+      iftrue              L44
+
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushtrue
+      initproperty        QName(PackageNamespace(""), "visible")
+
+L44:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "draw")
+   method
+    refid "_-3I:_-R7/instance/draw"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 8
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal2
+
+      jump                L10
+
+      ; 0x85
+      ; 0x30
+      ; 0xA3
+      ; 0x70
+      ; 0x29
+      ; 0x28
+L10:
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iffalse             L33
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      iffalse             L121
+
+      getlex              QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "clear"), 0
+
+      getlex              QName(PackageNamespace(""), "graphics")
+      pushbyte            2
+      pushint             16777215
+      pushdouble          0.7
+      callpropvoid        QName(PackageNamespace(""), "lineStyle"), 3
+
+      getlocal2
+      iffalse             L106
+
+      getlex              QName(PackageNamespace(""), "graphics")
+      pushint             16777215
+      pushdouble          0.2
+      callpropvoid        QName(PackageNamespace(""), "beginFill"), 2
+
+      getlocal3
+      iftrue              L46
+
+L33:
+      getlocal0
+      getlocal3
+      iftrue              L42
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+      dup
+      iftrue              L45
+
+      pop
+L42:
+      findpropstrict      QName(PackageNamespace("flash.geom"), "Rectangle")
+      constructprop       QName(PackageNamespace("flash.geom"), "Rectangle"), 0
+      coerce              QName(PackageNamespace("flash.geom"), "Rectangle")
+L45:
+      initproperty        QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+
+L46:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      jump                L57
+
+      ; 0xA7
+      ; 0xD1
+      ; 0x92
+      ; 0x02
+      ; 0x08
+      ; 0x02
+      ; 0xC7
+      ; 0xA9
+L57:
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageX")
+      callproperty        QName(PackageNamespace(""), "min"), 2
+      setproperty         QName(PackageNamespace(""), "x")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageY")
+      callproperty        QName(PackageNamespace(""), "min"), 2
+      setproperty         QName(PackageNamespace(""), "y")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getlex              QName(PackageNamespace(""), "Math")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageX")
+      subtract
+      callproperty        QName(PackageNamespace(""), "abs"), 1
+      setproperty         QName(PackageNamespace(""), "width")
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getlex              QName(PackageNamespace(""), "Math")
+      jump                L98
+
+      ; 0x92
+      ; 0x02
+      ; 0xD2
+      ; 0x96
+      ; 0x07
+      ; 0xC3
+      ; 0x02
+      ; 0xB3
+L98:
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "stageY")
+      subtract
+      callproperty        QName(PackageNamespace(""), "abs"), 1
+      setproperty         QName(PackageNamespace(""), "height")
+
+L106:
+      getlex              QName(PackageNamespace(""), "graphics")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getproperty         QName(PackageNamespace(""), "x")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getproperty         QName(PackageNamespace(""), "y")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getproperty         QName(PackageNamespace(""), "width")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      getproperty         QName(PackageNamespace(""), "height")
+      pushbyte            15
+      callpropvoid        QName(PackageNamespace(""), "drawRoundRect"), 5
+
+L121:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "end")
+   method
+    refid "_-3I:_-R7/instance/end"
+    param QName(PackageNamespace("flash.events"), "MouseEvent")
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 4
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L11
+
+      ; 0x92
+      ; 0x02
+      ; 0xAE
+      ; 0xA9
+      ; 0xD6
+      ; 0xD0
+      ; 0xD2
+L11:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      dup
+      jump                L26
+
+      ; 0xA9
+      ; 0x92
+      ; 0x02
+      ; 0x82
+      ; 0xD1
+      ; 0x08
+      ; 0x02
+      ; 0xD6
+L26:
+      iffalse             L30
+
+      pop
+      getlocal1
+      convert_b
+L30:
+      iftrue              L47
+
+      getlex              QName(PackageNamespace(""), "visible")
+      iffalse             L49
+
+      getlocal2
+      dup
+      iffalse             L39
+
+      pop
+      getlocal2
+      convert_b
+L39:
+      iftrue              L47
+
+      getlocal0
+      getproperty         QName(PackageNamespace(""), "complete")
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+      callpropvoid        QName(PackageNamespace(""), "dispatch"), 1
+
+      getlocal2
+      iftrue              L49
+
+L47:
+      getlocal0
+      callpropvoid        QName(PackageNamespace(""), "_-JC"), 0
+
+L49:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "_-JC")
+   method
+    refid "_-3I:_-R7/instance/_-JC"
+    returns QName(PackageNamespace(""), "void")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 7
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L10
+
+      ; 0xAD
+      ; 0x91
+      ; 0x96
+      ; 0xA6
+      ; 0xA6
+      ; 0xA2
+L10:
+      setlocal1
+
+      setlocal2
+
+      getlocal0
+      pushscope
+
+      getlocal1
+      iftrue              L61
+
+      getlex              QName(PackageNamespace(""), "visible")
+      iffalse             L61
+
+      getlocal1
+      dup
+      jump                L27
+
+      ; 0x07
+      ; 0x26
+      ; 0x28
+      ; 0x1D
+      ; 0x76
+      ; 0x07
+L27:
+      iffalse             L38
+
+      pop
+      getlocal0
+      convert_b
+      jump                L38
+
+      ; 0x82
+      ; 0xC7
+      ; 0x1E
+      ; 0x91
+      ; 0x1C
+      ; 0x07
+L38:
+      iftrue              L61
+
+      getlex              QName(PackageNamespace(""), "graphics")
+      callpropvoid        QName(PackageNamespace(""), "clear"), 0
+
+      getlocal2
+      dup
+      iftrue              L47
+
+      pop
+      getlocal0
+      convert_b
+L47:
+      iffalse             L58
+
+      findproperty        QName(PackageNamespace(""), "visible")
+      pushfalse
+      initproperty        QName(PackageNamespace(""), "visible")
+
+      getlocal1
+      iftrue              L58
+
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "startPoint")
+
+      getlocal2
+      iffalse             L61
+
+L58:
+      getlocal0
+      pushnull
+      initproperty        QName(PrivateNamespace("*", "_-3I:_-R7/instance"), "rectangle")
+
+L61:
+      returnvoid
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-3I:_-R7/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 6
+   maxscopedepth 7
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

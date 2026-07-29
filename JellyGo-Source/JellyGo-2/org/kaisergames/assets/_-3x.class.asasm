@@ -1,0 +1,35 @@
+class
+ refid "org.kaisergames.assets:_-3x"
+ instance QName(PackageNamespace("org.kaisergames.assets"), "_-3x")
+  flag SEALED
+  flag INTERFACE
+  iinit
+   refid "org.kaisergames.assets:_-3x/instance/init"
+  end ; method
+  trait method QName(Namespace("finally"), "update")
+   method
+    refid "org.kaisergames.assets:_-3x/instance/finally:update"
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+  trait method QName(Namespace("finally"), "start")
+   method
+    refid "org.kaisergames.assets:_-3x/instance/finally:start"
+    param QName(PackageNamespace(""), "Function")
+    returns QName(PackageNamespace(""), "void")
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "org.kaisergames.assets:_-3x/class/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 3
+   maxscopedepth 3
+   code
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

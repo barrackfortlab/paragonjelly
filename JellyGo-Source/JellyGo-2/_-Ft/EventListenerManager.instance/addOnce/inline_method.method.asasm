@@ -1,0 +1,26 @@
+method
+ refid "_-Ft:EventListenerManager/instance/addOnce/inline_method"
+ param QName(PackageNamespace("flash.events"), "Event")
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_ARGUMENTS
+ body
+  maxstack 3
+  localcount 3
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageInternalNs("_-Ft"), "obj")
+   getlex              QName(PackageInternalNs("_-Ft"), "type")
+   getlocal2
+   getproperty         Multiname("callee", [PrivateNamespace("*", "_-Ft:EventListenerManager/instance"), PrivateNamespace("*", "_-Ft:EventListenerManager"), Namespace("http://adobe.com/AS3/2006/builtin"), PackageNamespace(""), PackageInternalNs("_-Ft"), PackageNamespace("_-Ft"), ProtectedNamespace("_-RF"), StaticProtectedNs("_-RF")])
+   callpropvoid        QName(Namespace("flash.events:IEventDispatcher"), "removeEventListener"), 2
+
+   getlex              QName(PackageInternalNs("_-Ft"), "listener")
+   pushnull
+   getlocal2
+   callpropvoid        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "apply"), 2
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

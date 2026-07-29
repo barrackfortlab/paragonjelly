@@ -1,0 +1,61 @@
+class
+ refid "_-9s"
+ instance QName(PackageNamespace(""), "_-9s")
+  extends QName(PackageNamespace(""), "_-1X")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-9s")
+  iinit
+   refid "_-9s/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0x90
+     ; 0xAF
+     ; 0x85
+     ; 0x64
+     ; 0x57
+     ; 0xD2
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L18
+
+     getlocal0
+     constructsuper      0
+
+L18:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "_-9s/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

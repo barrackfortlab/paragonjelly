@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-LN:_-8D/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-8D", [PackageNamespace("_-LN")])
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-LN:_-8D"
+    popscope
+    initproperty        QName(PackageNamespace("_-LN"), "_-8D")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-LN"), "_-8D")
+  #include "_-8D.class.asasm"
+ end ; trait
+end ; script

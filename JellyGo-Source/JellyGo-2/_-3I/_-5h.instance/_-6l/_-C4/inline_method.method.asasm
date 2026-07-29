@@ -1,0 +1,21 @@
+method
+ refid "_-3I:_-5h/instance/_-6l:_-C4/inline_method"
+ returns QName(PackageNamespace(""), "Boolean")
+ body
+  maxstack 2
+  localcount 1
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "player")
+   getproperty         QName(PackageNamespace(""), "_-OZ")
+   callproperty        QName(PackageNamespace(""), "_-On"), 0
+   getproperty         QName(PackageNamespace(""), "length")
+   getlex              QName(PrivateNamespace("*", "_-3I:_-5h"), "player")
+   callproperty        QName(PackageNamespace(""), "_-Of"), 0
+   getproperty         QName(PackageNamespace(""), "NumBuildings")
+   equals
+   returnvalue
+  end ; code
+ end ; body
+end ; method

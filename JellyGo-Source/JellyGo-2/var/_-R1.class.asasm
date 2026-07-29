@@ -1,0 +1,474 @@
+class
+ refid "var:_-R1"
+ instance QName(PackageNamespace("var"), "_-R1")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Q9")
+  iinit
+   refid "var:_-R1/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0x64
+     ; 0x21
+     ; 0x20
+     ; 0xAB
+     ; 0xD6
+     ; 0xC5
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     dup
+     iffalse             L19
+
+     pop
+     getlocal1
+     convert_b
+L19:
+     iftrue              L22
+
+     getlocal0
+     constructsuper      0
+
+L22:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "var:_-R1/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0x29
+    ; 0x73
+    ; 0x77
+    ; 0xA0
+    ; 0x93
+    ; 0xA6
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    getlocal2
+    iffalse             L26
+
+    findproperty        QName(PrivateNamespace("*", "var:_-R1/class"), "_-RR")
+    pushdouble          0.6
+    initproperty        QName(PrivateNamespace("*", "var:_-R1/class"), "_-RR")
+
+    getlocal1
+    dup
+    iffalse             L25
+
+    pop
+    getlocal2
+    convert_b
+L25:
+    iftrue              L29
+
+L26:
+    findproperty        QName(PrivateNamespace("*", "var:_-R1/class"), "_-Dj")
+    pushdouble          0.4
+    initproperty        QName(PrivateNamespace("*", "var:_-R1/class"), "_-Dj")
+
+L29:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PrivateNamespace("*", "var:_-R1/class"), "_-RR") slotid 1 type QName(PackageNamespace(""), "Number") value Double(0.6) end
+ trait const QName(PrivateNamespace("*", "var:_-R1/class"), "_-Dj") slotid 2 type QName(PackageNamespace(""), "Number") value Double(0.4) end
+ trait method QName(PackageNamespace(""), "_-HF") flag FINAL dispid 3
+  method
+   refid "var:_-R1/class/_-HF"
+   param QName(PackageNamespace("flash.display"), "DisplayObjectContainer")
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Function")
+   returns QName(PackageNamespace(""), "void")
+   flag NEED_ACTIVATION
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 13
+    localcount 7
+    initscopedepth 4
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal            5
+
+     jump                L13
+
+     ; 0x70
+     ; 0x94
+     ; 0x04
+     ; 0xC2
+     ; 0x04
+     ; 0x23
+     ; 0x92
+     ; 0x02
+     ; 0x93
+L13:
+     setlocal            6
+
+     getlocal0
+     pushscope
+
+     newactivation
+     dup
+     setlocal            4
+
+     pushscope
+
+     getscopeobject      1
+     getlocal1
+     setslot             1
+
+     getscopeobject      1
+     getlocal            6
+     iftrue              L91
+
+     getlocal2
+     setslot             2
+
+     getlocal            5
+     iffalse             L83
+
+     getscopeobject      1
+     getlocal            6
+     dup
+     iffalse             L37
+
+     pop
+     getlocal0
+     convert_b
+L37:
+     iftrue              L99
+
+     getlocal3
+     setslot             3
+
+     getlocal            6
+     dup
+     iffalse             L46
+
+     pop
+     getlocal2
+     convert_b
+L46:
+     iftrue              L83
+
+     getscopeobject      1
+     getslot             1
+     getscopeobject      1
+     getslot             2
+     callpropvoid        QName(PackageNamespace(""), "addChild"), 1
+
+     getlocal            5
+     dup
+     iftrue              L58
+
+     pop
+     getlocal0
+     convert_b
+L58:
+     iffalse             L98
+
+     jump                L68
+
+     ; 0x94
+     ; 0x03
+     ; 0xC6
+     ; 0x91
+     ; 0xA7
+     ; 0xA5
+     ; 0x92
+     ; 0x03
+L68:
+     getscopeobject      1
+     getslot             2
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "Main")
+     getproperty         QName(PackageNamespace(""), "_-8t")
+     getproperty         QName(PackageNamespace(""), "width")
+     pushdouble          0.5
+     multiply
+     setproperty         QName(PackageNamespace(""), "x")
+
+     getlocal            6
+     dup
+     iffalse             L82
+
+     pop
+     getlocal2
+     convert_b
+L82:
+     iftrue              L139
+
+L83:
+     getscopeobject      1
+     getlocal            5
+     dup
+     iftrue              L90
+
+     pop
+     getlocal0
+     convert_b
+L90:
+     iffalse             L99
+
+L91:
+     getslot             2
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "Main")
+     getproperty         QName(PackageNamespace(""), "_-8t")
+     getproperty         QName(PackageNamespace(""), "height")
+     pushdouble          0.5
+     multiply
+     setproperty         QName(PackageNamespace(""), "y")
+
+L98:
+     getscopeobject      1
+L99:
+     getslot             2
+     pushtrue
+     setproperty         QName(PackageNamespace(""), "cacheAsBitmap")
+
+     getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+     getscopeobject      1
+     getslot             2
+     getlex              QName(PrivateNamespace("*", "var:_-R1/class"), "_-RR")
+     pushstring          "y"
+     jump                L116
+
+     ; 0xD3
+     ; 0xD3
+     ; 0xD7
+     ; 0x92
+     ; 0x05
+     ; 0xC3
+     ; 0x03
+     ; 0x21
+L116:
+     pushshort           1000
+     pushstring          "ease"
+     getlex              QName(PackageNamespace("_-o"), "_-CF")
+     getproperty         QName(PackageNamespace(""), "easeOut")
+     pushstring          "easeParams"
+     pushdouble          -1.8
+     pushbyte            1
+     newarray            2
+     pushstring          "onComplete"
+     newfunction         "var:_-R1/class/_-HF/inline_method"
+     newobject           4
+     callpropvoid        QName(PackageNamespace(""), "from"), 3
+
+     getlocal            6
+     dup
+     iffalse             L134
+
+     pop
+     getlocal3
+     convert_b
+L134:
+     iftrue              L139
+
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+     getproperty         QName(PackageNamespace(""), "manager")
+     pushstring          "dialog.show"
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+L139:
+     returnvoid
+    end ; code
+    trait slot QName(PackageInternalNs("var"), "parent") slotid 1 type QName(PackageNamespace("flash.display"), "DisplayObjectContainer") end
+    trait slot QName(PackageInternalNs("var"), "menu") slotid 2 type QName(PackageNamespace("flash.display"), "MovieClip") end
+    trait slot QName(PackageInternalNs("var"), "callback") slotid 3 type QName(PackageNamespace(""), "Function") value Null() end
+   end ; body
+  end ; method
+ end ; trait
+ trait method QName(PackageNamespace(""), "_-D0") flag FINAL dispid 4
+  method
+   refid "var:_-R1/class/_-D0"
+   param QName(PackageNamespace("flash.display"), "MovieClip")
+   param QName(PackageNamespace(""), "Function")
+   returns QName(PackageNamespace(""), "void")
+   flag NEED_ACTIVATION
+   flag HAS_OPTIONAL
+   optional Null()
+   body
+    maxstack 9
+    localcount 6
+    initscopedepth 4
+    maxscopedepth 6
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L13
+
+     ; 0x76
+     ; 0xC2
+     ; 0x02
+     ; 0x64
+     ; 0xD7
+     ; 0xC2
+     ; 0x03
+     ; 0xC3
+     ; 0x02
+L13:
+     setlocal            5
+
+     getlocal0
+     pushscope
+
+     newactivation
+     dup
+     setlocal3
+
+     pushscope
+
+     getscopeobject      1
+     getlocal            5
+     dup
+     iffalse             L27
+
+     pop
+     getlocal0
+     convert_b
+L27:
+     iftrue              L49
+
+     getlocal1
+     setslot             1
+
+     getlocal            4
+     dup
+     iftrue              L36
+
+     pop
+     getlocal1
+     convert_b
+L36:
+     iffalse             L78
+
+     getscopeobject      1
+     getlocal            5
+     jump                L48
+
+     ; 0xB3
+     ; 0xC2
+     ; 0x02
+     ; 0xAF
+     ; 0x87
+     ; 0xAE
+     ; 0x94
+     ; 0x04
+L48:
+     iftrue              L59
+
+L49:
+     getlocal2
+     setslot             2
+
+     getlocal            4
+     dup
+     iftrue              L57
+
+     pop
+     getlocal0
+     convert_b
+L57:
+     iffalse             L78
+
+     getscopeobject      1
+L59:
+     getslot             1
+     pushtrue
+     setproperty         QName(PackageNamespace(""), "cacheAsBitmap")
+
+     getlocal            5
+     dup
+     iffalse             L77
+
+     pop
+     getlocal0
+     jump                L76
+
+     ; 0x70
+     ; 0xA0
+     ; 0x08
+     ; 0x02
+     ; 0x92
+     ; 0x02
+     ; 0xD1
+     ; 0xAB
+L76:
+     convert_b
+L77:
+     iftrue              L99
+
+L78:
+     getlex              QName(PackageNamespace("_-3z"), "TweenMax")
+     getscopeobject      1
+     getslot             1
+     getlex              QName(PrivateNamespace("*", "var:_-R1/class"), "_-Dj")
+     pushstring          "y"
+     pushshort           1000
+     pushstring          "onComplete"
+     newfunction         "var:_-R1/class/_-D0/inline_method"
+     newobject           2
+     callpropvoid        QName(PackageNamespace(""), "to"), 3
+
+     getlocal            4
+     dup
+     iftrue              L94
+
+     pop
+     getlocal3
+     convert_b
+L94:
+     iffalse             L99
+
+     getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+     getproperty         QName(PackageNamespace(""), "manager")
+     pushstring          "dialog.hide"
+     callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+L99:
+     returnvoid
+    end ; code
+    trait slot QName(PackageInternalNs("var"), "menu") slotid 1 type QName(PackageNamespace("flash.display"), "MovieClip") end
+    trait slot QName(PackageInternalNs("var"), "callback") slotid 2 type QName(PackageNamespace(""), "Function") value Null() end
+   end ; body
+  end ; method
+ end ; trait
+end ; class

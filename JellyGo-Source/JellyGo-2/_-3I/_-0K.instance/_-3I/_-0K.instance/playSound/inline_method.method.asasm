@@ -1,0 +1,19 @@
+method
+ refid "_-3I:_-0K/instance/_-3I:_-0K/instance/playSound/inline_method"
+ returns QName(PackageNamespace(""), "void")
+ flag NEED_REST
+ body
+  maxstack 2
+  localcount 2
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   getlex              QName(PackageNamespace("com.avoxgames.jelly"), "_-Ia")
+   getproperty         QName(PackageNamespace(""), "manager")
+   getlex              QName(PackageInternalNs("_-3I"), "soundName")
+   callpropvoid        QName(PackageNamespace(""), "playSound"), 1
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

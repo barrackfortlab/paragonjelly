@@ -1,0 +1,29 @@
+script
+ sinit
+  refid "_-RP:FGSLogger/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 3
+   code
+    getlocal0
+    pushscope
+
+    getscopeobject      0
+    getlex              QName(PackageNamespace(""), "Object")
+    pushscope
+
+    getlex              QName(PackageNamespace(""), "Object")
+    newclass            "_-RP:FGSLogger"
+    popscope
+    initproperty        QName(PackageNamespace("_-RP"), "FGSLogger")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-RP"), "FGSLogger") slotid 1
+  #include "FGSLogger.class.asasm"
+ end ; trait
+end ; script

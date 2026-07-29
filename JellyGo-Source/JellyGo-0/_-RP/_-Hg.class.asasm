@@ -1,0 +1,3838 @@
+class
+ refid "_-RP:_-Hg"
+ instance QName(PackageNamespace("_-RP"), "_-Hg")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-Rj")
+  iinit
+   refid "_-RP:_-Hg/instance/init"
+   param null
+   body
+    maxstack 9
+    localcount 6
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     setlocal            4
+
+     jump                L16
+
+     ; 0xC2
+     ; 0x03
+     ; 0x08
+     ; 0x03
+     ; 0x62
+     ; 0x04
+     ; 0x92
+     ; 0x03
+     ; 0x94
+     ; 0x04
+     ; 0xC3
+     ; 0x02
+L16:
+     setlocal            5
+
+     pushfalse
+     pushtrue
+     setlocal2
+
+     getlocal            5
+     dup
+     iffalse             L26
+
+     pop
+     getlocal1
+     convert_b
+L26:
+     iftrue              L29
+
+     newfunction         "_-RP:_-Hg/instance/init/inline_method"
+     pop
+L29:
+     jump                L37
+
+     ; 0xD6
+     ; 0x93
+     ; 0xD6
+     ; 0xD6
+     ; 0xD2
+     ; 0xC3
+     ; 0x02
+L37:
+     setlocal3
+
+     getlocal0
+     pushscope
+
+     getlocal            4
+     dup
+     jump                L50
+
+     ; 0xAC
+     ; 0xD7
+     ; 0xB3
+     ; 0xD6
+     ; 0x21
+     ; 0xC3
+     ; 0x04
+L50:
+     iftrue              L54
+
+     pop
+     getlocal0
+     convert_b
+L54:
+     iffalse             L100
+
+     getlocal3
+     getlocal            5
+     dup
+     iffalse             L62
+
+     pop
+     getlocal3
+     convert_b
+L62:
+     iftrue              L87
+
+     iftrue              L100
+
+     getlocal            5
+     dup
+     iffalse             L78
+
+     pop
+     getlocal2
+     jump                L77
+
+     ; 0x94
+     ; 0x03
+     ; 0xA1
+     ; 0x82
+     ; 0x23
+     ; 0x78
+     ; 0xD7
+L77:
+     convert_b
+L78:
+     iftrue              L83
+
+     getlocal0
+     constructsuper      0
+
+     getlocal            5
+     iftrue              L100
+
+L83:
+     getlocal2
+     getlocal            4
+     iffalse             L87
+
+     not
+L87:
+     iftrue              L100
+
+     getlocal            4
+     dup
+     iftrue              L94
+
+     pop
+     getlocal0
+     convert_b
+L94:
+     iffalse             L100
+
+     getlocal0
+     getlocal0
+     getlocal1
+     callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "9"), 1
+     initproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-9f")
+
+L100:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait method QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-0s")
+   method
+    refid "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-0s"
+    param QName(PackageNamespace(""), "String")
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 9
+     localcount 13
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            11
+
+      jump                L14
+
+      ; 0x08
+      ; 0x0B
+      ; 0xA0
+      ; 0xC3
+      ; 0x06
+      ; 0x62
+      ; 0x08
+      ; 0xD7
+      ; 0x62
+      ; 0x06
+L14:
+      setlocal            12
+
+      pushfalse
+      pushtrue
+      setlocal            9
+
+      getlocal            11
+      dup
+      iftrue              L24
+
+      pop
+      getlocal1
+      convert_b
+L24:
+      iffalse             L27
+
+      newfunction         "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-0s/inline_method"
+      pop
+L27:
+      jump                L36
+
+      ; 0xA7
+      ; 0x94
+      ; 0x06
+      ; 0xAD
+      ; 0xB1
+      ; 0xD1
+      ; 0x62
+      ; 0x09
+L36:
+      setlocal            10
+
+      getlocal0
+      pushscope
+
+      pushnull
+      coerce_s
+      setlocal3
+
+      pushnull
+      coerce_s
+      setlocal            6
+
+      pushnull
+      coerce_s
+      setlocal            7
+
+      pushstring          ""
+      setlocal2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_d
+      setlocal            4
+
+      pushbyte            0
+      getlocal            12
+      dup
+      iffalse             L61
+
+      pop
+      getlocal3
+      convert_b
+L61:
+      iftrue              L66
+
+      getlocal            10
+      iftrue              L67
+
+      getlocal            11
+      iffalse             L67
+
+L66:
+      convert_i
+L67:
+      setlocal            5
+
+      getlocal            11
+      iffalse             L72
+
+      getlocal            10
+      iftrue              L747
+
+L72:
+      jump                L744
+
+L73:
+      label
+      getlocal1
+      getlocal            11
+      iffalse             L190
+
+      getlocal            10
+      getlocal            11
+      dup
+      iftrue              L84
+
+      pop
+      getlocal3
+      convert_b
+L84:
+      iffalse             L413
+
+      iftrue              L190
+
+      getlocal            5
+      getlocal            12
+      iftrue              L96
+
+      getlocal            9
+      getlocal            12
+      iftrue              L93
+
+      not
+L93:
+      iftrue              L359
+
+      getlocal            12
+      iftrue              L359
+
+L96:
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "charAt"), 1
+      coerce_s
+      setlocal3
+
+      getlocal            12
+      iftrue              L390
+
+      getlocal            10
+      iftrue              L744
+
+      getlocal            11
+      iffalse             L747
+
+      jump                L495
+
+L106:
+      label
+      getlocal2
+      getlocal            12
+      iftrue              L176
+
+      getlocal            10
+      iftrue              L247
+
+      pushstring          "\\\""
+      getlocal            9
+      getlocal            12
+      iftrue              L124
+
+      not
+      getlocal            12
+      dup
+      iffalse             L123
+
+      pop
+      getlocal0
+      convert_b
+L123:
+      iftrue              L284
+
+L124:
+      iftrue              L181
+
+      getlocal            12
+      iftrue              L450
+
+      add
+      getlocal            11
+      iffalse             L271
+
+      getlocal            10
+      getlocal            12
+      dup
+      iffalse             L137
+
+      pop
+      getlocal3
+      convert_b
+L137:
+      iftrue              L232
+
+      iftrue              L189
+
+      coerce_s
+      setlocal2
+
+      getlocal            12
+      dup
+      iffalse             L147
+
+      pop
+      getlocal2
+      convert_b
+L147:
+      iftrue              L483
+
+      jump                L685
+
+L149:
+      label
+      getlocal2
+      getlocal            12
+      iftrue              L303
+
+      pushstring          "\\\\"
+      getlocal            12
+      dup
+      iffalse             L160
+
+      pop
+      getlocal3
+      convert_b
+L160:
+      iftrue              L292
+
+      add
+      getlocal            9
+      getlocal            12
+      dup
+      iffalse             L169
+
+      pop
+      getlocal0
+      convert_b
+L169:
+      iftrue              L756
+
+      iffalse             L461
+
+      getlocal            11
+      iffalse             L251
+
+      coerce_s
+      getlocal            10
+      iftrue              L256
+
+L176:
+      setlocal2
+
+      jump                L685
+
+L178:
+      label
+      getlocal2
+      pushstring          "\\b"
+L181:
+      add
+      getlocal            12
+      dup
+      iffalse             L188
+
+      pop
+      getlocal2
+      convert_b
+L188:
+      iftrue              L761
+
+L189:
+      coerce_s
+L190:
+      setlocal2
+
+      getlocal            11
+      iffalse             L375
+
+      getlocal            9
+      getlocal            12
+      dup
+      iffalse             L200
+
+      pop
+      getlocal0
+      convert_b
+L200:
+      iftrue              L376
+
+      not
+      getlocal            11
+      dup
+      iftrue              L208
+
+      pop
+      getlocal1
+      convert_b
+L208:
+      iffalse             L317
+
+      iftrue              L439
+
+      getlocal            11
+      dup
+      iftrue              L216
+
+      pop
+      getlocal0
+      convert_b
+L216:
+      iffalse             L318
+
+      jump                L685
+
+L218:
+      label
+      getlocal2
+      pushstring          "\\f"
+      add
+      getlocal            12
+      dup
+      iffalse             L228
+
+      pop
+      getlocal0
+      convert_b
+L228:
+      iftrue              L300
+
+      getlocal            10
+      getlocal            12
+      iftrue              L752
+
+L232:
+      iftrue              L251
+
+      coerce_s
+      getlocal            9
+      getlocal            11
+      dup
+      iftrue              L241
+
+      pop
+      getlocal2
+      convert_b
+L241:
+      iffalse             L311
+
+      iffalse             L274
+
+      setlocal2
+
+      jump                L685
+
+L245:
+      label
+      getlocal2
+L247:
+      pushstring          "\\n"
+      add
+      getlocal            10
+      iftrue              L300
+
+L251:
+      coerce_s
+      setlocal2
+
+      jump                L685
+
+L254:
+      label
+      getlocal2
+L256:
+      pushstring          "\\r"
+      add
+      getlocal            12
+      dup
+      iffalse             L264
+
+      pop
+      getlocal1
+      convert_b
+L264:
+      iftrue              L748
+
+      getlocal            9
+      getlocal            12
+      iftrue              L403
+
+      iffalse             L461
+
+      getlocal            12
+      iftrue              L395
+
+L271:
+      coerce_s
+      getlocal            12
+      iftrue              L314
+
+L274:
+      setlocal2
+
+      jump                L685
+
+L276:
+      label
+      getlocal2
+      pushstring          "\\t"
+      getlocal            11
+      iffalse             L460
+
+      getlocal            10
+      getlocal            12
+      iftrue              L442
+
+L284:
+      iftrue              L460
+
+      getlocal            11
+      dup
+      iftrue              L291
+
+      pop
+      getlocal3
+      convert_b
+L291:
+      iffalse             L458
+
+L292:
+      add
+      getlocal            11
+      dup
+      iftrue              L299
+
+      pop
+      getlocal2
+      convert_b
+L299:
+      iffalse             L755
+
+L300:
+      coerce_s
+      getlocal            12
+      iftrue              L421
+
+L303:
+      getlocal            9
+      getlocal            11
+      dup
+      iftrue              L310
+
+      pop
+      getlocal3
+      convert_b
+L310:
+      iffalse             L486
+
+L311:
+      iffalse             L478
+
+      getlocal            12
+      iftrue              L421
+
+L314:
+      setlocal2
+
+      getlocal            9
+      not
+L317:
+      iftrue              L334
+
+L318:
+      jump                L685
+
+L319:
+      label
+      getlocal3
+      getlocal            11
+      iffalse             L431
+
+      pushstring          " "
+      ifnlt               L484
+
+      getlocal            9
+      iffalse             L675
+
+      getlocal            12
+      dup
+      iffalse             L333
+
+      pop
+      getlocal2
+      convert_b
+L333:
+      iftrue              L439
+
+L334:
+      getlocal3
+      jump                L347
+
+      ; 0xD0
+      ; 0x92
+      ; 0x05
+      ; 0xC2
+      ; 0x09
+      ; 0x62
+      ; 0x06
+      ; 0x62
+      ; 0x05
+      ; 0x94
+      ; 0x02
+L347:
+      getlocal            9
+      getlocal            12
+      dup
+      iffalse             L354
+
+      pop
+      getlocal1
+      convert_b
+L354:
+      iftrue              L381
+
+      iffalse             L440
+
+      getlocal            12
+      iftrue              L485
+
+      pushbyte            0
+L359:
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "charCodeAt"), 1
+      pushbyte            16
+      callproperty        QName(Namespace("http://adobe.com/AS3/2006/builtin"), "toString"), 1
+      jump                L373
+
+      ; 0x63
+      ; 0x0A
+      ; 0xA0
+      ; 0x94
+      ; 0x08
+      ; 0xD2
+      ; 0x63
+      ; 0x08
+      ; 0x92
+      ; 0x09
+L373:
+      coerce_s
+      setlocal            6
+
+L375:
+      getlocal            10
+L376:
+      iftrue              L439
+
+      getlocal            6
+      getlocal            9
+      getlocal            12
+      iftrue              L487
+
+L381:
+      iffalse             L496
+
+      getlocal            11
+      iffalse             L491
+
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            2
+      equals
+      iffalse             L394
+
+      getlocal            11
+      iffalse             L747
+
+L390:
+      pushstring          "00"
+      getlocal            11
+      iffalse             L753
+
+      jump                L421
+
+L394:
+      pushstring          "000"
+L395:
+      getlocal            10
+      getlocal            12
+      dup
+      iffalse             L402
+
+      pop
+      getlocal0
+      convert_b
+L402:
+      iftrue              L751
+
+L403:
+      iftrue              L461
+
+      coerce_s
+      getlocal            12
+      dup
+      iffalse             L411
+
+      pop
+      getlocal2
+      convert_b
+L411:
+      iftrue              L491
+
+      getlocal            10
+L413:
+      iftrue              L491
+
+      getlocal            11
+      dup
+      iftrue              L420
+
+      pop
+      getlocal1
+      convert_b
+L420:
+      iffalse             L485
+
+L421:
+      coerce_s
+      getlocal            10
+      iftrue              L478
+
+      getlocal            12
+      dup
+      iffalse             L430
+
+      pop
+      getlocal1
+      convert_b
+L430:
+      iftrue              L469
+
+L431:
+      setlocal            7
+
+      getlocal            12
+      dup
+      iffalse             L438
+
+      pop
+      getlocal0
+      convert_b
+L438:
+      iftrue              L744
+
+L439:
+      getlocal2
+L440:
+      pushstring          "\\u"
+      getlocal            10
+L442:
+      iftrue              L458
+
+      getlocal            12
+      dup
+      iffalse             L449
+
+      pop
+      getlocal0
+      convert_b
+L449:
+      iftrue              L460
+
+L450:
+      getlocal            7
+      getlocal            12
+      iftrue              L459
+
+      getlocal            10
+      iftrue              L459
+
+      getlocal            11
+      iffalse             L459
+
+      add
+L458:
+      getlocal            6
+L459:
+      add
+L460:
+      add
+L461:
+      coerce_s
+      getlocal            11
+      dup
+      iftrue              L468
+
+      pop
+      getlocal1
+      convert_b
+L468:
+      iffalse             L488
+
+L469:
+      getlocal            10
+      getlocal            11
+      dup
+      iftrue              L476
+
+      pop
+      getlocal2
+      convert_b
+L476:
+      iffalse             L487
+
+      iftrue              L488
+
+L478:
+      setlocal2
+
+      getlocal            10
+      iftrue              L675
+
+      getlocal            12
+      iftrue              L747
+
+L483:
+      jump                L494
+
+L484:
+      getlocal2
+L485:
+      getlocal            9
+L486:
+      not
+L487:
+      iftrue              L496
+
+L488:
+      getlocal3
+      add
+      coerce_s
+L491:
+      setlocal2
+
+      getlocal            9
+      iffalse             L675
+
+L494:
+      jump                L685
+
+L495:
+      getlocal3
+L496:
+      setlocal            8
+
+      getlocal            9
+      getlocal            11
+      iffalse             L527
+
+      iffalse             L631
+
+      pushstring          "\""
+      getlocal            10
+      getlocal            12
+      iftrue              L621
+
+      iftrue              L634
+
+      getlocal            8
+      getlocal            10
+      getlocal            11
+      iffalse             L628
+
+      iftrue              L571
+
+      getlocal            12
+      dup
+      iffalse             L517
+
+      pop
+      getlocal3
+      convert_b
+L517:
+      iftrue              L635
+
+      ifstrictne          L530
+
+      getlocal            10
+      getlocal            11
+      dup
+      iftrue              L526
+
+      pop
+      getlocal2
+      convert_b
+L526:
+      iffalse             L583
+
+L527:
+      iftrue              L631
+
+      pushbyte            0
+      jump                L652
+
+L530:
+      pushstring          "\\"
+      getlocal            8
+      getlocal            11
+      dup
+      iftrue              L538
+
+      pop
+      getlocal0
+      convert_b
+L538:
+      iffalse             L630
+
+      ifstrictne          L546
+
+      pushbyte            1
+      getlocal            9
+      iffalse             L632
+
+      getlocal            11
+      iffalse             L637
+
+      jump                L652
+
+L546:
+      pushstring          "\x08"
+      getlocal            11
+      iffalse             L598
+
+      getlocal            8
+      getlocal            12
+      dup
+      iffalse             L556
+
+      pop
+      getlocal3
+      convert_b
+L556:
+      iftrue              L606
+
+      ifstrictne          L569
+
+      getlocal            11
+      iffalse             L584
+
+      pushbyte            2
+      getlocal            12
+      dup
+      iffalse             L567
+
+      pop
+      getlocal2
+      convert_b
+L567:
+      iftrue              L637
+
+      jump                L652
+
+L569:
+      pushstring          "\x0C"
+      getlocal            8
+L571:
+      ifstrictne          L588
+
+      getlocal            9
+      getlocal            12
+      iftrue              L583
+
+      not
+      getlocal            12
+      dup
+      iffalse             L582
+
+      pop
+      getlocal3
+      convert_b
+L582:
+      iftrue              L615
+
+L583:
+      iftrue              L617
+
+L584:
+      pushbyte            3
+      getlocal            12
+      iftrue              L652
+
+      jump                L652
+
+L588:
+      pushstring          "\n"
+      getlocal            10
+      getlocal            12
+      dup
+      iffalse             L596
+
+      pop
+      getlocal2
+      convert_b
+L596:
+      iftrue              L621
+
+      iftrue              L622
+
+L598:
+      getlocal            8
+      getlocal            12
+      dup
+      iffalse             L605
+
+      pop
+      getlocal3
+      convert_b
+L605:
+      iftrue              L630
+
+L606:
+      ifstrictne          L619
+
+      getlocal            9
+      getlocal            12
+      dup
+      iffalse             L614
+
+      pop
+      getlocal3
+      convert_b
+L614:
+      iftrue              L616
+
+L615:
+      not
+L616:
+      iftrue              L631
+
+L617:
+      pushbyte            4
+      jump                L652
+
+L619:
+      pushstring          "\r"
+      getlocal            10
+L621:
+      iftrue              L634
+
+L622:
+      getlocal            8
+      getlocal            11
+      iffalse             L630
+
+      getlocal            9
+      getlocal            12
+      iftrue              L629
+
+L628:
+      not
+L629:
+      iftrue              L635
+
+L630:
+      ifstrictne          L633
+
+L631:
+      pushbyte            5
+L632:
+      jump                L652
+
+L633:
+      pushstring          "\x09"
+L634:
+      getlocal            8
+L635:
+      ifstrictne          L638
+
+      pushbyte            6
+L637:
+      jump                L652
+
+L638:
+      jump                L651
+
+      ; 0x24
+      ; 0x07
+      ; 0x62
+      ; 0x0A
+      ; 0x11
+      ; 0x06
+      ; 0x00
+      ; 0x00
+      ; 0x10
+      ; 0x02
+      ; 0x00
+      ; 0x00
+L651:
+      pushbyte            7
+L652:
+      kill                8
+      getlocal            10
+      getlocal            11
+      dup
+      iftrue              L660
+
+      pop
+      getlocal0
+      convert_b
+L660:
+      iffalse             L701
+
+      iftrue              L704
+
+      lookupswitch        L319, [L106, L149, L178, L218, L245, L254, L276, L319]
+
+      ; 0x62
+      ; 0x0C
+      ; 0x11
+      ; 0x8E
+      ; 0x00
+      ; 0x00
+      ; 0x62
+      ; 0x09
+      ; 0x12
+      ; 0x80
+      ; 0x00
+      ; 0x00
+L675:
+      jump                L685
+
+      ; 0xA7
+      ; 0x74
+      ; 0x63
+      ; 0x05
+      ; 0x63
+      ; 0x08
+      ; 0x62
+      ; 0x06
+      ; 0x85
+L685:
+      getlocal            5
+      getlocal            11
+      dup
+      iftrue              L692
+
+      pop
+      getlocal1
+      convert_b
+L692:
+      iffalse             L745
+
+      getlocal            10
+      getlocal            11
+      dup
+      iftrue              L700
+
+      pop
+      getlocal3
+      convert_b
+L700:
+      iffalse             L713
+
+L701:
+      iftrue              L717
+
+      getlocal            11
+      iffalse             L705
+
+L704:
+      increment_i
+L705:
+      getlocal            9
+      getlocal            11
+      dup
+      iftrue              L712
+
+      pop
+      getlocal2
+      convert_b
+L712:
+      iffalse             L714
+
+L713:
+      not
+L714:
+      iftrue              L725
+
+      getlocal            11
+      iffalse             L725
+
+L717:
+      convert_i
+      getlocal            11
+      dup
+      iftrue              L724
+
+      pop
+      getlocal3
+      convert_b
+L724:
+      iffalse             L745
+
+L725:
+      setlocal            5
+
+      getlocal            11
+      jump                L738
+
+      ; 0x08
+      ; 0x08
+      ; 0x94
+      ; 0x02
+      ; 0xC3
+      ; 0x06
+      ; 0xC3
+      ; 0x0A
+      ; 0xAA
+      ; 0x26
+L738:
+      dup
+      iftrue              L743
+
+      pop
+      getlocal0
+      convert_b
+L743:
+      iffalse             L747
+
+L744:
+      getlocal            5
+L745:
+      getlocal            4
+      iflt                L73
+
+L747:
+      pushstring          "\""
+L748:
+      getlocal            9
+      getlocal            12
+      iftrue              L756
+
+L751:
+      not
+L752:
+      iftrue              L759
+
+L753:
+      getlocal2
+      add
+L755:
+      getlocal            9
+L756:
+      iffalse             L761
+
+      getlocal            11
+      iffalse             L761
+
+L759:
+      pushstring          "\""
+      add
+L761:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-Qd")
+   method
+    refid "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-Qd"
+    param QName(PackageNamespace(""), "Array")
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 10
+     localcount 9
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal            7
+
+      jump                L12
+
+      ; 0x94
+      ; 0x07
+      ; 0x27
+      ; 0x26
+      ; 0x28
+      ; 0x97
+      ; 0x92
+      ; 0x02
+L12:
+      setlocal            8
+
+      pushfalse
+      pushtrue
+      setlocal            5
+
+      getlocal            7
+      iffalse             L20
+
+      newfunction         "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-Qd/inline_method"
+      pop
+L20:
+      jump                L31
+
+      ; 0xC5
+      ; 0x94
+      ; 0x02
+      ; 0x08
+      ; 0x04
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x03
+      ; 0xC6
+L31:
+      setlocal            6
+
+      getlocal0
+      pushscope
+
+      pushstring          ""
+      setlocal2
+
+      getlocal1
+      getproperty         QName(PackageNamespace(""), "length")
+      convert_i
+      setlocal3
+
+      pushbyte            0
+      getlocal            7
+      dup
+      iftrue              L47
+
+      pop
+      getlocal0
+      convert_b
+L47:
+      iffalse             L61
+
+      getlocal            5
+      getlocal            8
+      dup
+      iffalse             L55
+
+      pop
+      getlocal3
+      convert_b
+L55:
+      iftrue              L57
+
+      not
+L57:
+      iftrue              L61
+
+      getlocal            8
+      iftrue              L61
+
+      convert_i
+L61:
+      setlocal            4
+
+      getlocal            8
+      dup
+      iffalse             L68
+
+      pop
+      getlocal3
+      convert_b
+L68:
+      iftrue              L71
+
+      getlocal            6
+      iftrue              L274
+
+L71:
+      jump                L271
+
+L72:
+      label
+      getlocal2
+      getlocal            7
+      dup
+      iftrue              L80
+
+      pop
+      getlocal0
+      convert_b
+L80:
+      iffalse             L202
+
+      getlocal            6
+      getlocal            7
+      iffalse             L127
+
+      iftrue              L202
+
+      getlocal            7
+      dup
+      iftrue              L91
+
+      pop
+      getlocal2
+      convert_b
+L91:
+      iffalse             L119
+
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            0
+      ifngt               L183
+
+      getlocal            5
+      getlocal            8
+      iftrue              L175
+
+      not
+      getlocal            7
+      iffalse             L206
+
+      jump                L110
+
+      ; 0x85
+      ; 0x64
+      ; 0xC2
+      ; 0x04
+      ; 0x1D
+      ; 0xC3
+      ; 0x04
+      ; 0xC0
+L110:
+      iftrue              L271
+
+      getlocal            7
+      dup
+      iftrue              L117
+
+      pop
+      getlocal2
+      convert_b
+L117:
+      iffalse             L205
+
+      getlocal2
+L119:
+      getlocal            5
+      getlocal            7
+      dup
+      iftrue              L126
+
+      pop
+      getlocal0
+      convert_b
+L126:
+      iffalse             L185
+
+L127:
+      iffalse             L202
+
+      pushstring          ","
+      add
+      getlocal            7
+      dup
+      iftrue              L136
+
+      pop
+      getlocal0
+      convert_b
+L136:
+      iffalse             L275
+
+      jump                L146
+
+      ; 0x08
+      ; 0x03
+      ; 0x63
+      ; 0x04
+      ; 0xC1
+      ; 0xA7
+      ; 0x30
+      ; 0x90
+L146:
+      getlocal            5
+      getlocal            8
+      iftrue              L278
+
+      not
+      getlocal            8
+      dup
+      iffalse             L156
+
+      pop
+      getlocal3
+      convert_b
+L156:
+      iftrue              L278
+
+      iftrue              L186
+
+      setlocal2
+
+      getlocal            5
+      getlocal            7
+      dup
+      iftrue              L166
+
+      pop
+      getlocal2
+      convert_b
+L166:
+      iffalse             L206
+
+      not
+      getlocal            8
+      dup
+      iffalse             L174
+
+      pop
+      getlocal1
+      convert_b
+L174:
+      iftrue              L206
+
+L175:
+      iftrue              L207
+
+      getlocal            8
+      dup
+      iffalse             L182
+
+      pop
+      getlocal2
+      convert_b
+L182:
+      iftrue              L271
+
+L183:
+      getlocal2
+      getlocal            6
+L185:
+      iftrue              L202
+
+L186:
+      getlocal0
+      getlocal1
+      getlocal            4
+      getproperty         MultinameL([PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "9"), 1
+      getlocal            8
+      dup
+      iffalse             L197
+
+      pop
+      getlocal0
+      convert_b
+L197:
+      iftrue              L287
+
+      add
+      getlocal            7
+      iffalse             L286
+
+      coerce_s
+L202:
+      setlocal2
+
+      getlocal            8
+      iftrue              L207
+
+L205:
+      getlocal            6
+L206:
+      iftrue              L271
+
+L207:
+      getlocal            4
+      getlocal            7
+      dup
+      iftrue              L214
+
+      pop
+      getlocal0
+      convert_b
+L214:
+      iffalse             L272
+
+      jump                L225
+
+      ; 0xD3
+      ; 0xC3
+      ; 0x04
+      ; 0xC2
+      ; 0x03
+      ; 0x92
+      ; 0x05
+      ; 0x78
+      ; 0x64
+L225:
+      getlocal            6
+      getlocal            7
+      iffalse             L248
+
+      iftrue              L259
+
+      getlocal            7
+      iffalse             L272
+
+      increment_i
+      getlocal            8
+      dup
+      iffalse             L238
+
+      pop
+      getlocal1
+      convert_b
+L238:
+      iftrue              L259
+
+      getlocal            5
+      getlocal            8
+      dup
+      iffalse             L246
+
+      pop
+      getlocal3
+      convert_b
+L246:
+      iftrue              L248
+
+      not
+L248:
+      iftrue              L259
+
+      getlocal            8
+      iftrue              L272
+
+      convert_i
+      getlocal            8
+      dup
+      iffalse             L258
+
+      pop
+      getlocal1
+      convert_b
+L258:
+      iftrue              L272
+
+L259:
+      setlocal            4
+
+      getlocal            7
+      iffalse             L274
+
+      jump                L271
+
+      ; 0xAE
+      ; 0x75
+      ; 0xD6
+      ; 0x92
+      ; 0x06
+      ; 0x64
+      ; 0x94
+      ; 0x03
+L271:
+      getlocal            4
+L272:
+      getlocal3
+      iflt                L72
+
+L274:
+      pushstring          "["
+L275:
+      getlocal            5
+      getlocal            8
+      iftrue              L289
+
+L278:
+      iffalse             L292
+
+      getlocal            7
+      dup
+      iftrue              L285
+
+      pop
+      getlocal2
+      convert_b
+L285:
+      iffalse             L288
+
+L286:
+      getlocal2
+L287:
+      add
+L288:
+      getlocal            6
+L289:
+      iftrue              L294
+
+      getlocal            7
+      iffalse             L294
+
+L292:
+      pushstring          "]"
+      add
+L294:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PackageNamespace(""), "getString")
+   method
+    refid "_-RP:_-Hg/instance/getString"
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 4
+     localcount 3
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      setlocal1
+
+      jump                L10
+
+      ; 0x78
+      ; 0x90
+      ; 0x2B
+      ; 0xA1
+      ; 0x1F
+      ; 0x57
+L10:
+      setlocal2
+
+      getlocal0
+      getlocal2
+      dup
+      iffalse             L18
+
+      pop
+      getlocal2
+      convert_b
+L18:
+      iftrue              L21
+
+      newfunction         "_-RP:_-Hg/instance/getString/inline_method"
+      pop
+L21:
+      jump                L28
+
+      ; 0xA1
+      ; 0xA4
+      ; 0x82
+      ; 0x85
+      ; 0x28
+      ; 0xB3
+L28:
+      pushscope
+
+      getlocal0
+      getproperty         QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-9f")
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+  trait slot QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-9f") type QName(PackageNamespace(""), "String") end
+  trait method QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-Bh")
+   method
+    refid "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-Bh"
+    param QName(PackageNamespace(""), "Object")
+    returns QName(PackageNamespace(""), "String")
+    flag NEED_ACTIVATION
+    body
+     maxstack 12
+     localcount 14
+     initscopedepth 5
+     maxscopedepth 8
+     code
+      pushfalse
+      pushtrue
+      setlocal            12
+
+      jump                L14
+
+      ; 0x94
+      ; 0x05
+      ; 0x08
+      ; 0x06
+      ; 0x96
+      ; 0x94
+      ; 0x07
+      ; 0xC3
+      ; 0x09
+      ; 0xA4
+L14:
+      setlocal            13
+
+      pushfalse
+      pushtrue
+      setlocal            10
+
+      getlocal            13
+      dup
+      iffalse             L24
+
+      pop
+      getlocal0
+      convert_b
+L24:
+      iftrue              L27
+
+      newfunction         "_-RP:_-Hg/instance/_-RP:_-Hg/instance/_-Bh/inline_method"
+      pop
+L27:
+      jump                L38
+
+      ; 0xA1
+      ; 0x94
+      ; 0x09
+      ; 0x62
+      ; 0x08
+      ; 0x92
+      ; 0x05
+      ; 0xC2
+      ; 0x0A
+      ; 0xD3
+L38:
+      setlocal            11
+
+      getlocal0
+      pushscope
+
+      newactivation
+      dup
+      setlocal2
+
+      pushscope
+
+      getlocal            12
+      iffalse             L57
+
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L54
+
+      pop
+      getlocal3
+      convert_b
+L54:
+      iftrue              L56
+
+      not
+L56:
+      iftrue              L87
+
+L57:
+      getscopeobject      1
+      getlocal            13
+      iftrue              L103
+
+      pushnull
+      getlocal            13
+      dup
+      iffalse             L67
+
+      pop
+      getlocal2
+      convert_b
+L67:
+      iftrue              L85
+
+      coerce              QName(PackageNamespace(""), "Object")
+      setslot             4
+
+      getscopeobject      1
+      pushnull
+      getlocal            13
+      iftrue              L85
+
+      coerce_s
+      setslot             5
+
+      getlocal            13
+      dup
+      iffalse             L82
+
+      pop
+      getlocal0
+      convert_b
+L82:
+      iftrue              L95
+
+      getscopeobject      1
+      pushnull
+L85:
+      coerce              QName(PackageNamespace(""), "XML")
+      setslot             6
+
+L87:
+      getscopeobject      1
+      getlocal1
+      setslot             1
+
+      getscopeobject      1
+      pushstring          ""
+      setslot             2
+
+      getlocal            12
+      iffalse             L108
+
+L95:
+      getscopeobject      1
+      findpropstrict      QName(PackageNamespace("flash.utils"), "describeType")
+      getscopeobject      1
+      getslot             1
+      callproperty        QName(PackageNamespace("flash.utils"), "describeType"), 1
+      coerce              QName(PackageNamespace(""), "XML")
+      setslot             3
+
+      getscopeobject      1
+L103:
+      getslot             3
+      getproperty         MultinameA("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        Multiname("toString", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      pushstring          "Object"
+      ifne                L365
+
+L108:
+      pushbyte            0
+      getlocal            12
+      dup
+      iftrue              L115
+
+      pop
+      getlocal0
+      convert_b
+L115:
+      iffalse             L121
+
+      getlocal            10
+      getlocal            13
+      iftrue              L120
+
+      not
+L120:
+      iftrue              L366
+
+L121:
+      setlocal3
+
+      getlocal            12
+      dup
+      iftrue              L128
+
+      pop
+      getlocal2
+      convert_b
+L128:
+      iffalse             L131
+
+      getlocal            11
+      iftrue              L965
+
+L131:
+      getscopeobject      1
+      getslot             1
+      coerce_a
+      setlocal            4
+
+      getlocal            13
+      iftrue              L139
+
+      getlocal            11
+      iftrue              L337
+
+L139:
+      jump                L321
+
+L140:
+      label
+      getscopeobject      1
+      getlocal            12
+      iffalse             L280
+
+      getlocal            4
+      getlocal3
+      nextname
+      coerce_s
+      getlocal            13
+      iftrue              L246
+
+      setslot             5
+
+      getlocal            11
+      getlocal            12
+      dup
+      iftrue              L158
+
+      pop
+      getlocal1
+      convert_b
+L158:
+      iffalse             L278
+
+      iftrue              L190
+
+      getscopeobject      1
+      getlocal            13
+      iftrue              L217
+
+      getscopeobject      1
+      getlocal            12
+      iffalse             L243
+
+      getslot             1
+      getscopeobject      1
+      getslot             5
+      getproperty         MultinameL([PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      coerce              QName(PackageNamespace(""), "Object")
+      setslot             4
+
+      getlocal            13
+      dup
+      iffalse             L178
+
+      pop
+      getlocal1
+      convert_b
+L178:
+      iftrue              L279
+
+      getlocal            10
+      getlocal            13
+      iftrue              L203
+
+      iffalse             L279
+
+      getlocal            12
+      dup
+      iftrue              L189
+
+      pop
+      getlocal2
+      convert_b
+L189:
+      iffalse             L321
+
+L190:
+      getscopeobject      1
+      getlocal            12
+      iffalse             L217
+
+      getslot             4
+      getlex              QName(PackageNamespace(""), "Function")
+      istypelate
+      getlocal            13
+      dup
+      iffalse             L202
+
+      pop
+      getlocal0
+      convert_b
+L202:
+      iftrue              L207
+
+L203:
+      iffalse             L209
+
+      getlocal            11
+      getlocal            12
+      iffalse             L229
+
+L207:
+      iftrue              L321
+
+      jump                L321
+
+L209:
+      getscopeobject      1
+      getlocal            12
+      dup
+      iftrue              L216
+
+      pop
+      getlocal3
+      convert_b
+L216:
+      iffalse             L280
+
+L217:
+      getslot             2
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            0
+      ifngt               L279
+
+      getlocal            11
+      getlocal            13
+      dup
+      iffalse             L228
+
+      pop
+      getlocal1
+      convert_b
+L228:
+      iftrue              L278
+
+L229:
+      iftrue              L321
+
+      getlocal            12
+      iffalse             L277
+
+      getscopeobject      1
+      getlocal            13
+      dup
+      iffalse             L239
+
+      pop
+      getlocal2
+      convert_b
+L239:
+      iftrue              L280
+
+      getscopeobject      1
+      getlocal            12
+      iffalse             L281
+
+L243:
+      getslot             2
+      getlocal            12
+      iffalse             L320
+
+L246:
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L253
+
+      pop
+      getlocal1
+      convert_b
+L253:
+      iftrue              L287
+
+      not
+      getlocal            12
+      dup
+      iftrue              L261
+
+      pop
+      getlocal0
+      convert_b
+L261:
+      iffalse             L287
+
+      iftrue              L276
+
+      getlocal            13
+      iftrue              L320
+
+      pushstring          ","
+      getlocal            12
+      iffalse             L318
+
+      add
+      getlocal            13
+      dup
+      iffalse             L275
+
+      pop
+      getlocal2
+      convert_b
+L275:
+      iftrue              L319
+
+L276:
+      setslot             2
+
+L277:
+      getlocal            10
+L278:
+      iffalse             L321
+
+L279:
+      getscopeobject      1
+L280:
+      getscopeobject      1
+L281:
+      getslot             2
+      getlocal            13
+      iftrue              L291
+
+      getlocal            10
+      getlocal            13
+      iftrue              L288
+
+L287:
+      not
+L288:
+      iftrue              L320
+
+      getlocal            13
+      iftrue              L320
+
+L291:
+      getlocal0
+      getscopeobject      1
+      getslot             5
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-0s"), 1
+      pushstring          ":"
+      add
+      getlocal            12
+      dup
+      iftrue              L303
+
+      pop
+      getlocal3
+      convert_b
+L303:
+      iffalse             L313
+
+      getlocal            11
+      iftrue              L318
+
+      getlocal            13
+      dup
+      iffalse             L312
+
+      pop
+      getlocal0
+      convert_b
+L312:
+      iftrue              L318
+
+L313:
+      getlocal0
+      getscopeobject      1
+      getslot             4
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "9"), 1
+      add
+L318:
+      add
+L319:
+      coerce_s
+L320:
+      setslot             2
+
+L321:
+      hasnext2            4, 3
+      getlocal            12
+      dup
+      iftrue              L328
+
+      pop
+      getlocal0
+      convert_b
+L328:
+      iffalse             L963
+
+      iftrue              L140
+
+      getlocal            13
+      dup
+      iffalse             L336
+
+      pop
+      getlocal1
+      convert_b
+L336:
+      iftrue              L964
+
+L337:
+      kill                4
+      getlocal            13
+      iftrue              L374
+
+      getlocal            11
+      getlocal            13
+      dup
+      iffalse             L347
+
+      pop
+      getlocal3
+      convert_b
+L347:
+      iftrue              L375
+
+      iftrue              L965
+
+      getlocal            13
+      dup
+      iffalse             L355
+
+      pop
+      getlocal0
+      convert_b
+L355:
+      iftrue              L374
+
+      kill                3
+      getlocal            12
+      dup
+      iftrue              L363
+
+      pop
+      getlocal3
+      convert_b
+L363:
+      iffalse             L966
+
+      jump                L966
+
+L365:
+      pushbyte            0
+L366:
+      setlocal3
+
+      getlocal            12
+      dup
+      iftrue              L373
+
+      pop
+      getlocal0
+      convert_b
+L373:
+      iffalse             L383
+
+L374:
+      getlocal            11
+L375:
+      iftrue              L965
+
+      getlocal            12
+      dup
+      iftrue              L382
+
+      pop
+      getlocal3
+      convert_b
+L382:
+      iffalse             L965
+
+L383:
+      pushbyte            0
+      setlocal            6
+
+      getscopeobject      1
+      getslot             3
+      getdescendants      Multiname("*", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      checkfilter
+      coerce_a
+      setlocal            7
+
+      getlex              QName(PackageNamespace(""), "XMLList")
+      pushstring          ""
+      construct           1
+      setlocal            5
+
+      getlocal            13
+      dup
+      iffalse             L401
+
+      pop
+      getlocal3
+      convert_b
+L401:
+      iftrue              L406
+
+      getlocal            10
+      iffalse             L608
+
+      getlocal            13
+      iftrue              L606
+
+L406:
+      jump                L606
+
+L407:
+      label
+      getlocal            7
+      getlocal            6
+      nextvalue
+      setlocal            8
+
+      getlocal            12
+      dup
+      iftrue              L418
+
+      pop
+      getlocal2
+      convert_b
+L418:
+      iffalse             L426
+
+      getlocal            10
+      getlocal            12
+      iffalse             L423
+
+      not
+L423:
+      iftrue              L605
+
+      getlocal            12
+      iffalse             L605
+
+L426:
+      getlocal            8
+      dup
+      setlocal            9
+
+      pushwith
+      getlocal            10
+      not
+      getlocal            12
+      iffalse             L529
+
+      iftrue              L599
+
+      findpropstrict      Multiname("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        Multiname("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      pushstring          "variable"
+      equals
+      getlocal            12
+      dup
+      iftrue              L445
+
+      pop
+      getlocal0
+      convert_b
+L445:
+      iffalse             L554
+
+      dup
+      getlocal            12
+      dup
+      iftrue              L453
+
+      pop
+      getlocal3
+      convert_b
+L453:
+      iffalse             L471
+
+      getlocal            11
+      getlocal            12
+      dup
+      iftrue              L461
+
+      pop
+      getlocal1
+      convert_b
+L461:
+      iffalse             L487
+
+      iftrue              L512
+
+      convert_b
+      getlocal            13
+      dup
+      iffalse             L470
+
+      pop
+      getlocal1
+      convert_b
+L470:
+      iftrue              L546
+
+L471:
+      getlocal            11
+      getlocal            13
+      dup
+      iffalse             L478
+
+      pop
+      getlocal0
+      convert_b
+L478:
+      iftrue              L564
+
+      not
+      getlocal            13
+      dup
+      iffalse             L486
+
+      pop
+      getlocal2
+      convert_b
+L486:
+      iftrue              L564
+
+L487:
+      jump                L511
+
+      ; 0x82
+      ; 0xC2
+      ; 0x04
+      ; 0xC3
+      ; 0x0A
+      ; 0x94
+      ; 0x04
+      ; 0x92
+      ; 0x05
+      ; 0xC3
+      ; 0x0A
+      ; 0x10
+      ; 0x08
+      ; 0x00
+      ; 0x00
+      ; 0x08
+      ; 0x0C
+      ; 0x57
+      ; 0x1F
+      ; 0x74
+      ; 0x75
+      ; 0x63
+      ; 0x0A
+L511:
+      iffalse             L565
+
+L512:
+      iftrue              L596
+
+      getlocal            12
+      dup
+      iftrue              L519
+
+      pop
+      getlocal3
+      convert_b
+L519:
+      iffalse             L574
+
+      getlocal            11
+      getlocal            12
+      dup
+      iftrue              L527
+
+      pop
+      getlocal1
+      convert_b
+L527:
+      iffalse             L566
+
+      iftrue              L595
+
+L529:
+      pop
+      getlocal            12
+      dup
+      iftrue              L536
+
+      pop
+      getlocal0
+      convert_b
+L536:
+      iffalse             L579
+
+      getlocal            10
+      iffalse             L599
+
+      findpropstrict      Multiname("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        Multiname("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      pushstring          "accessor"
+      equals
+      getlocal            12
+      iffalse             L596
+
+      getlocal            10
+L546:
+      iffalse             L596
+
+      getlocal            12
+      dup
+      iftrue              L553
+
+      pop
+      getlocal1
+      convert_b
+L553:
+      iffalse             L555
+
+L554:
+      convert_b
+L555:
+      dup
+      getlocal            12
+      dup
+      iftrue              L562
+
+      pop
+      getlocal1
+      convert_b
+L562:
+      iffalse             L575
+
+      getlocal            10
+L564:
+      iffalse             L566
+
+L565:
+      convert_b
+L566:
+      iffalse             L596
+
+      getlocal            12
+      dup
+      iftrue              L573
+
+      pop
+      getlocal2
+      convert_b
+L573:
+      iffalse             L595
+
+L574:
+      getlocal            11
+L575:
+      iftrue              L595
+
+      getlocal            12
+      iffalse             L596
+
+      pop
+L579:
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L586
+
+      pop
+      getlocal2
+      convert_b
+L586:
+      iftrue              L596
+
+      iffalse             L599
+
+      findpropstrict      Multiname("attribute", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      pushstring          "access"
+      callproperty        Multiname("attribute", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 1
+      pushbyte            0
+      callproperty        Multiname("charAt", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 1
+      pushstring          "r"
+      equals
+L595:
+      convert_b
+L596:
+      iffalse             L603
+
+      getlocal            10
+      iffalse             L603
+
+L599:
+      getlocal            5
+      getlocal            6
+      getlocal            8
+      setproperty         MultinameL([PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+
+L603:
+      popscope
+      kill                9
+L605:
+      kill                8
+L606:
+      hasnext2            7, 6
+      iftrue              L407
+
+L608:
+      kill                7
+      kill                6
+      getlocal            5
+      kill                5
+      coerce_a
+      setlocal            4
+
+      getlocal            11
+      iftrue              L964
+
+      getlocal            12
+      dup
+      iftrue              L622
+
+      pop
+      getlocal2
+      convert_b
+L622:
+      iffalse             L830
+
+      jump                L962
+
+L624:
+      label
+      getscopeobject      1
+      getlocal            12
+      dup
+      iftrue              L632
+
+      pop
+      getlocal1
+      convert_b
+L632:
+      iffalse             L856
+
+      getlocal            4
+      getlocal3
+      nextvalue
+      coerce              QName(PackageNamespace(""), "XML")
+      setslot             6
+
+      getlocal            13
+      dup
+      iffalse             L644
+
+      pop
+      getlocal0
+      convert_b
+L644:
+      iftrue              L962
+
+      getlocal            11
+      iftrue              L853
+
+      getscopeobject      1
+      getlocal            13
+      dup
+      iffalse             L654
+
+      pop
+      getlocal2
+      convert_b
+L654:
+      iftrue              L856
+
+      getslot             6
+      getproperty         Multiname("metadata", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      convert_b
+      getlocal            11
+      getlocal            12
+      iffalse             L688
+
+      iftrue              L829
+
+      dup
+      getlocal            13
+      iftrue              L674
+
+      getlocal            11
+      iftrue              L682
+
+      getlocal            12
+      dup
+      iftrue              L673
+
+      pop
+      getlocal2
+      convert_b
+L673:
+      iffalse             L689
+
+L674:
+      convert_b
+      getlocal            13
+      dup
+      iffalse             L681
+
+      pop
+      getlocal0
+      convert_b
+L681:
+      iftrue              L688
+
+L682:
+      iffalse             L829
+
+      getlocal            13
+      iftrue              L690
+
+      getlocal            10
+      getlocal            13
+      iftrue              L689
+
+L688:
+      not
+L689:
+      iftrue              L829
+
+L690:
+      pop
+      getlocal            13
+      iftrue              L842
+
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L700
+
+      pop
+      getlocal0
+      convert_b
+L700:
+      iftrue              L826
+
+      not
+      getlocal            12
+      iffalse             L851
+
+      iftrue              L904
+
+      pushbyte            0
+      setlocal            6
+
+      getscopeobject      1
+      getslot             6
+      getproperty         Multiname("metadata", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      checkfilter
+      coerce_a
+      setlocal            7
+
+      getlex              QName(PackageNamespace(""), "XMLList")
+      pushstring          ""
+      construct           1
+      setlocal            5
+
+      getlocal            13
+      iftrue              L730
+
+      getlocal            11
+      getlocal            13
+      dup
+      iffalse             L726
+
+      pop
+      getlocal3
+      convert_b
+L726:
+      iftrue              L809
+
+      iftrue              L810
+
+      getlocal            13
+      iftrue              L810
+
+L730:
+      jump                L810
+
+L731:
+      label
+      getlocal            7
+      getlocal            6
+      nextvalue
+      setlocal            8
+
+      getlocal            12
+      iffalse             L742
+
+      getlocal            10
+      iffalse             L792
+
+      getlocal            13
+      iftrue              L792
+
+L742:
+      getlocal            8
+      dup
+      setlocal            9
+
+      pushwith
+      getlocal            12
+      iffalse             L764
+
+      getlocal            11
+      getlocal            13
+      dup
+      iffalse             L755
+
+      pop
+      getlocal0
+      convert_b
+L755:
+      iftrue              L774
+
+      iftrue              L790
+
+      getlocal            12
+      dup
+      iftrue              L763
+
+      pop
+      getlocal3
+      convert_b
+L763:
+      iffalse             L777
+
+L764:
+      getlex              MultinameA("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      pushstring          "Transient"
+      equals
+      getlocal            13
+      dup
+      iffalse             L773
+
+      pop
+      getlocal0
+      convert_b
+L773:
+      iftrue              L778
+
+L774:
+      iffalse             L790
+
+      getlocal            12
+      iffalse             L790
+
+L777:
+      getlocal            11
+L778:
+      iftrue              L790
+
+      getlocal            12
+      dup
+      iftrue              L785
+
+      pop
+      getlocal2
+      convert_b
+L785:
+      iffalse             L790
+
+      getlocal            5
+      getlocal            6
+      getlocal            8
+      setproperty         MultinameL([PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+
+L790:
+      popscope
+      kill                9
+L792:
+      kill                8
+      getlocal            13
+      dup
+      iffalse             L799
+
+      pop
+      getlocal3
+      convert_b
+L799:
+      iftrue              L810
+
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L807
+
+      pop
+      getlocal1
+      convert_b
+L807:
+      iftrue              L809
+
+      not
+L809:
+      iftrue              L812
+
+L810:
+      hasnext2            7, 6
+      iftrue              L731
+
+L812:
+      kill                7
+      kill                6
+      getlocal            5
+      kill                5
+      callproperty        Multiname("length", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      pushbyte            0
+      greaterthan
+      getlocal            12
+      dup
+      iftrue              L825
+
+      pop
+      getlocal1
+      convert_b
+L825:
+      iffalse             L838
+
+L826:
+      getlocal            10
+      iffalse             L829
+
+      convert_b
+L829:
+      iffalse             L843
+
+L830:
+      getlocal            10
+      getlocal            12
+      dup
+      iftrue              L837
+
+      pop
+      getlocal3
+      convert_b
+L837:
+      iffalse             L851
+
+L838:
+      not
+      getlocal            12
+      iffalse             L852
+
+      iftrue              L853
+
+L842:
+      jump                L962
+
+L843:
+      getscopeobject      1
+      getlocal            12
+      iffalse             L856
+
+      getslot             2
+      getproperty         QName(PackageNamespace(""), "length")
+      pushbyte            0
+      ifngt               L904
+
+      getlocal            10
+L851:
+      not
+L852:
+      iftrue              L904
+
+L853:
+      getscopeobject      1
+      getlocal            12
+      iffalse             L905
+
+L856:
+      getscopeobject      1
+      getlocal            13
+      dup
+      iffalse             L863
+
+      pop
+      getlocal2
+      convert_b
+L863:
+      iftrue              L906
+
+      getslot             2
+      getlocal            12
+      iffalse             L961
+
+      getlocal            10
+      getlocal            12
+      iffalse             L915
+
+      iffalse             L894
+
+      getlocal            13
+      dup
+      iffalse             L877
+
+      pop
+      getlocal2
+      convert_b
+L877:
+      iftrue              L914
+
+      pushstring          ","
+      getlocal            13
+      dup
+      iffalse             L885
+
+      pop
+      getlocal0
+      convert_b
+L885:
+      iftrue              L959
+
+      add
+      getlocal            13
+      dup
+      iffalse             L893
+
+      pop
+      getlocal2
+      convert_b
+L893:
+      iftrue              L960
+
+L894:
+      setslot             2
+
+      getlocal            13
+      dup
+      iffalse             L901
+
+      pop
+      getlocal1
+      convert_b
+L901:
+      iftrue              L962
+
+      getlocal            11
+      iftrue              L962
+
+L904:
+      getscopeobject      1
+L905:
+      getscopeobject      1
+L906:
+      getslot             2
+      getlocal            12
+      dup
+      iftrue              L913
+
+      pop
+      getlocal0
+      convert_b
+L913:
+      iffalse             L961
+
+L914:
+      getlocal            11
+L915:
+      iftrue              L961
+
+      getlocal            12
+      dup
+      iftrue              L922
+
+      pop
+      getlocal2
+      convert_b
+L922:
+      iffalse             L961
+
+      getlocal0
+      getscopeobject      1
+      getslot             6
+      getproperty         MultinameA("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        Multiname("toString", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-0s"), 1
+      pushstring          ":"
+      add
+      getlocal            13
+      dup
+      iffalse             L937
+
+      pop
+      getlocal3
+      convert_b
+L937:
+      iftrue              L959
+
+      getlocal            10
+      iffalse             L959
+
+      getlocal            13
+      iftrue              L959
+
+      getlocal0
+      getscopeobject      1
+      getslot             1
+      getscopeobject      1
+      getslot             6
+      jump                L955
+
+      ; 0xC3
+      ; 0x0A
+      ; 0x96
+      ; 0xD3
+      ; 0xC0
+      ; 0x1C
+      ; 0xD2
+L955:
+      getproperty         MultinameA("name", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      getproperty         MultinameL([PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")])
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "9"), 1
+      add
+L959:
+      add
+L960:
+      coerce_s
+L961:
+      setslot             2
+
+L962:
+      hasnext2            4, 3
+L963:
+      iftrue              L624
+
+L964:
+      kill                4
+L965:
+      kill                3
+L966:
+      pushstring          "{"
+      getlocal            12
+      dup
+      iftrue              L973
+
+      pop
+      getlocal0
+      convert_b
+L973:
+      iffalse             L1008
+
+      getlocal            10
+      getlocal            13
+      dup
+      iffalse             L990
+
+      jump                L987
+
+      ; 0x29
+      ; 0x94
+      ; 0x0C
+      ; 0xB1
+      ; 0xD0
+      ; 0x76
+      ; 0x94
+      ; 0x0A
+L987:
+      pop
+      getlocal1
+      convert_b
+L990:
+      iftrue              L1005
+
+      iffalse             L1008
+
+      getlocal            13
+      iftrue              L1010
+
+      getscopeobject      1
+      getslot             2
+      add
+      getlocal            12
+      dup
+      iftrue              L1003
+
+      pop
+      getlocal3
+      convert_b
+L1003:
+      iffalse             L1010
+
+      getlocal            11
+L1005:
+      iftrue              L1010
+
+      getlocal            13
+      iftrue              L1010
+
+L1008:
+      pushstring          "}"
+      add
+L1010:
+      returnvalue
+     end ; code
+     trait slot QName(PackageInternalNs("_-RP"), "value") slotid 4 type QName(PackageNamespace(""), "Object") end
+     trait slot QName(PackageInternalNs("_-RP"), "s") slotid 2 type QName(PackageNamespace(""), "String") end
+     trait slot QName(PackageInternalNs("_-RP"), "classInfo") slotid 3 type QName(PackageNamespace(""), "XML") end
+     trait slot QName(PackageInternalNs("_-RP"), "key") slotid 5 type QName(PackageNamespace(""), "String") end
+     trait slot QName(PackageInternalNs("_-RP"), "v") slotid 6 type QName(PackageNamespace(""), "XML") end
+     trait slot QName(PackageInternalNs("_-RP"), "o") slotid 1 type QName(PackageNamespace(""), "Object") end
+    end ; body
+   end ; method
+  end ; trait
+  trait method QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "9")
+   method
+    refid "_-RP:_-Hg/instance/_-RP:_-Hg/instance/9"
+    param null
+    returns QName(PackageNamespace(""), "String")
+    body
+     maxstack 9
+     localcount 6
+     initscopedepth 4
+     maxscopedepth 5
+     code
+      pushfalse
+      pushtrue
+      swap
+      jump                L14
+
+      ; 0xD3
+      ; 0xC2
+      ; 0x03
+      ; 0xD6
+      ; 0xC2
+      ; 0x04
+      ; 0x63
+      ; 0x04
+      ; 0xC2
+      ; 0x02
+L14:
+      setlocal            4
+
+      setlocal            5
+
+      pushfalse
+      pushtrue
+      getlocal            4
+      iftrue              L25
+
+      swap
+      getlocal            4
+      iftrue              L25
+
+      newfunction         "_-RP:_-Hg/instance/_-RP:_-Hg/instance/9/inline_method"
+      pop
+L25:
+      jump                L34
+
+      ; 0xD6
+      ; 0xAF
+      ; 0xC0
+      ; 0x92
+      ; 0x02
+      ; 0xD6
+      ; 0x94
+      ; 0x02
+L34:
+      setlocal2
+
+      setlocal3
+
+      getlocal0
+      pushscope
+
+      getlocal2
+      iftrue              L178
+
+      getlocal1
+      getlex              QName(PackageNamespace(""), "String")
+      istypelate
+      getlocal2
+      getlocal            5
+      dup
+      iftrue              L50
+
+      pop
+      getlocal3
+      convert_b
+L50:
+      iffalse             L86
+
+      iftrue              L279
+
+      iffalse             L80
+
+      getlocal0
+      getlocal1
+      getlex              QName(PackageNamespace(""), "String")
+      astypelate
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-0s"), 1
+      getlocal            5
+      dup
+      iftrue              L64
+
+      pop
+      getlocal1
+      convert_b
+L64:
+      iffalse             L204
+
+      returnvalue
+
+      ; 0x62
+      ; 0x04
+      ; 0x2A
+      ; 0x12
+      ; 0x03
+      ; 0x00
+      ; 0x00
+      ; 0x29
+      ; 0xD2
+      ; 0x76
+      ; 0x11
+      ; 0x1D
+      ; 0x01
+      ; 0x00
+L80:
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Number")
+      istypelate
+      getlocal3
+      getlocal            5
+      iffalse             L271
+
+L86:
+      iffalse             L180
+
+      iffalse             L172
+
+      getlocal2
+      iftrue              L98
+
+      getlocal            4
+      iftrue              L317
+
+      findpropstrict      QName(PackageNamespace(""), "isFinite")
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Number")
+      astypelate
+      callproperty        QName(PackageNamespace(""), "isFinite"), 1
+      iffalse             L111
+
+L98:
+      getlocal1
+      callproperty        Multiname("toString", [PrivateNamespace("*", "_-RP:_-Hg/instance"), PackageNamespace(""), PrivateNamespace("*", "_-RP:_-Hg/instance/_-RP:_-Hg/instance"), PackageNamespace("_-RP"), PackageInternalNs("_-RP"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-Rj"), StaticProtectedNs("_-Rj"), StaticProtectedNs("Object")]), 0
+      coerce_s
+      getlocal2
+      getlocal            4
+      dup
+      iffalse             L108
+
+      pop
+      getlocal1
+      convert_b
+L108:
+      iftrue              L231
+
+      iftrue              L316
+
+      jump                L136
+
+L111:
+      pushstring          "null"
+      getlocal            5
+      dup
+      iftrue              L118
+
+      pop
+      getlocal0
+      convert_b
+L118:
+      iffalse             L201
+
+      getlocal3
+      getlocal            5
+      dup
+      iftrue              L126
+
+      pop
+      getlocal3
+      convert_b
+L126:
+      iffalse             L202
+
+      iffalse             L191
+
+      getlocal            4
+      dup
+      iffalse             L134
+
+      pop
+      getlocal0
+      convert_b
+L134:
+      iftrue              L203
+
+      coerce_s
+L136:
+      returnvalue
+
+      ; 0x62
+      ; 0x05
+      ; 0x12
+      ; 0x31
+      ; 0x00
+      ; 0x00
+      ; 0x10
+      ; 0x31
+      ; 0x01
+      ; 0x00
+      ; 0x10
+      ; 0x15
+      ; 0x00
+      ; 0x00
+      ; 0x92
+      ; 0x02
+      ; 0x23
+      ; 0xD6
+      ; 0xC3
+      ; 0x02
+      ; 0xC7
+      ; 0xC3
+      ; 0x02
+      ; 0x10
+      ; 0x08
+      ; 0x00
+      ; 0x00
+      ; 0xD6
+      ; 0x08
+      ; 0x04
+      ; 0x1E
+      ; 0xD6
+      ; 0x08
+      ; 0x04
+      ; 0xD3
+L172:
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Boolean")
+      istypelate
+      iffalse             L209
+
+      getlocal            4
+      iftrue              L313
+
+L178:
+      getlocal1
+      convert_b
+L180:
+      iffalse             L193
+
+      pushstring          "true"
+      getlocal2
+      getlocal            5
+      dup
+      iftrue              L189
+
+      pop
+      getlocal3
+      convert_b
+L189:
+      iffalse             L202
+
+      iftrue              L318
+
+L191:
+      coerce_s
+      jump                L204
+
+L193:
+      pushstring          "false"
+      getlocal            4
+      dup
+      iffalse             L200
+
+      pop
+      getlocal2
+      convert_b
+L200:
+      iftrue              L203
+
+L201:
+      getlocal2
+L202:
+      iftrue              L318
+
+L203:
+      coerce_s
+L204:
+      returnvalue
+
+      ; 0x10
+      ; 0xCD
+      ; 0x00
+      ; 0x00
+L209:
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Array")
+      istypelate
+      getlocal3
+      getlocal            5
+      iffalse             L216
+
+      not
+L216:
+      iftrue              L303
+
+      getlocal            5
+      dup
+      iftrue              L223
+
+      pop
+      getlocal0
+      convert_b
+L223:
+      iffalse             L312
+
+      iffalse             L233
+
+      getlocal0
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Array")
+      astypelate
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-Qd"), 1
+      getlocal3
+L231:
+      iffalse             L316
+
+      returnvalue
+
+L233:
+      getlocal1
+      getlex              QName(PackageNamespace(""), "Object")
+      istypelate
+      getlocal2
+      getlocal            5
+      dup
+      iftrue              L243
+
+      pop
+      getlocal1
+      convert_b
+L243:
+      iffalse             L268
+
+      iftrue              L311
+
+      getlocal            4
+      dup
+      iffalse             L251
+
+      pop
+      getlocal0
+      convert_b
+L251:
+      iftrue              L303
+
+      jump                L262
+
+      ; 0x77
+      ; 0xC3
+      ; 0x02
+      ; 0xD6
+      ; 0x92
+      ; 0x02
+      ; 0x92
+      ; 0x02
+      ; 0xA4
+L262:
+      convert_b
+      getlocal            5
+      iffalse             L303
+
+      dup
+      getlocal            4
+      iftrue              L271
+
+L268:
+      getlocal2
+      iftrue              L271
+
+      convert_b
+L271:
+      iffalse             L312
+
+      getlocal            5
+      dup
+      iftrue              L278
+
+      pop
+      getlocal2
+      convert_b
+L278:
+      iffalse             L283
+
+L279:
+      pop
+      getlocal            5
+      iffalse             L317
+
+      getlocal2
+L283:
+      iftrue              L313
+
+      getlocal1
+      pushnull
+      jump                L295
+
+      ; 0xA4
+      ; 0xC3
+      ; 0x02
+      ; 0x1F
+      ; 0x63
+      ; 0x04
+      ; 0x20
+      ; 0x28
+L295:
+      equals
+      getlocal            5
+      dup
+      iftrue              L302
+
+      pop
+      getlocal1
+      convert_b
+L302:
+      iffalse             L311
+
+L303:
+      not
+      getlocal            4
+      dup
+      iffalse             L310
+
+      pop
+      getlocal2
+      convert_b
+L310:
+      iftrue              L312
+
+L311:
+      convert_b
+L312:
+      iffalse             L317
+
+L313:
+      getlocal0
+      getlocal1
+      callproperty        QName(PrivateNamespace("*", "_-RP:_-Hg/instance"), "_-Bh"), 1
+L316:
+      returnvalue
+
+L317:
+      pushstring          "null"
+L318:
+      returnvalue
+     end ; code
+    end ; body
+   end ; method
+  end ; trait
+ end ; instance
+ cinit
+  refid "_-RP:_-Hg/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    swap
+    jump                L10
+
+    ; 0xA4
+    ; 0x2B
+    ; 0xA7
+    ; 0xAE
+    ; 0x82
+    ; 0xC7
+L10:
+    setlocal1
+
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    returnvoid
+
+    ; 0x40
+    ; 0xD6
+    ; 0x01
+    ; 0x29
+   end ; code
+  end ; body
+ end ; method
+end ; class

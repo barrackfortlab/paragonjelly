@@ -1,0 +1,60 @@
+class
+ refid "import"
+ instance QName(PackageNamespace(""), "import")
+  extends QName(PackageNamespace(""), "_-4V")
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("import")
+  iinit
+   refid "import/instance/init"
+   body
+    maxstack 3
+    localcount 3
+    initscopedepth 11
+    maxscopedepth 12
+    code
+     pushfalse
+     pushtrue
+     setlocal1
+
+     jump                L10
+
+     ; 0xD1
+     ; 0x20
+     ; 0x95
+     ; 0xAA
+     ; 0x76
+     ; 0xAD
+L10:
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iftrue              L17
+
+     getlocal0
+     constructsuper      0
+
+L17:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+ end ; instance
+ cinit
+  refid "import/class/init"
+  body
+   maxstack 3
+   localcount 1
+   initscopedepth 10
+   maxscopedepth 11
+   code
+    getlocal0
+    pushscope
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+end ; class

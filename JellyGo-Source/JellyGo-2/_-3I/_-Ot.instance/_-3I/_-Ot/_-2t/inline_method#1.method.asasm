@@ -1,0 +1,52 @@
+method
+ refid "_-3I:_-Ot/instance/_-3I:_-Ot/_-2t/inline_method#1"
+ returns QName(PackageNamespace(""), "void")
+ body
+  maxstack 2
+  localcount 4
+  initscopedepth 5
+  maxscopedepth 5
+  code
+   pushundefined
+   coerce_a
+   setlocal1
+
+   pushbyte            0
+   setlocal2
+
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Ot"), "_buildings")
+   callproperty        QName(PackageNamespace(""), "getMembers"), 0
+   coerce_a
+   setlocal3
+
+   jump                L20
+
+L10:
+   label
+   getlocal3
+   getlocal2
+   nextvalue
+   coerce_a
+   setlocal1
+
+   getlocal1
+   getproperty         Multiname("onCaptured", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")])
+   getlex              QName(PrivateNamespace("*", "_-3I:_-Ot"), "updateBuildingStatus")
+   callpropvoid        Multiname("remove", [PrivateNamespace("*", "_-3I:_-Ot"), PackageInternalNs("_-3I"), PrivateNamespace("*", "_-3I:_-Ot/instance"), PackageNamespace(""), PackageNamespace("_-3I"), Namespace("http://adobe.com/AS3/2006/builtin"), ProtectedNamespace("_-QL"), StaticProtectedNs("_-QL")]), 1
+
+L20:
+   hasnext2            3, 2
+   iftrue              L10
+
+   kill                3
+   kill                2
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-Ot"), "removeEffectFromAllBuildings")
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-Ot"), "removeEffectFromAllBuildings"), 0
+
+   findpropstrict      QName(PrivateNamespace("*", "_-3I:_-Ot"), "resetState")
+   callpropvoid        QName(PrivateNamespace("*", "_-3I:_-Ot"), "resetState"), 0
+
+   returnvoid
+  end ; code
+ end ; body
+end ; method

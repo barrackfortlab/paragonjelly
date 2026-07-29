@@ -1,0 +1,299 @@
+class
+ refid "_-6O:_-0i"
+ instance QName(PackageNamespace("_-6O"), "_-0i")
+  extends QName(PackageNamespace(""), "Object")
+  flag SEALED
+  flag PROTECTEDNS
+  protectedns ProtectedNamespace("_-SN")
+  iinit
+   refid "_-6O:_-0i/instance/init"
+   body
+    maxstack 21
+    localcount 3
+    initscopedepth 4
+    maxscopedepth 5
+    code
+     pushfalse
+     pushtrue
+     swap
+     jump                L10
+
+     ; 0xD3
+     ; 0xA3
+     ; 0xA4
+     ; 0x27
+     ; 0x93
+     ; 0x07
+L10:
+     setlocal1
+
+     setlocal2
+
+     getlocal0
+     pushscope
+
+     getlocal2
+     iffalse             L53
+
+     getlocal0
+     getlex              QName(PackageNamespace(""), "_-O9")
+     getlex              QName(PackageNamespace(""), "_-Jm")
+     getlex              QName(PackageNamespace(""), "_-S6")
+     jump                L27
+
+     ; 0xA9
+     ; 0xD6
+     ; 0xC7
+     ; 0x64
+     ; 0xD6
+     ; 0xAE
+L27:
+     getlex              QName(PackageNamespace(""), "_-R5")
+     getlex              QName(PackageNamespace(""), "_-5o")
+     getlex              QName(PackageNamespace(""), "_-L-")
+     getlex              QName(PackageNamespace(""), "_-S")
+     getlex              QName(PackageNamespace(""), "_-Jt")
+     getlex              QName(PackageNamespace(""), "_-99")
+     getlex              QName(PackageNamespace(""), "_-Jl")
+     getlex              QName(PackageNamespace(""), "_-PU")
+     getlex              QName(PackageNamespace(""), "_-HE")
+     getlex              QName(PackageNamespace(""), "_-9O")
+     getlex              QName(PackageNamespace(""), "_-DT")
+     getlex              QName(PackageNamespace(""), "_-O8")
+     getlex              QName(PackageNamespace(""), "_-9k")
+     getlex              QName(PackageNamespace(""), "_-4y")
+     getlex              QName(PackageNamespace(""), "_-CA")
+     newarray            18
+     initproperty        QName(PackageNamespace(""), "_-H3")
+
+     getlocal1
+     dup
+     iffalse             L50
+
+     pop
+     getlocal1
+     convert_b
+L50:
+     iftrue              L53
+
+     getlocal0
+     constructsuper      0
+
+L53:
+     returnvoid
+    end ; code
+   end ; body
+  end ; method
+  trait slot QName(PackageNamespace(""), "_-H3") type QName(PackageNamespace(""), "Array") end
+ end ; instance
+ cinit
+  refid "_-6O:_-0i/class/init"
+  body
+   maxstack 4
+   localcount 3
+   initscopedepth 3
+   maxscopedepth 4
+   code
+    pushfalse
+    pushtrue
+    setlocal1
+
+    jump                L10
+
+    ; 0x1C
+    ; 0xC4
+    ; 0x26
+    ; 0x57
+    ; 0xC5
+    ; 0xA1
+L10:
+    setlocal2
+
+    getlocal0
+    pushscope
+
+    findproperty        QName(PackageNamespace(""), "_-O9")
+    pushstring          "Student"
+    initproperty        QName(PackageNamespace(""), "_-O9")
+
+    findproperty        QName(PackageNamespace(""), "_-Jm")
+    pushstring          "King"
+    initproperty        QName(PackageNamespace(""), "_-Jm")
+
+    getlocal1
+    dup
+    iftrue              L25
+
+    pop
+    getlocal0
+    convert_b
+L25:
+    iffalse             L64
+
+    findproperty        QName(PackageNamespace(""), "_-S6")
+    pushstring          "Hero"
+    initproperty        QName(PackageNamespace(""), "_-S6")
+
+    findproperty        QName(PackageNamespace(""), "_-R5")
+    pushstring          "Builder"
+    initproperty        QName(PackageNamespace(""), "_-R5")
+
+    getlocal1
+    dup
+    iftrue              L38
+
+    pop
+    getlocal2
+    convert_b
+L38:
+    iffalse             L109
+
+    findproperty        QName(PackageNamespace(""), "_-5o")
+    pushstring          "Defender"
+    initproperty        QName(PackageNamespace(""), "_-5o")
+
+    getlocal2
+    iftrue              L93
+
+    findproperty        QName(PackageNamespace(""), "_-L-")
+    pushstring          "Scientist"
+    initproperty        QName(PackageNamespace(""), "_-L-")
+
+    findproperty        QName(PackageNamespace(""), "_-S")
+    pushstring          "Factory"
+    initproperty        QName(PackageNamespace(""), "_-S")
+
+    getlocal1
+    dup
+    iftrue              L63
+
+    jump                L60
+
+    ; 0xA4
+    ; 0x76
+    ; 0xD1
+    ; 0x1F
+    ; 0x30
+    ; 0x78
+L60:
+    pop
+    getlocal1
+    convert_b
+L63:
+    iffalse             L109
+
+L64:
+    findproperty        QName(PackageNamespace(""), "_-Jt")
+    pushstring          "Stronghold"
+    initproperty        QName(PackageNamespace(""), "_-Jt")
+
+    findproperty        QName(PackageNamespace(""), "_-99")
+    pushstring          "Mass destruction"
+    initproperty        QName(PackageNamespace(""), "_-99")
+
+    findproperty        QName(PackageNamespace(""), "_-Jl")
+    pushstring          "Marksman"
+    initproperty        QName(PackageNamespace(""), "_-Jl")
+
+    getlocal2
+    dup
+    iffalse             L79
+
+    pop
+    getlocal1
+    convert_b
+L79:
+    iftrue              L96
+
+    findproperty        QName(PackageNamespace(""), "_-PU")
+    pushstring          "Capturer"
+    initproperty        QName(PackageNamespace(""), "_-PU")
+
+    findproperty        QName(PackageNamespace(""), "_-HE")
+    pushstring          "Ice age"
+    initproperty        QName(PackageNamespace(""), "_-HE")
+
+    getlocal1
+    dup
+    iftrue              L92
+
+    pop
+    getlocal2
+    convert_b
+L92:
+    iffalse             L109
+
+L93:
+    findproperty        QName(PackageNamespace(""), "_-9O")
+    pushstring          "Pandemic"
+    initproperty        QName(PackageNamespace(""), "_-9O")
+
+L96:
+    findproperty        QName(PackageNamespace(""), "_-DT")
+    jump                L104
+
+    ; 0xC6
+    ; 0xAC
+    ; 0xC4
+    ; 0xB0
+    ; 0xD3
+    ; 0xA8
+L104:
+    pushstring          "Warrior"
+    initproperty        QName(PackageNamespace(""), "_-DT")
+
+    findproperty        QName(PackageNamespace(""), "_-O8")
+    pushstring          "Commander"
+    initproperty        QName(PackageNamespace(""), "_-O8")
+
+L109:
+    findproperty        QName(PackageNamespace(""), "_-9k")
+    pushstring          "Architect"
+    initproperty        QName(PackageNamespace(""), "_-9k")
+
+    getlocal1
+    dup
+    iftrue              L118
+
+    pop
+    getlocal2
+    convert_b
+L118:
+    iffalse             L124
+
+    findproperty        QName(PackageNamespace(""), "_-4y")
+    pushstring          "Conqueror"
+    initproperty        QName(PackageNamespace(""), "_-4y")
+
+    getlocal2
+    iftrue              L127
+
+L124:
+    findproperty        QName(PackageNamespace(""), "_-CA")
+    pushstring          "Lucky"
+    initproperty        QName(PackageNamespace(""), "_-CA")
+
+L127:
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait const QName(PackageNamespace(""), "_-O9") slotid 1 type QName(PackageNamespace(""), "String") value Utf8("Student") end
+ trait const QName(PackageNamespace(""), "_-Jm") slotid 2 type QName(PackageNamespace(""), "String") value Utf8("King") end
+ trait const QName(PackageNamespace(""), "_-S6") slotid 3 type QName(PackageNamespace(""), "String") value Utf8("Hero") end
+ trait const QName(PackageNamespace(""), "_-R5") slotid 4 type QName(PackageNamespace(""), "String") value Utf8("Builder") end
+ trait const QName(PackageNamespace(""), "_-5o") slotid 5 type QName(PackageNamespace(""), "String") value Utf8("Defender") end
+ trait const QName(PackageNamespace(""), "_-L-") slotid 6 type QName(PackageNamespace(""), "String") value Utf8("Scientist") end
+ trait const QName(PackageNamespace(""), "_-S") slotid 7 type QName(PackageNamespace(""), "String") value Utf8("Factory") end
+ trait const QName(PackageNamespace(""), "_-Jt") slotid 8 type QName(PackageNamespace(""), "String") value Utf8("Stronghold") end
+ trait const QName(PackageNamespace(""), "_-99") slotid 9 type QName(PackageNamespace(""), "String") value Utf8("Mass destruction") end
+ trait const QName(PackageNamespace(""), "_-Jl") slotid 10 type QName(PackageNamespace(""), "String") value Utf8("Marksman") end
+ trait const QName(PackageNamespace(""), "_-PU") slotid 11 type QName(PackageNamespace(""), "String") value Utf8("Capturer") end
+ trait const QName(PackageNamespace(""), "_-HE") slotid 12 type QName(PackageNamespace(""), "String") value Utf8("Ice age") end
+ trait const QName(PackageNamespace(""), "_-9O") slotid 13 type QName(PackageNamespace(""), "String") value Utf8("Pandemic") end
+ trait const QName(PackageNamespace(""), "_-DT") slotid 14 type QName(PackageNamespace(""), "String") value Utf8("Warrior") end
+ trait const QName(PackageNamespace(""), "_-O8") slotid 15 type QName(PackageNamespace(""), "String") value Utf8("Commander") end
+ trait const QName(PackageNamespace(""), "_-9k") slotid 16 type QName(PackageNamespace(""), "String") value Utf8("Architect") end
+ trait const QName(PackageNamespace(""), "_-4y") slotid 17 type QName(PackageNamespace(""), "String") value Utf8("Conqueror") end
+ trait const QName(PackageNamespace(""), "_-CA") slotid 18 type QName(PackageNamespace(""), "String") value Utf8("Lucky") end
+end ; class

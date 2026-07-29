@@ -1,0 +1,25 @@
+script
+ sinit
+  refid "_-E9:_-OO/init"
+  body
+   maxstack 2
+   localcount 1
+   initscopedepth 1
+   maxscopedepth 2
+   code
+    getlocal0
+    pushscope
+
+    findpropstrict      Multiname("_-OO", [PackageNamespace("_-E9")])
+    pushnull
+    newclass            "_-E9:_-OO"
+    initproperty        QName(PackageNamespace("_-E9"), "_-OO")
+
+    returnvoid
+   end ; code
+  end ; body
+ end ; method
+ trait class QName(PackageNamespace("_-E9"), "_-OO")
+  #include "_-OO.class.asasm"
+ end ; trait
+end ; script
