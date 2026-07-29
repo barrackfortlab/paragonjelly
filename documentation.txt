@@ -1,0 +1,447 @@
+# JellyGo! — Complete Gameplay Wiki
+
+---
+
+## Overview
+
+JellyGo! is a real-time strategy game where players control buildings that produce **jellies** (cute blob units). The goal: capture all enemy buildings. Buildings produce jellies over time, and players send jellies to attack enemy bases or reinforce friendly ones. The game features multiple building types with distinct roles, lab weapons, a fort defense system, and AI opponents with different personalities.
+
+**Genre:** Real-Time Strategy (RTS)  
+**Engine:** Flash (AS3) running in Ruffle WASM  
+**Stage:** 550 × 400 pixels  
+**Time Limit:** 600 seconds per level  
+**Players:** Up to 8 simultaneous (human + AI)
+
+---
+
+## Building Types
+
+### House
+The basic building. Produces jellies slowly. Can be transformed into a barracks, fort, or lab.
+
+| Level | Production | Speed | Defense | Capacity |
+|-------|-----------|-------|---------|----------|
+| 0 | 0.3/s | 50 | 1 | 10 |
+
+Houses have **no upgrades** — they can only be transformed.
+
+### Barracks
+The primary production building. Produces jellies faster than houses and scales well with upgrades.
+
+| Level | Cost | Production | Speed | Defense | Capacity |
+|-------|------|-----------|-------|---------|----------|
+| 0 | 5 | 0.4/s | 50 | 1 | 10 |
+| 1 | 5 | 0.8/s | 50 | 1 | 20 |
+| 2 | 10 | 1.2/s | 50 | 1 | 30 |
+| 3 | 20 | 1.6/s | 50 | 1 | 40 |
+| 4 | 30 | 2.0/s | 50 | 1 | 50 |
+
+### Fort
+A defensive building. **Produces no jellies.** Instead, fires missiles at enemy jelly groups within range.
+
+| Level | Cost | Production | Speed | Defense | Capacity | Firerate |
+|-------|------|-----------|-------|---------|----------|----------|
+| 0 | 10 | 0 | 30 | 2 | 20 | 0.5/s |
+| 1 | 10 | 0 | 30 | 2.5 | 40 | 0.85/s |
+| 2 | 15 | 0 | 30 | 3 | 60 | 1.2/s |
+| 3 | 20 | 0 | 30 | 3.5 | 80 | 1.6/s |
+| 4 | 25 | 0 | 30 | 4 | 100 | 2.0/s |
+
+**Key stats:** 159px detection radius, 2 damage per missile hit, 200px/s missile speed.
+
+### Lab
+A support building. **Produces no jellies.** Charges and fires special weapons.
+
+| Level | Cost | Speed | Defense | Capacity | Weapon | Cost | Charge Time |
+|-------|------|-------|---------|----------|--------|------|-------------|
+| 0 | 10 | 75 | 1 | 50 | Freeze | 25 | 15s |
+| 1 | 15 | 110 | 1 | 100 | Infect | 30 | 15s |
+| 2 | 20 | 150 | 1 | 150 | Capture | 50 | 15s |
+
+Higher lab levels unlock more weapon types. The lab must reach the required level before a weapon can be charged.
+
+### Boss
+A special building with massive production and capacity.
+
+| Level | Production | Speed | Defense | Capacity |
+|-------|-----------|-------|---------|----------|
+| 0 | 10/s | 30 | 2 | 300 |
+
+Only found in certain levels, controlled by specific AI types.
+
+---
+
+## Core Mechanics
+
+### Production
+- Every **0.1 seconds**, each building adds `production × dt` jellies (up to capacity).
+- Buildings stop producing when **full** (`n >= capacity`).
+- **Frozen** and **infected** buildings do not produce.
+
+### Decay
+- Every **1.5 seconds**, buildings above their capacity lose jellies at a rate of **1 jelly per 1.5 seconds**.
+- Infected buildings decay even when below capacity.
+- Buildings at or below capacity do **not** decay.
+
+### Capacity
+- Maximum jellies per building: **9,999**.
+- When `n >= capacity`, production stops and the building number turns **yellow**.
+- A building slightly scales up when over capacity (max **1.3×** visual scale).
+
+### Building Strength
+Used by AI for targeting decisions:
+```
+strength = min(capacity, n + production × 5) × defense
+```
+For neutral buildings: `strength = n × defense`
+
+---
+
+## Sending Jellies
+
+### Commands
+- **Single click on target:** Sends **50%** of selected building's jellies.
+- **Double-click on target (within 500ms):** Sends **100%** (reinforce mode).
+- **Drag-select + click:** Selects multiple buildings, sends from all.
+
+### Send Formula
+```
+count = min(round(n × fraction), 999)
+```
+- Fraction is 0.5 (single) or 1.0 (double/reinforce).
+- Maximum **999** jellies per group.
+
+### Merging
+If a new group is sent from the same source to the same destination and is within **22 pixels** of an existing group of the same color, the new jellies merge into the existing group instead of creating a separate one.
+
+### Restrictions
+- Frozen buildings cannot send.
+- Labs charging a weapon cannot send.
+- A building with 0 jellies cannot send.
+
+---
+
+## Combat
+
+### Attack Resolution
+
+When hostile jellies arrive at a building:
+
+```
+effective_attack = incoming_jellies / building_defense
+
+if effective_attack > building_garrison:
+    CAPTURE
+    survivors = incoming_jellies - ceil(defense × garrison)
+    building.n = survivors
+    building.color = attacker_color
+else:
+    DEFEND
+    building.n -= floor(effective_attack)
+```
+
+### Key Combat Rules
+- An **empty building** (garrison = 0) is always captured by any incoming hostile group.
+- Defense is a **damage multiplier**: defense 2.0 means attackers lose 2× jellies per defender killed.
+- On capture, surviving attackers = `incoming - ceil(defense × defenders)`.
+- On failed attack, defenders kill `floor(incoming / defense)` jellies.
+- Friendly jellies arriving at a friendly building simply **add** to its garrison.
+
+### Building Capture
+When a building is captured:
+1. Color changes to the captor's color.
+2. Any loaded lab weapon is **unloaded**.
+3. Frozen/infected status is **cleared**.
+4. A capture animation plays.
+
+### Player Elimination
+After every combat, the game checks if any player has lost **all** buildings **and** all jellies in transit. If so, that player is eliminated. When only one player remains alive, that player wins.
+
+---
+
+## Fort Mechanics
+
+### Firing
+- Forts fire missiles at **hostile** jelly groups within **159 pixels** (half of 318 diameter).
+- Fire rate: `1 / firerate` seconds between shots.
+- **Frozen forts do not shoot.**
+
+### Target Priority
+1. Enemy jellies **heading toward** this fort.
+2. If none, the **closest** enemy jelly group.
+
+### Missile Properties
+| Property | Value |
+|----------|-------|
+| Speed | 200 px/s |
+| Damage | 2 jellies per hit |
+| Hit detection | Within ~31.6px (squared distance < 1000) |
+
+### Missile Tracking
+- Missiles track their target's position each frame.
+- A missile is "armed" once it gets within detection range.
+- It "explodes" when it passes the target (distance increases after having decreased).
+- On explosion: target loses 2 jellies. If the group reaches 0, it is destroyed.
+
+---
+
+## Lab Weapons
+
+### Freeze
+- **Cost:** 25 jellies | **Charge:** 15 seconds
+- **Effect:** Target building becomes **neutral** and **frozen**.
+- Frozen buildings: cannot produce, cannot shoot (if fort), cannot be targeted by freeze/infect.
+- Capturing a frozen building clears the freeze.
+
+### Infect
+- **Cost:** 30 jellies | **Charge:** 15 seconds
+- **Effect:** Target building is **infected**.
+- Infected buildings: stop producing, begin **decaying** (lose 1 jelly/1.5s even below capacity).
+- Cannot target already-infected or frozen buildings.
+- Capturing an infected building clears the infection.
+
+### Capture
+- **Cost:** 50 jellies | **Charge:** 15 seconds
+- **Effect:** Instantly **captures** the target building (color changes, no combat).
+- Cannot target your own building or a neutral building of the same color.
+- Available only at Lab level 2+.
+
+### Charging Process
+1. Player selects a weapon from the lab's weapon panel.
+2. Lab enters **charging** state (progress bar fills over `charge` seconds).
+3. Weapon cost is **deducted** from the building's jellies.
+4. When charge completes, weapon enters **loaded** state.
+5. Player selects a target building while hovering the lab.
+6. Weapon fires **instantly** (no travel time).
+7. If the lab's jelly count drops below the weapon cost while charging, the weapon **auto-unloads**.
+
+---
+
+## Transformation
+
+- **Only houses** can be transformed.
+- **Cost:** The target type's level-0 cost (e.g., barracks = 5, fort = 10, lab = 10).
+- Frozen buildings cannot transform.
+- The building's type, appearance, and stats change to the new type's level-0 config.
+
+### Available Transformations
+| From | To |
+|------|----|
+| House | Barracks |
+| House | Fort |
+| House | Lab |
+
+---
+
+## Upgrade Mechanics
+
+- Cost: `getUpgradeCost(type, level + 1)` from the config XML.
+- Building must have `n >= cost`.
+- Cost is deducted, level increments by 1.
+- All stats update to the new level's config.
+- Frozen buildings cannot upgrade.
+- One upgrade level per command.
+
+---
+
+## Bonus System
+
+### Spawning
+- A bonus drops **30–60 seconds** after game start.
+- It lands on the **neutral building with the highest defense** (ties broken randomly).
+- Only spawns in non-story (multiplayer/custom) mode.
+
+### Bonus Types
+| Type | Bonus | Duration |
+|------|-------|----------|
+| Production | +1/s production | 25 seconds |
+| Defense | +1.5 defense | 40 seconds |
+| Speed | +50 jelly speed | 80 seconds |
+
+### Rules
+- Applies to **all buildings** of the capturing player's color.
+- If the bonus holder loses a building, the bonus is removed; if recaptured, it is reapplied.
+- A countdown timer shows remaining duration.
+- When the timer expires, the bonus is removed from all affected buildings.
+
+---
+
+## Pathfinding
+
+- Uses **Floyd-Warshall** all-pairs shortest path algorithm.
+- Distance matrix is precomputed between all buildings.
+- **Obstacles** (walls/lines defined in the level) block paths — line segments between buildings that intersect obstacles are unavailable.
+- Jellies follow waypoint paths; they advance to the next waypoint when within **30 pixels**.
+- Direct paths (no obstacles) allow straight-line flight.
+
+### Jelly Physics
+- Default speed: **50 px/s** for most buildings (30 for forts, 75–150 for labs).
+- Jelly scale: `min(n / 100 + 1, 1.5)` — jellies grow with group size.
+- Jellies within **~30 pixels** of a building they don't own get a **repulsion force** to prevent walking through buildings.
+- Stale jellies (alive > **60 seconds** and outside map bounds) are destroyed.
+
+---
+
+## AI Opponents
+
+### 7 AI Personalities
+
+| Type | Hat | Strategy |
+|------|-----|----------|
+| Horns | `horns` | Passive — acts only 20% of the time, random transforms/upgrades |
+| King | `king` | Aggressive rusher — sends all full barracks to enemy |
+| Napoleon | `napoleon` | Slow builder — waits 3 stagnant ticks before regenerating |
+| King2 | `king` | Balanced expansion — targets specific building types |
+| Pirate | `pirate` | Boss-focused — targets boss building, rages when boss lost |
+| Helmet | `helmet` | Fort specialist — transforms houses to forts, tracks enemies |
+| Wizard | `wizard` | Lab specialist — prioritizes labs and capture weapons |
+
+### AI Behavior Rules
+- AI starts acting after **1.3 seconds** from game start.
+- AI evaluates expansion targets using a scoring formula:
+  ```
+  score = enemy_strength + distance/50 + projected_strength(5s) - 10 - production*3
+  ```
+- A target must have `score < player_total_power * 0.5`.
+- AI weapon preference: if losing, prefer **capture**; if largest building ≥ 40 jellies, randomly choose capture or infect.
+- Minimum production rate for "stable" status: **3.0/s**.
+
+---
+
+## Level Progression
+
+- **75 total levels** across the story campaign.
+- Levels are named `l1` through `l75`.
+- Unlock system: `l(N)` available after beating `l(N-1)`.
+- **5 level skips** allowed total.
+- Special endings at levels **l45** and **l75**.
+- Tutorial levels (l1–l10) teach mechanics step by step.
+
+### Tutorial Progression
+| Level | Teaches |
+|-------|---------|
+| l1 | Click to select, send jellies |
+| l2 | Capturing neutrals, selecting all buildings |
+| l3 | Upgrading, building strength concept |
+| l4 | Multiple upgrades |
+| l5 | Viewing enemy stats |
+| l8 | Lab weapons (freeze) |
+| l9 | Lab weapons (infect + capture) |
+| l10 | Building transformation |
+
+---
+
+## Score Calculation
+
+```
+score = (jellies_survived + jellies_killed + upgrades_cost 
+         + jellies_killed_fort × 0.5 + captured_neutral × 10) 
+        × (threshold / time)
+```
+
+- If `threshold / time < 1` (slow), the ratio is **squared** (quadratic penalty).
+- `jellies_survived` = jellies alive at game end.
+- `jellies_killed` = jellies the player killed.
+- `upgrades_cost` = total jellies spent on upgrades.
+- `captured_neutral × 10` = neutral captures worth 10× credit.
+
+---
+
+## Visual States
+
+### Building Animation Priority (lowest to highest)
+`"" < "sleep" < "idle" < "rejoice" < "over" < "help" < "shoot" < "fight" < "superweapon" < "barracks" < "fort" < "lab" < "upgrade"`
+
+- **help**: Building about to be captured (incoming hostile strength > 90% of garrison).
+- **fight**: Building currently under attack.
+- **rejoice**: Player's top 5 buildings by strength animate at game start.
+
+### Jelly Visuals
+- Scale: `min(n / 100 + 1, 1.5)`.
+- Burst animation: scales to 0.2 over 5 frames.
+- Arrival animation: shrinks over 33 frames.
+
+---
+
+## Hat / Cosmetic System
+
+16 hats available, each unlocked by achievements:
+
+| Hat | Achievement |
+|-----|------------|
+| Student | Beat level 10 |
+| King | Beat level 45 |
+| Hero | Beat level 75 |
+| Builder | Created ≥ 30 barracks (lifetime) |
+| Defender | Created ≥ 5 forts (lifetime) |
+| Scientist | Created ≥ 10 labs (lifetime) |
+| Marksman | Fort killed ≥ 1,000 jellies (lifetime) |
+| Capturer | Lab captures ≥ 20 (lifetime) |
+| Ice Age | Lab freezes ≥ 10 (lifetime) |
+| Pandemic | Lab infects ≥ 15 (lifetime) |
+| Warrior | Total captures ≥ 300 (lifetime) |
+| Commander | Produced ≥ 30,000 jellies (lifetime) |
+| Architect | Spent ≥ 5,000 on upgrades (lifetime) |
+| Conqueror | Captured ≥ 70 neutrals (lifetime) |
+| Lucky | Collected ≥ 3 bonuses (lifetime) |
+
+---
+
+## Key Numeric Constants
+
+| Constant | Value | Description |
+|----------|-------|-------------|
+| Max jellies per send | 999 | Hard cap per group |
+| Max jellies per building | 9,999 | Hard cap per building |
+| Production tick | 0.1s | How often buildings produce |
+| Decay tick | 1.5s | How often overcapped buildings lose jellies |
+| Decay rate | 1 jelly / 1.5s | Overcapped buildings lose 1 jelly per 1.5s |
+| Fort range | 159 px | Half of 318 detection diameter |
+| Missile speed | 200 px/s | Fort projectile speed |
+| Missile damage | 2 | Jellies lost per missile hit |
+| Jelly merge distance | 22 px | Groups merge if within this distance |
+| Jelly stale timeout | 60s | Groups destroyed after 60s out of bounds |
+| Bonus spawn delay | 30–60s | Random delay before first bonus |
+| AI start delay | 1.3s | AI doesn't act for first 1.3s |
+| Double-click window | 500ms | For reinforce mode |
+| Command cooldown | 0.85s | Between identical commands |
+| Source commit window | 2.0s | Before a source can send again |
+| Game time limit | 600s | Level timer |
+
+---
+
+## Sound Effects
+
+| Event | Sound |
+|-------|-------|
+| Building captured | `building.captured` |
+| Building upgraded | `building.upgrade` |
+| Building transformed | `building.transform` |
+| Fort firing | `building.shoot.1/2`, `fort.shoot` |
+| Building under attack | `building.fight.1/2` |
+| Building about to be captured | `building.help.1/2` |
+| Missile hit | `missile.hit` |
+| Jelly destroyed | `jelly.burst` |
+| Lab weapon fired | `weapon.{freeze,infect,capture}` |
+| Weapon charging | `weapon.charging` |
+| Weapon loaded | `weapon.loaded` |
+| Bonus spawned | `bonus.created` |
+| Bonus activated | `bonus.activated` |
+| Victory | `victory` |
+| Defeat | `defeat` |
+| Error/invalid action | `error` |
+| Background music | `loop.1/2/3` (cycles by level number) |
+
+---
+
+## Update Loop Order
+
+The game updates in this exact order each frame:
+
+1. **Update missiles** — move, check hits on targets.
+2. **Update jellies** — move, handle arrivals/combat.
+3. **Production** — every 0.1s, add jellies to buildings.
+4. **Decay** — every 1.5s, remove excess from overcapped buildings.
+5. **Fort shooting** — forts fire at hostile jellies in range.
+6. **AI update** — run AI decision logic for all AI players.
+7. **Bonus check** — one-time bonus spawn at 30–60s.
